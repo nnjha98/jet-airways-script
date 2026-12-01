@@ -1,6 +1,6 @@
 # Lint: v3
 
-2440 spoken words, about 16.3 min at 150 wpm, 13 beats. **Score 100/100** (pass = 1, warn = 0.5, fail = 0). 0 FAIL, 0 WARN, 94 PASS.
+2440 spoken words, about 16.3 min at 150 wpm, 13 beats. **Score 100/100** (pass = 1, warn = 0.5, fail = 0). 0 FAIL, 0 WARN, 95 PASS.
 
 | Lesson | Score |
 |---|---|
@@ -33,6 +33,7 @@
 | AI: One idea and one figure per sentence | 100 |
 | AJ: Rhythm: hammer after the long set-up | 100 |
 | AK: Declarative, with verbs not nouns | 100 |
+| AL: Time runs one way inside a beat | 100 |
 
 ## Measures
 
@@ -142,5 +143,6 @@
 | AJ EA4 | Rhythm: no long run of medium sentences, and a short hammer of 7 words or fewer follows a long set-up often enough | **PASS** |
 | AK EA5 | Declarative where the record is settled: a few hedges at most ("I think", "my reading"); say where the record stops with "I didn't find", not with a hedge on the maths | **PASS** |
 | AK EA6 | Verbs over nouns: few static corporate nouns (balance sheet, synergise, operations, exposure); someone does something instead | **PASS** |
+| AL TL0 | Round 12 (time order, figure bases, connectives, spoken sources, plain words) applies to a chain that declares round12 | **PASS** |
 
 ## Detail

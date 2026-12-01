@@ -50,3 +50,15 @@
 {"t":"2026-12-01T01:08:32.290Z","label":"v3","words":2441,"score":0.995,"fails":[],"warns":["F4"]}
 {"t":"2026-12-01T01:09:52.717Z","label":"v3","words":2440,"score":1,"fails":[],"warns":[]}
 {"t":"2026-12-01T01:11:38.161Z","label":"v3","words":2440,"score":1,"fails":[],"warns":[]}
+{"t":"2026-12-01T14:56:59.793Z","label":"v4","words":2437,"score":0.94,"fails":["P1","CL4","CL6"],"warns":["A4","C3","H2","I4","K4","EA2"]}
+{"t":"2026-12-01T14:58:50.011Z","label":"v4","words":2433,"score":0.95,"fails":["A6","CL2"],"warns":["A4","C3","H2","I4","CL6","EA4"]}
+{"t":"2026-12-01T14:59:58.557Z","label":"v4","words":2435,"score":0.99,"fails":[],"warns":["H2","EA4"]}
+{"t":"2026-12-01T15:00:53.362Z","label":"v4","words":2434,"score":0.985,"fails":[],"warns":["A4","H2","EA4"]}
+{"t":"2026-12-01T15:01:27.618Z","label":"v4","words":2434,"score":0.99,"fails":[],"warns":["H2","EA4"]}
+{"t":"2026-12-01T15:01:53.269Z","label":"v4","words":2428,"score":1,"fails":[],"warns":[]}
+{"t":"2026-12-01T15:08:21.613Z","label":"v4","words":2429,"score":1,"fails":[],"warns":[]}
+{"t":"2026-12-01T15:12:29.411Z","label":"v4","words":2429,"score":1,"fails":[],"warns":[]}
+{"t":"2026-12-01T15:14:27.514Z","label":"v4","words":2429,"score":1,"fails":[],"warns":[]}
+{"t":"2026-12-01T15:14:29.386Z","label":"v3","words":2440,"score":1,"fails":[],"warns":[]}
+{"t":"2026-12-01T15:14:42.092Z","label":"v4","words":2429,"score":1,"fails":[],"warns":[]}
+{"t":"2026-12-01T15:16:03.313Z","label":"v3","words":2440,"score":1,"fails":[],"warns":[]}

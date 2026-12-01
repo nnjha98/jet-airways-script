@@ -7,3 +7,5 @@ A script and its chain built under round 11 (`references/ear-and-singularity.md`
 - Check it: `node scripts/check.js --dir research/the-fall-of-jet-airways/script --version v3 --prev v2`.
 
 BAR MET on 2026-12-02: lint 0 FAIL and 0 WARN, damage test 99 behaved, the read-aloud pass done and the reader pass skipped with a reason, recorded in `research/the-fall-of-jet-airways/script/HANDOFF-v3.md` (reader pass skipped, needs subagents). Nothing is tested on viewers.
+
+Superseded by Jet Airways v4 (round 12): `examples/jet-airways-v4/`. v3 still passes its own checks; run with `round12` and `figure_bases` added it fails TL1 and FB1 and warns EA7 to EA10, which is the review of 2026-12-03.

@@ -23,7 +23,7 @@ Both scripts were linted with `.claude/skills/video-script-production/scripts/li
 
 | Rule outcome | v2 | v3 |
 |---|---|---|
-| FAIL / WARN / PASS | 0 / 0 / 87 | 0 / 0 / 94 |
+| FAIL / WARN / PASS | 0 / 0 / 87 | 0 / 0 / 95 |
 | Score (pass 1, warn 0.5, fail 0) | 100 | 100 |
 
 ## How each beat starts

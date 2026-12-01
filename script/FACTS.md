@@ -252,3 +252,30 @@ Why: v2 is built as conflict loops (`references/conflict-loops.md`). Each loop n
 | A "ten-year" commercial lease for the restaurant | no source; the picture says "its lease" |
 | "Goyal built a fleet of different plane types" for luxury | not in any source saved |
 | JetLite and Jet seats side by side on booking screens cannibalised Jet's fares | not in any source saved |
+
+
+## Round 6 additions (2026-12-03, for v4; checks of the v3 review against the saved pages)
+
+| Fact | Status | Source |
+|---|---|---|
+| Combined market share of Jet and Air Sahara: 33 percent (a share of domestic passengers; market share as of November 2007); Air Sahara alone 8 percent; Air Deccan 18 percent | [V] | Business Standard 2007 (sources/18-business-standard.com.txt, "Two is company"); SSKI: Jet "effectively got an incremental market share of 8 per cent" (sources/19) |
+| Jet bought Air Sahara "to stave off Kingfisher Airlines from acquiring it and compete effectively with no frills brand"; JetLite lost money after two rebrandings (JetLite, then Jet Konnect); JetLite's fleet shrank from about 20 planes to eight and its share to 3 percent by 2015 | [V], one sentence | Business Standard 2015-09-02/03 (sources/round5/04) |
+| JetLite "morph from a full-service airline to a low-cost carrier or, what Jet Airways chairman Naresh Goyal calls, a value carrier"; "Full-service airlines and low-cost carriers belong to separate worlds" | [V] | Business Standard 2008-02-25 (sources/round5/02) |
+| After the Etihad deal Goyal's shareholding "will come down to 51 per cent" (Etihad 24 percent) | [V] | Business Standard 2013-04-24, "Etihad checks into Jet with 24% stake" (sources/37) |
+| The "peculiar and alarming" circumstance the Supreme Court named is that the resolution plan had not been implemented for five years | [V] | LiveLaw 2024-11-07 (sources/17) |
+| 2 April 2019: the Supreme Court order quashing the RBI circular of 12 February 2018 "put paid to the resolution plan as banks were left with no leeway to restructure the loan and pay the promised Rs 1,500 crore interim funds" (the banks' side; available, not spoken in v4) | [V] (PTI's wording) | BS/PTI 2019-04-17 (sources/round3/01) |
+| 1,500 crore was promised on 25 March 2019 and the 400 crore request refused on 16 April: 22 days, "three weeks earlier" | derived | TNM 2019-03-28; BS/PTI 2019-04-17 |
+| The 2.90 and 2.50 rupees a seat-kilometre are total costs (fuel included) for early 2008; the 3.1 and about 2.03 rupees of 2017 are costs excluding fuel; so the 460 rupees and the 1,200 rupees are different comparisons | [V], derived | BS 2008-02-25; Outlook Business; Bloomberg via BS 2018-08-10 |
+
+## Claims from the v3 review that did NOT survive checking (2026-12-03)
+
+| Claim | Finding |
+|---|---|
+| Goyal "didn't want to ruin Jet's luxury brand" (the motive for buying Air Sahara) | no saved page says it; Business Standard 2015 gives a different motive (to stave off Kingfisher and to compete with a no-frills brand) and 2008 gives "a value carrier"; the script says what he did |
+| "Mainline Jet was nearly three times worse" (1,200 against 460 rupees) | different airline, rival, year and fuel basis; no ratio can be said |
+| "139 million flyers" | the DGCA figure is passengers carried |
+| "Goyal kept 51 percent and full control" | 51 percent is sourced; the source says Indian nationals kept "effective control", not "full control" |
+| "To critics, those same banks had promised fresh money three weeks earlier and walked away" | the promise (25 March, Rs 1,500 crore) is sourced; no saved page names a critic who said the banks walked away |
+| "Parelkar and thousands of colleagues were still waiting for the cash to actually reach them" (seven years after the last flight) | no saved page says whether or when anyone was paid; Parelkar's own dues are not in the sources; only her April 2020 account |
+| "a third of India's domestic flights" | the 33 percent is a passenger share, not a share of flights |
+| "ahead of the banks" for the retirement dues | the tribunal's wording is "outside the liquidation pool" (Business Today 2026-07-01); "ahead of" is an inference |

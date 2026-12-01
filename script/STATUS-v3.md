@@ -12,7 +12,7 @@ Stages reached (from files present): S1 research brief from rival videos; S3 fac
 | L1 Lint | hard | pass | ok |
 | L2 Lint | bar | pass | ok |
 | B1 The v6 bar numbers | bar | pass | ok |
-| D1 Damage test | hard | pass | 100 checks behaved, 31 skipped (sections not declared) |
+| D1 Damage test | hard | pass | 100 checks behaved, 40 skipped (sections not declared) |
 | F1 Fact ledger | hard | pass |   WARN colour C1 points at premium row, which is not in the fact base (FACTS.md colour bank) /   WARN colour C2 points at Air Sahara row, which is not in the fact base (FACTS.md colour bank) /   WARN colour C2b points at JetLite staffing row, which is not in the fact base (FACTS.md colour bank) /    |
 | M1 Read-aloud pass done (references/read-aloud-checklist.md); record "Read-aloud pass | bar | pass | Read-aloud pass: done (2026-12-02; found and fixed while reading the lines in order: a source in the middle of an action sentence, a 40 paise figure repeated in the unit maths, a stretch of 60 seconds with no person or "you" in B3 and B11 (small spoken lines added: "The same person might sell you a  |
 | M2 Reader pass done, or skipped with a reason (it needs subagents, which only the user can authorise) | bar | pass | Reader pass: skipped: not authorised (blind readers are subagents; the user has not asked for them) |

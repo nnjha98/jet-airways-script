@@ -1,0 +1,351 @@
+// Builds chain-v4.json for the Jet Airways script (round 12: time order, figure bases, connectives, spoken sources, plain words, on top of round 11). Run: node make-chain-v4.cjs
+// Every quote is a literal piece of SCRIPT-v4.md; lint.js checks that. To change the chain, edit this file and run it again.
+const fs = require('fs');
+const path = require('path');
+const c = JSON.parse(fs.readFileSync(path.join(__dirname, 'chain-v4.base.json'), 'utf8'));
+
+c.version = 'v4';
+c.title = 'The Fall of Jet Airways';
+c.round11 = true;
+c.round12 = true;
+
+// ---------- the core driving loop, the hook, the ladder ----------
+c.cdl = {
+  packaging_question: 'How does an airline die in the middle of an aviation boom?',
+  question: 'How does an airline die in the middle of a boom?',
+  viewer_prior: 'Oil, the cheap rivals or a founder who stole the money grounded it.',
+  question_quote: `So how does an airline die in the middle of a boom`,
+  first_payoff_quote: `On 17 April 2019 the last Jet Airways plane landed`,
+  withheld: [],
+  closed_in: 'B12',
+  candidates: [
+    { question: 'How does an airline die in the middle of a boom? One paradox, one question, one lazy guess killed, a chain of loops.', scores: { specific: 1, breaks_prior: 1, lands_on_viewer: 1, shape_hintable: 1, unspoiled: 1, deliverable: 1, scalable: 1 }, chosen: true },
+    { question: 'How does an airline die in the middle of a boom, and why are its workers still waiting for their dues? (the v2 form: two questions)', scores: { specific: 1, breaks_prior: 1, lands_on_viewer: 1, shape_hintable: 1, unspoiled: 1, deliverable: 1, scalable: 0 } },
+    { question: 'What did Naresh Goyal refuse, and what did it cost? A character story.', scores: { specific: 1, breaks_prior: 1, lands_on_viewer: 0, shape_hintable: 0, unspoiled: 1, deliverable: 0, scalable: 1 } },
+    { question: 'What happened to the people when the planes stopped? An aftermath story.', scores: { specific: 1, breaks_prior: 1, lands_on_viewer: 1, shape_hintable: 0, unspoiled: 1, deliverable: 1, scalable: 0 } },
+  ],
+};
+
+c.ladder = [
+  { rung: 1, promise: 'Why a cheap seat beat a premium airline', payoff_beat: 'B3', payoff_quote: `You can't charge budget prices and carry luxury costs` },
+  { rung: 2, promise: "The pilot's house", seed_quote: `Geetanjalee Parelkar would later put her house up for sale`, payoff_beat: 'B9', payoff_quote: `I have been forced to put up my house in Mumbai for sale` },
+  { rung: 3, promise: 'Two questions to ask when a company says it is matching a cheaper rival', payoff_beat: 'B12', payoff_quote: `ask two things` },
+];
+c.bonuses = [{ what: "The June 2026 ruling on workers' retirement dues", beat: 'B11', quote: `an appeals tribunal ruled that workers' retirement dues` }];
+c.peak_reveal = { beat: 'B11', quote: `That's a haircut of 95 percent` };
+
+c.hero_numbers = [
+  { id: 'N1', beat: 'B3', value: '460 rupees', stake_quote: `Say you fly Delhi to Mumbai`, comparator_quote: `a JetLite seat cost about 460 rupees more to fly than a SpiceJet seat`, landing_quote: `Picture a food truck bolted into the restaurant's kitchen` },
+  { id: 'N2', beat: 'B4', value: '1,032 crore', stake_quote: `But the bill hadn't gone anywhere`, comparator_quote: `IndiGo, a young airline built to be cheap, made a profit of 82 crore`, landing_quote: `Think of the restaurant` },
+  { id: 'N3', beat: 'B5', value: '1,212 crore', stake_quote: `Then oil prices crashed`, comparator_quote: `But that was cheap oil`, landing_quote: `a lucky season for a restaurant that still had every waiter` },
+  { id: 'N4', beat: 'B8', value: '400 crore', stake_quote: `With the banks in charge, the sensible thing was to keep it flying`, comparator_quote: `That emergency money would have bought about five weeks`, landing_quote: `But that left thousands of people with their jobs and their pay in doubt` },
+  { id: 'N5', beat: 'B10', value: '3,000 crore', stake_quote: `What was the hole`, comparator_quote: `That's more than five times the sum alleged`, landing_quote: `like a restaurant that loses money on every table because each seat costs more than it earns` },
+  { id: 'N6', beat: 'B11', value: '95 percent', stake_quote: `But read the plan`, comparator_quote: `Lenders would get about five paise on the rupee`, landing_quote: `a haircut is what a lender writes off and never sees again` },
+];
+
+// ---------- people ----------
+c.humans = [
+  { id: 'H1', name: 'Naresh Goyal', role: 'protagonist', aliases: ['Naresh', 'Goyal'], tags: [`He'd spent a career selling seats for foreign airlines`, `Goyal and his wife`], want_quote: `he wanted to build one in India`, detail_quote: `Goyal banged his fist on the table`, stake_quote: `stepped down from the board` },
+  { id: 'H2', name: 'Geetanjalee Parelkar', role: 'witness', aliases: ['Geetanjalee', 'Parelkar'], tags: [`One was a pilot's`, `a pilot who flew long-haul jets for Jet`, `the pilot Geetanjalee Parelkar`], want_quote: `she had used up her savings`, detail_quote: `a pilot who flew long-haul jets for Jet`, stake_quote: `forced to put up my house in Mumbai for sale`, cost_quote: `Even then, her sister was helping with her loan instalments` },
+];
+
+c.audience = { known_terms: ['crore', 'lakh', 'Supreme Court', 'IndiGo', 'SpiceJet', 'Boeing', 'Reuters', 'Bloomberg', 'State Bank', 'Mumbai', 'Business Standard', 'PTI', 'Tata', 'Etihad'], note: 'never glossed (K7)' };
+
+c.not_cast = ['Jet Airways', 'Jet', 'JetLite', 'Business Standard', 'News Minute', 'The News Minute', 'Reuters', 'Bloomberg', 'PTI', 'Boeing', 'Airways', 'Etihad Airways', 'Etihad', 'Tata Group', 'Tata', 'Air Sahara', 'Air Deccan', 'Sahara', 'Kingfisher', 'Citigroup', 'Heathrow', 'FlightGlobal', 'Supreme Court', 'IndiGo', 'SpiceJet', 'Indian Airlines', 'Enforcement Directorate', 'Canara Bank', 'State Bank', 'Jalan-Kalrock', 'Abu Dhabi', 'London', 'Delhi', 'Mumbai', 'Bangalore', 'Odisha', 'India', 'Indian', 'Indians', 'Diwali', 'Hook', 'Maharaja Infallibility Syndrome', 'Anita', 'But', 'Matching', 'Take', 'Picture', 'Think', 'Say', 'Same', 'Both', 'Leave', 'Over', 'Cutting', 'Still', 'Liquidation', 'Others', 'Pay', 'Leases', 'Lenders', 'Employees', 'Whether', 'Either', 'Their', 'Were', 'Do', 'Oil', 'Two', 'One', 'Staff', 'We', 'Until March', 'Anyone', 'Jalan', 'Kalrock', 'First', 'Fares', 'Costs', 'Cheap', 'Fill', 'Together', 'Yet', 'Who', 'Executives', 'Fuel', 'Airport', 'Mostly', 'Attendees', 'Somewhere', 'Fares dropped', 'All', 'After', 'Etihad owned', 'Goyal', 'In', 'Then', 'So', 'A', 'And', 'Here', 'Let', 'Its', 'Air', 'Seat', 'Our', 'That'];
+
+c.one_off_names = [
+  { name: 'Naresh Goyal', why: "the protagonist's full name, said once when he arrives; every later mention is just Goyal" },
+  { name: 'Gopinath', why: 'the founder of the airline that sold the one-rupee seat: the arrival of the rival that sets the price' },
+  { name: 'Nidhi Chaphekar', why: 'a cabin manager who says what the staff sold to pay the bills: a second witness beside the pilot' },
+  { name: 'Steve Forte', why: 'the former chief executive who gives the case against the founder, in his own words' },
+  { name: 'Anita', why: "the founder's wife, who stepped down with him; named once, as one of the two who left the board" },
+];
+
+c.concepts = [];
+
+c.counted_sets = [
+  { claim_quote: 'ask two things', kind: 'forward', items: ['which of its costs fell when its prices did', "who pays when they don't"] },
+];
+
+c.viewer_stakes = [
+  { beat: 'B0', kind: 'mirror', quote: `If you flew in India before that` },
+  { beat: 'B7', kind: 'you-do-this-too', quote: `and you'd probably take it too` },
+  { beat: 'B11', kind: 'you-do-this-too', quote: `Say you're owed pay by your employer` },
+  { beat: 'B12', kind: 'learning', quote: `Next time a company tells you it's matching a cheaper rival` },
+];
+
+c.persona = {
+  stance: 'earnest about facts and people, aloof about verdicts and heroes',
+  earnest: [
+    { beat: 'B1', quote: `he wanted to build one in India` },
+    { beat: 'B9', quote: `Anyone would expect a pilot like that to find another cockpit within weeks` },
+    { beat: 'B10', quote: `I didn't find his own answer in what I read` },
+    { beat: 'B12', quote: `And the people who were owed it, like the pilot Geetanjalee Parelkar, waited years` },
+  ],
+  aloof: [
+    { beat: 'B1', quote: `Who wouldn't back that man` },
+    { beat: 'B7', quote: `The case for him is real` },
+    { beat: 'B8', quote: `Let's do the arithmetic` },
+  ],
+  sides: [
+    { subject: "the founder's refusals", beat: 'B7', for_quote: `The case for him is real: Jet was his life's work`, against_quote: `The case against: Steve Forte` },
+    { subject: 'the lenders', beat: 'B8', for_quote: `That emergency money would have bought about five weeks`, against_quote: `But three weeks earlier, those same lenders had promised 1,500 crore rupees` },
+  ],
+};
+
+c.figures = [
+  { id: 'F1', kind: 'governing', beat: 'B1', source: 'a sit-down restaurant with a food truck across the road', target: 'a full-service airline against low-cost carriers', quote: `Think of a sit-down restaurant you know, with waiters, a full menu and a proper kitchen`, maps: 'fixed costs of service against a rival who charges far less', touches: [{ beat: 'B3', quote: `Picture a food truck bolted into the restaurant's kitchen` }, { beat: 'B4', quote: `It can send a waiter home for the night` }, { beat: 'B5', quote: `a lucky season for a restaurant that still had every waiter` }, { beat: 'B10', quote: `like a restaurant that loses money on every table` }], stretches: { beat: 'B4', quote: `It can't shrink its dining room or cancel the bill for its lease` } },
+  { id: 'F2', kind: 'gloss', term: 'slot', beat: 'B5', source: 'a permission to land at a fixed time', quote: `A Heathrow slot is permission to land at a fixed time on one of the busiest runways in the world` },
+  { id: 'F3', kind: 'parable', beat: 'B5', source: 'a family that sells its gold for a month of electricity', quote: `Think of a family that sells its gold to pay the electricity bill`, end_quote: `and the gold is gone` },
+  { id: 'F4', kind: 'gloss', term: 'haircut', beat: 'B11', source: 'a write-off', quote: `a haircut is what a lender writes off and never sees again` },
+  { id: 'F6', kind: 'gloss', term: 'lessor', beat: 'B4', source: 'a landlord for planes', quote: `a lessor, the company that owns the plane, wants the rent whether it flies or not` },
+  { id: 'F7', kind: 'parable', beat: 'B11', source: 'an employer who owes you pay', quote: `Say you're owed pay by your employer`, end_quote: `its people joined that line` },
+];
+
+c.jargon = [
+  { term: 'haircut', gloss_quote: `a haircut is what a lender writes off and never sees again` },
+  { term: 'slot', gloss_quote: `A Heathrow slot is permission to land at a fixed time on one of the busiest runways in the world` },
+  { term: 'lessor', gloss_quote: `a lessor, the company that owns the plane, wants the rent whether it flies or not` },
+  { term: 'liquidated', gloss_quote: `ordered Jet liquidated, its assets sold to pay what it owed` },
+];
+
+// ---------- pulls and the old loop ledger ----------
+c.pulls = [
+  { id: 'P1', type: 'motif', beat: 'B0', signal_quote: `your boarding pass carried its name`, touches: [{ beat: 'B8', quote: `On the night of 17 April the last plane landed` }, { beat: 'B9', quote: `A year after the last flight` }], resolve: { beat: 'B12', quote: `Somewhere there may still be a boarding pass that says Jet Airways, kept from one of the last planes that landed` } },
+  { id: 'P2', type: 'jeopardy', beat: 'B0', signal_quote: `Geetanjalee Parelkar would later put her house up for sale`, touches: [{ beat: 'B9', quote: `I have been forced to put up my house in Mumbai for sale` }, { beat: 'B11', quote: `people like the pilot Geetanjalee Parelkar` }], resolve: { beat: 'B12', quote: `like the pilot Geetanjalee Parelkar, waited years` } },
+  { id: 'P3', type: 'prediction', beat: 'B0', signal_quote: `More than 20,000 jobs were suddenly at stake`, touches: [{ beat: 'B8', quote: `After the lenders said no, more than 20,000 jobs were suddenly at stake` }, { beat: 'B9', quote: `But the pay cuts and delays had already begun` }], resolve: { beat: 'B11', quote: `the people who were owed pay waited in the same line` } },
+  { id: 'P4', type: 'pattern', beat: 'B2', signal_quote: `Matching the fares was the obvious move`, touches: [{ beat: 'B4', quote: `Cutting staff is the textbook fix when costs are too high` }, { beat: 'B6', quote: `Oil's the obvious answer` }, { beat: 'B8', quote: `the sensible thing was to keep it flying` }], resolve: { beat: 'B12', quote: `Fares dropped. Costs didn't` } },
+  { id: 'P5', type: 'clock', beat: 'B7', signal_quote: `just over three weeks of flying left`, touches: [{ beat: 'B8', quote: `Jet's fleet fell from 123 aircraft in December to five by the middle of April` }, { beat: 'B8', quote: `But on 16 April the State Bank` }], resolve: { beat: 'B8', quote: `the last plane landed` } },
+];
+
+c.loops = [
+  { id: 'L0', kind: 'spine', question: 'How does an airline die in the middle of a boom?', opened_in: 'B0', open_quote: `So how does an airline die in the middle of a boom`, closed_in: 'B12', close_quote: `You can't charge budget prices and carry luxury costs` },
+  { id: 'L1', kind: 'beat', question: 'What did the premium rest on?', opened_in: 'B0', open_quote: `So how does an airline die in the middle of a boom`, closed_in: 'B1', close_quote: `It lives on diners who will pay extra` },
+  { id: 'L3', kind: 'beat', question: "What was Jet's premium worth?", opened_in: 'B1', open_quote: `so what was Jet's premium worth`, closed_in: 'B2', close_quote: `A budget fare is the last link in that chain` },
+  { id: 'L4', kind: 'beat', question: "Would a budget airline under Jet's roof be run like one?", opened_in: 'B2', open_quote: `but would it ever be run like one`, closed_in: 'B3', close_quote: `You can't charge budget prices and carry luxury costs` },
+  { id: 'L5', kind: 'beat', question: 'Who would let Jet cut its staff?', opened_in: 'B3', open_quote: `but the letters were going out ahead of Diwali`, closed_in: 'B4', close_quote: `You can all come back to work from tomorrow` },
+  { id: 'L6', kind: 'beat', question: 'What would Goyal sell?', opened_in: 'B4', open_quote: `Goyal still had things to sell`, closed_in: 'B5', close_quote: `Goyal kept more than half, and the steering wheel` },
+  { id: 'L7', kind: 'beat', question: 'Did cheap oil fix it?', opened_in: 'B5', open_quote: `But that was cheap oil, a lucky season for a restaurant that still had every waiter`, closed_in: 'B6', close_quote: `IndiGo lost 652 crore rupees` },
+  { id: 'L8', kind: 'beat', question: 'What did Tata want?', opened_in: 'B6', open_quote: `and Goyal had never given that up`, closed_in: 'B7', close_quote: `But Goyal said no to Tata` },
+  { id: 'L9', kind: 'beat', question: 'What happened once the lenders took over?', opened_in: 'B7', open_quote: `just over three weeks of flying left`, closed_in: 'B8', close_quote: `the last plane landed` },
+  { id: 'L10', kind: 'beat', question: 'Whose jobs were at stake?', opened_in: 'B8', open_quote: `And who was left to carry the loss`, closed_in: 'B9', close_quote: `put up my house in Mumbai for sale` },
+  { id: 'L11', kind: 'beat', question: 'Where did the money go?', opened_in: 'B9', open_quote: `Where did the money go`, closed_in: 'B10', close_quote: `That's more than five times the sum alleged` },
+  { id: 'L12', kind: 'beat', question: 'What happened to the company after the last flight?', opened_in: 'B10', open_quote: `but the company wasn't`, closed_in: 'B11', close_quote: `The thing nobody puts on a list of suspects is time` },
+  { id: 'L13', kind: 'beat', question: 'And the waiting?', opened_in: 'B11', open_quote: `Now the liquidator has to make sure people like Parelkar are paid`, closed_in: 'B12', close_quote: `waited years` },
+];
+
+// ---------- the beats ----------
+const B = (id, o) => Object.assign({ id }, o);
+c.beats = [
+  B('B0', { title: 'Hook', arc: ['hook'], compel: 'how does an airline die in the middle of a boom?', compel_quote: `So how does an airline die in the middle of a boom`, compel_kind: 'question', link_to_next: 'THEREFORE', link_why: 'to see how it died in a boom we start with what Jet sold and who paid for it', next_opens_with: 'In 1993 Naresh Goyal' }),
+  B('B1', { title: 'The premium', arc: ['origin', 'rise'], understand: 'Jet sold a premium flight, and a premium costs money on every seat.', care: 'a founder who wanted to build a world-class airline in India', care_type: 'person', care_quote: 'In 1993 Naresh Goyal', change: 'a promise of service -> a premium that only works while people pay it', compel: "so what was Jet's premium worth?", compel_quote: `so what was Jet's premium worth`, compel_kind: 'stake', link_to_next: 'BUT', link_why: 'the premium looked safe; a rival then offered the same seat for one rupee', plant_quote: `It lives on diners who will pay extra`, break_quote: `But in 2003 a man called Gopinath started an airline called Air Deccan`, next_opens_with: 'In 2005 a seat from Bangalore to Delhi' }),
+  B('B2', { title: 'The cheap seat', arc: ['turn'], understand: 'Matching budget fares did not help because the cost of a seat stayed higher.', care: 'a seat for 500 rupees', care_type: 'viewer', care_quote: 'In 2005 a seat from Bangalore to Delhi', change: 'cut fares and survive -> cut fares and lose money on every seat', compel: 'but would it ever be run like one?', compel_quote: `but would it ever be run like one`, compel_kind: 'question', link_to_next: 'THEREFORE', link_why: 'cutting fares was not enough, so Goyal tried to own a cheap airline as well', next_opens_with: 'Air Sahara brought a whole fleet' }),
+  B('B3', { title: 'Be both', headline_quote: `Air Sahara brought a whole fleet to Jet's own`, arc: ['peak'], understand: 'Buying a cheap airline put a food truck inside the restaurant.', care: 'a bargain that came with a warning', care_type: 'scale', care_quote: 'Air Sahara brought a whole fleet to Jet\'s own', change: 'a bargain -> a second cost base', compel: 'but the letters were going out ahead of Diwali', compel_quote: `but the letters were going out ahead of Diwali`, compel_kind: 'stake', link_to_next: 'THEREFORE', link_why: 'losses were mounting, so the board turned to the one lever left, the staff', next_opens_with: 'The first letters went to hundreds of people' }),
+  B('B4', { title: 'Two days', arc: ['response'], understand: "An airline can't send its planes home, so a layoff did not lower its costs.", care: 'cabin crew sacked and taken back in two days', care_type: 'person', care_quote: 'The first letters went to hundreds of people, mostly cabin crew', change: 'cut staff and save -> cut staff and reverse it', compel: 'Goyal still had things to sell', compel_quote: `Goyal still had things to sell`, compel_kind: 'stake', link_to_next: 'THEREFORE', link_why: 'with costs fixed and cash running out, the only thing left was to sell assets', next_opens_with: 'A Heathrow slot is permission to land' }),
+  B('B5', { title: 'Family gold', arc: ['response'], understand: "Etihad's cash bought time and not a lower cost per seat.", care: 'a family that sells its gold', care_type: 'contrast', care_quote: 'A Heathrow slot is permission to land at a fixed time', change: 'a rescue -> a sale of assets that left the bill the same', compel: 'But that was cheap oil, a lucky season for a restaurant that still had every waiter', compel_quote: `But that was cheap oil, a lucky season for a restaurant that still had every waiter`, compel_kind: 'reversal', link_to_next: 'BUT', link_why: 'a record profit looked like the cure; it was cheap oil, not cheaper seats', plant_quote: `Then oil prices crashed`, break_quote: `But that was cheap oil, a lucky season for a restaurant that still had every waiter`, next_opens_with: 'Oil prices climbed again in 2018' }),
+  B('B6', { title: 'Same storm', arc: ['turn'], understand: 'The same oil shock hit both airlines; the one with the cushion survived.', care: 'two airlines in one storm', care_type: 'contrast', care_quote: 'Oil prices climbed again in 2018', change: 'oil as the cause -> oil as the test of the cushion', compel: 'and Goyal had never given that up', compel_quote: `and Goyal had never given that up`, compel_kind: 'promise', link_to_next: 'THEREFORE', link_why: 'with losses mounting, rescuers came with money and a condition', next_opens_with: 'By then Goyal had sold three pairs of Heathrow slots' }),
+  B('B7', { title: 'The steering wheel', arc: ['response', 'blame'], understand: 'Goyal would sell nearly anything except control, and two rescues needed it.', care: 'a founder who would take any money but the kind that cost him control', care_type: 'person', care_quote: 'By then Goyal had sold three pairs of Heathrow slots', change: 'a founder who refuses help -> a founder who sells everything but the controls', compel: 'and just over three weeks of flying left for the fleet', compel_quote: `and just over three weeks of flying left for the fleet`, compel_kind: 'stake', link_to_next: 'THEREFORE', link_why: 'with no rescue signed and the lenders in charge, a deadline starts', next_opens_with: "Jet's fleet fell from 123 aircraft in December to five by the middle of April" }),
+  B('B8', { title: 'Five weeks', arc: ['fall'], understand: 'The lenders refused 400 crore, which would have bought about five weeks.', care: 'a plane that stopped and thousands of jobs', care_type: 'scale', care_quote: "Jet's fleet fell from 123 aircraft in December to five by the middle of April", change: 'the banks as villains -> the banks facing arithmetic', compel: 'more than 20,000 jobs were suddenly at stake', compel_quote: `more than 20,000 jobs were suddenly at stake`, compel_kind: 'feeling', link_to_next: 'THEREFORE', link_why: 'once the planes stopped, the question was who was left with the cost', next_opens_with: 'One of the people left to carry the loss was Geetanjalee Parelkar' }),
+  B('B9', { title: 'The people who waited', arc: ['people'], understand: 'When other costs cannot be cut, pay is the cost that gives, and the staff paid.', care: 'a pilot who put her house up for sale', care_type: 'person', care_quote: 'One of the people left to carry the loss was Geetanjalee Parelkar', change: '20,000 jobs as a number -> one pilot who sold her house', compel: 'Where did the money go?', compel_quote: `Where did the money go`, compel_kind: 'question', link_to_next: 'THEREFORE', link_why: 'the staff were owed pay, so the obvious question was where the money went', next_opens_with: 'That audit was ordered in December 2018' }),
+  B('B10', { title: 'The missing money', arc: ['blame'], understand: 'The fraud case is an allegation and small beside the losses.', care: 'the question everyone asks', care_type: 'viewer', care_quote: 'When a company this big goes down', change: 'a fraud story -> an allegation beside five times as many losses', compel: "The airline was gone, but the company wasn't", compel_quote: `but the company wasn't`, compel_kind: 'stake', link_to_next: 'BUT', link_why: 'the airline was finished, but the company stayed alive in court', plant_quote: `like a restaurant that loses money on every table because each seat costs more than it earns`, break_quote: `The airline was gone, but the company wasn't`, next_opens_with: "Say you're owed pay by your employer" }),
+  B('B11', { title: 'Seven years in line', arc: ['fall', 'people'], understand: 'The company stayed alive on a plan that never flew, and the workers waited in line.', care: 'you, owed pay by your employer', care_type: 'viewer', care_quote: "Say you're owed pay by your employer", change: 'a buyer will fly it -> a plan that never did', compel: "Now the liquidator has to make sure people like Parelkar are paid", compel_quote: `Now the liquidator has to make sure people like Parelkar are paid`, compel_kind: 'resolution', link_to_next: 'THEREFORE', link_why: 'seven years on, the opening question can be answered', next_opens_with: 'Fares dropped' }),
+  B('B12', { title: 'Close', arc: ['verdict', 'lesson'], understand: "You can't charge budget prices and carry luxury costs.", care: 'the opening question and the boarding pass', care_type: 'viewer', care_quote: 'Fares dropped. Costs didn\'t', change: 'a paradox -> a proverb and two questions', closes_spine: true }),
+];
+
+c.promises = [
+  { id: 'PR1', kind: 'title', made: { beat: 'TITLE', quote: 'The Fall of Jet Airways' }, paid: { beat: 'B12', quote: `You can't charge budget prices and carry luxury costs` }, size: 'equal' },
+  { id: 'PR2', kind: 'question', made: { beat: 'B0', quote: `So how does an airline die in the middle of a boom` }, paid: { beat: 'B12', quote: `Fares dropped. Costs didn't` }, size: 'equal' },
+  { id: 'PR3', kind: 'tease', made: { beat: 'B0', quote: `Geetanjalee Parelkar would later put her house up for sale` }, paid: { beat: 'B9', quote: `I have been forced to put up my house in Mumbai for sale` }, size: 'equal' },
+  { id: 'PR4', kind: 'tease', made: { beat: 'B0', quote: `And no, it wasn't just oil` }, paid: { beat: 'B6', quote: `IndiGo lost 652 crore rupees, its first loss since it listed` }, size: 'equal' },
+];
+c.rhetorical = [
+  { beat: 'B1', quote: `Who wouldn't back that man?` },
+  { beat: 'B8', quote: `Were the banks wrong to say no?` },
+  { beat: 'B9', quote: `Where did the money go?` },
+  { beat: 'B10', quote: `What was the hole?` },
+  { beat: 'B12', quote: `Who paid for all this?` },
+];
+
+c.rewards = [
+  { id: 'W0', beat: 'B0', kind: 'surprise', quote: `IndiGo took the same hit that year, and kept flying`, prior_quote: `And no, it wasn't just oil` },
+  { id: 'W1a', beat: 'B1', kind: 'feeling', quote: `he wanted to build one in India` },
+  { id: 'W1', beat: 'B1', kind: 'insight', quote: `It lives on diners who will pay extra` },
+  { id: 'W2a', beat: 'B2', kind: 'answer', quote: `Fares fell, but costs didn't` },
+  { id: 'W2', beat: 'B2', kind: 'insight', quote: `A budget fare is the last link in that chain` },
+  { id: 'W3a', beat: 'B3', kind: 'surprise', quote: `Jet's own executives said the Sahara fleet was poorly maintained`, prior_quote: `It made sense on paper` },
+  { id: 'W3b', beat: 'B3', kind: 'answer', quote: `But SpiceJet still flew a seat for 40 paise less per kilometre` },
+  { id: 'W3', beat: 'B3', kind: 'insight', quote: `You can't charge budget prices and carry luxury costs` },
+  { id: 'W4a', beat: 'B4', kind: 'feeling', quote: `I apologise for all the agony you had to go through for two days` },
+  { id: 'W4', beat: 'B4', kind: 'surprise', quote: `IndiGo, a young airline built to be cheap, made a profit of 82 crore`, prior_quote: `Cutting staff is the textbook fix when costs are too high` },
+  { id: 'W5a', beat: 'B5', kind: 'answer', quote: `Goyal gave up the slots and the loyalty programme instead` },
+  { id: 'W5', beat: 'B5', kind: 'insight', quote: `Etihad's money fixed the bank balance` },
+  { id: 'W6a', beat: 'B6', kind: 'answer', quote: `IndiGo lost 652 crore rupees, its first loss since it listed` },
+  { id: 'W6', beat: 'B6', kind: 'insight', quote: `One had a bill` },
+  { id: 'W7a', beat: 'B7', kind: 'feeling', quote: `That meeting went horribly wrong` },
+  { id: 'W7', beat: 'B7', kind: 'insight', quote: `Goyal never sold the controls` },
+  { id: 'W8a', beat: 'B8', kind: 'feeling', quote: `We will not be able to pay for fuel` },
+  { id: 'W8', beat: 'B8', kind: 'answer', quote: `That emergency money would have bought about five weeks` },
+  { id: 'W9a', beat: 'B9', kind: 'feeling', quote: `I have been forced to put up my house in Mumbai for sale and move to Odisha with my children` },
+  { id: 'W9', beat: 'B9', kind: 'insight', quote: `became the cost that gave` },
+  { id: 'W10a', beat: 'B10', kind: 'answer', quote: `It's about 538 crore rupees` },
+  { id: 'W10', beat: 'B10', kind: 'insight', quote: `That's more than five times the sum alleged` },
+  { id: 'W11a', beat: 'B11', kind: 'surprise', quote: `That's a haircut of 95 percent`, prior_quote: `In 2021 it made sense to hope` },
+  { id: 'W11', beat: 'B11', kind: 'insight', quote: `The thing nobody puts on a list of suspects is time` },
+  { id: 'W12', beat: 'B12', kind: 'insight', quote: `You can't charge budget prices and carry luxury costs` },
+];
+
+// ---------- story shape (S3b), colour, the close ----------
+c.story = {
+  shape: 'domino',
+  override_reason: 'The first true signal row is the suspect list, which the older rule reads as a mystery with a verdict on each suspect. The loop method (references/conflict-loops.md) uses suspects as lazy guesses to kill in the hook or collisions to test inside a loop, not as verdicts at the end, so the spine is the decision chain: each decision made the next one necessary.',
+  chosen_because: 'The decision chain is the spine: a second airline, a layoff taken back, assets sold for time, a rescue refused; each made the next one necessary, and each hands the next loop its constraint.',
+  alternatives: [
+    { shape: 'mystery', why_not: 'a line-up of suspects each given a verdict is what v1 did, and it ended in "partly" five times with no single core' },
+    { shape: 'rise-fall', why_not: 'a plain chronology is what the rival videos already do, and it puts the mechanism before the viewer feels the need for it' },
+  ],
+  signals: {
+    suspect_list: { is: true, evidence: 'the rival videos blame IndiGo, fuel, Goyal\'s control, Etihad, the lenders and fraud; one is titled "Who Killed Jet Airways?"' },
+    single_driver: { is: false, evidence: 'Goyal made some decisive calls (Air Sahara, two refusals) but fares, fuel and the lenders were not his' },
+    external_force: { is: true, evidence: 'low-cost carriers: a seat on IndiGo cost about three rupees a kilometre without fuel against about three for Jet' },
+    decision_chain: { is: true, evidence: 'Air Sahara, the layoff taken back, the assets sold to Etihad, then two refusals of control; each narrowed the next option' },
+  },
+  insight: { claim: 'cost gap', status: 'verified', rival_count: 1, rival_total: 7, source: 'rival-gap.md', note: 'the cost gap itself is sourced in Reuters via Business Standard 2019 (Jet lowered prices without reducing its expensive services), the 2017 per-seat figures (Outlook Business; Bloomberg via Business Standard) and the JetLite 2008 interview; said by 1 of 7 rival videos (the reference winner)' },
+  main_arcs: [
+    { arc: 'rise', beats: ['B1', 'B2', 'B3'], stages: {
+      start: { beat: 'B1', quote: `In 1993 Naresh Goyal launched an airline, Jet Airways, with four leased Boeing jets against the government's Indian Airlines` },
+      struggle: { beat: 'B1', quote: `He'd spent a career selling seats for foreign airlines` },
+      break: { beat: 'B1', quote: `But a world-class airline has a bill` },
+      climb: [{ beat: 'B1', quote: `A meal, a lounge, a bigger crew` }, { beat: 'B3', quote: `Air Sahara brought a whole fleet to Jet's own` }],
+      height: { beat: 'B3', quote: `Together, the two carried about a third of India's domestic passengers` } } },
+    { arc: 'turn', beats: ['B1', 'B2', 'B3', 'B4', 'B5', 'B6'], stages: {
+      before: { beat: 'B2', quote: `In 2005 a seat from Bangalore to Delhi on Air Deccan could cost 500 rupees` },
+      arrival: { beat: 'B2', quote: `SpiceJet and IndiGo followed with cheap seats of their own` },
+      effect: { beat: 'B4', quote: `Jet lost 1,032 crore rupees` },
+      response: { beat: 'B5', quote: `Goyal kept more than half, and the steering wheel` } },
+      contrast: { before_quote: `could cost 500 rupees`, after_quote: `Jet lost 1,032 crore rupees` } },
+    { arc: 'response', beats: ['B4', 'B5', 'B7'], stages: {
+      option: { beat: 'B4', quote: `Cutting staff is the textbook fix when costs are too high` },
+      choice: { beat: 'B4', quote: `the board had voted for it` },
+      cost: { beat: 'B4', quote: `I apologise for all the agony you had to go through for two days` },
+      outcome: { beat: 'B5', quote: `Goyal kept more than half, and the steering wheel` } } },
+    { arc: 'fall', beats: ['B8', 'B9', 'B10', 'B11'], stages: {
+      crack: { beat: 'B8', quote: `Jet's fleet fell from 123 aircraft in December to five by the middle of April` },
+      spiral: [{ beat: 'B8', quote: `So Jet stopped flying` }, { beat: 'B11', quote: `But it never flew` }],
+      floor: { beat: 'B11', quote: `ordered Jet liquidated` } } },
+  ],
+};
+
+c.colour = [
+  { id: 'C1', beat: 'B4', kind: 'quote', status: 'V', quote: `premium travel was falling, because companies were tightening their belts`, source: 'Business Standard 2009-01-16, a Jet vice-president (revenue management)', fact: 'premium row' },
+  { id: 'C2', beat: 'B3', kind: 'quote', status: 'V', quote: `We got a 40% discount`, source: 'Business Standard 2007, Goyal on the record', fact: 'Air Sahara row' },
+  { id: 'C2b', beat: 'B3', kind: 'detail', status: 'V', quote: `The same person might sell you a ticket, check your bag, work the gate and wheel the stepladder`, source: 'Business Standard 2008-02-25, the JetLite chief executive', fact: 'JetLite staffing row' },
+  { id: 'C3', beat: 'B4', kind: 'quote', status: 'V', quote: `I apologise for all the agony you had to go through for two days`, source: 'BS/PTI 2008-12-10, Goyal at a midnight press conference', fact: '2008 layoff row' },
+  { id: 'C4', beat: 'B5', kind: 'detail', status: 'V', quote: `Goyal kept more than half, and the steering wheel`, source: 'Business Standard 2013-04-24 (Etihad checks into Jet with 24% stake)', fact: '2013 Etihad row' },
+  { id: 'C6', beat: 'B7', kind: 'scene', status: 'REPORTED', quote: `According to attendees, Goyal banged his fist on the table`, source: 'Reuters via Business Standard, 2019 (attendees, unnamed)', fact: 'C-04' },
+  { id: 'C7', beat: 'B8', kind: 'quote', status: 'V', quote: `We will not be able to pay for fuel`, source: 'Jet Airways statement, 17 April 2019 (Airline Ratings)', fact: 'grounding row' },
+  { id: 'C8', beat: 'B9', kind: 'first_hand', status: 'V', quote: `I have been forced to put up my house in Mumbai for sale and move to Odisha with my children`, source: 'Business Standard 2020-04-17, Parelkar on the record', fact: 'Parelkar row' },
+  { id: 'C9', beat: 'B11', kind: 'quote', status: 'V', quote: `peculiar and alarming`, source: 'LiveLaw 2024-11-07 (the Supreme Court order)', fact: 'SC order row' },
+];
+
+c.close = {
+  thesis_quote: `You can't charge budget prices and carry luxury costs`,
+  stated_before: { beat: 'B3', quote: `You can't charge budget prices and carry luxury costs` },
+  use_quote: `ask two things`,
+  return_quote: `Somewhere there may still be a boarding pass that says Jet Airways, kept from one of the last planes that landed`,
+  recall: [
+    { ask: 'Why could matching the fares not save Jet?', said_in: 'B2', answer_quote: `Fares fell, but costs didn't`, restated_in: 'B12', restated_quote: `Fares dropped. Costs didn't` },
+    { ask: 'Who waited for pay?', said_in: 'B11', answer_quote: `the people who were owed pay waited in the same line`, restated_in: 'B12', restated_quote: `the people who were owed it, like the pilot Geetanjalee Parelkar, waited years` },
+    { ask: 'Was it just oil?', said_in: 'B6', answer_quote: `One had a cushion. One had a bill`, restated_in: 'B12', restated_quote: `One airline had a cushion. The other had a bill` },
+    { ask: 'Who paid when the other costs would not move?', said_in: 'B9', answer_quote: `Pay did`, restated_in: 'B12', restated_quote: `Pay did` },
+  ],
+};
+
+// ---------- round 10 conflict loops, with the round 11 fields ----------
+c.figure_bases = [{
+  id: 'rupees-a-seat', unit: 'rupees a seat, Delhi to Mumbai',
+  entries: [
+    { beat: 'B3', quote: `a JetLite seat cost about 460 rupees more to fly than a SpiceJet seat`, names: ['JetLite', 'SpiceJet'], year: '2008' },
+    { beat: 'B6', quote: `a Jet seat had cost about 1,200 rupees more to fly from Delhi to Mumbai than an IndiGo seat`, names: ['Jet', 'IndiGo'], year: '2017' },
+  ],
+  contrast_quote: `That's Jet against IndiGo, not JetLite against SpiceJet`,
+}];
+
+c.conflict = {
+  core: {
+    intent: "Jet was built for people who would pay extra to fly well; when India began paying for itself, Jet cut its fares and kept its costs, so every flight started behind, and each way out (a second airline, a layoff, a Gulf partner, a founder's refusal) added cost, was taken back, sold an asset or was refused.",
+    proverb: "You can't charge budget prices and carry luxury costs.",
+    proverb_quote: `you can't charge budget prices and carry luxury costs`,
+    archetype: 'A',
+    said_before: { beat: 'B3', quote: `You can't charge budget prices and carry luxury costs` },
+    climax_beat: 'B8',
+  },
+  macro: {
+    status_quo: { beat: 'B1', quote: `It lives on diners who will pay extra` },
+    disruption: { beat: 'B2', quote: `SpiceJet and IndiGo followed with cheap seats of their own` },
+    gears: { beat: 'B6', quote: `Same storm, two airlines` },
+    upgraded: { beat: 'B12', quote: `You can't charge budget prices and carry luxury costs` },
+  },
+  hook: {
+    subject: 'Jet Airways',
+    anchor_quote: `On 17 April 2019 the last Jet Airways plane landed`,
+    desire_quote: `Jet started against the government's own airline`,
+    expected_quote: `By 2012 more than one domestic passenger in four chose it`,
+    rug_quote: `But it was grounded in the middle of a boom`,
+    lazy_quote: `And no, it wasn't just oil`,
+    proof_quote: `IndiGo took the same hit that year, and kept flying`,
+    credibility_quote: `Geetanjalee Parelkar would later put her house up for sale`,
+    handoff_quote: `So how does an airline die in the middle of a boom`,
+  },
+  not_loops: [],
+  physical_extra: ['airline', 'airlines', 'reservation system', 'fleet', 'letters', 'books', 'audit', 'auditors', 'court', 'cockpit', 'payroll', 'slots', 'plan', 'seat', 'seats', 'stepladder', 'lounge', 'meal', 'crew', 'waiter', 'kitchen', 'restaurant', 'lease'],
+  loops: [
+    { id: 'K1', beat: 'B1', baseline_quote: `In 1993 Naresh Goyal launched an airline, Jet Airways, with four leased Boeing jets against the government's Indian Airlines`, commit_quote: `Who wouldn't back that man`, collision_quote: `But a world-class airline has a bill`, action_quote: `Jet sold that comfort at a premium`, backfire_quote: `Yet a premium lasts only while someone will pay it`, payoff_quote: `It lives on diners who will pay extra`, handoff_quote: `By 2005 it had promised a few seats on every flight for one rupee, so what was Jet's premium worth`,
+      anchors: [{ kind: 'object', quote: `four leased Boeing jets against the government's Indian Airlines` }, { kind: 'schema', quote: `Think of a sit-down restaurant you know, with waiters, a full menu and a proper kitchen` }],
+      serves: 'builds', serves_why: 'sets out the premium cost base that the core says cannot sell budget fares',
+      hinge: { kind: 'constraint', s1_quote: `But in 2003 a man called Gopinath started an airline called Air Deccan`, s2_quote: `By 2005 it had promised a few seats on every flight for one rupee, so what was Jet's premium worth` } },
+    { id: 'K2', beat: 'B2', baseline_quote: `In 2005 a seat from Bangalore to Delhi on Air Deccan could cost 500 rupees`, commit_quote: `Matching the fares was the obvious move`, collision_quote: `But Jet had two honest options, and neither was cheap`, action_quote: `He cut Jet's fares and kept the meals, the lounges and the crew`, backfire_quote: `Fares fell, but costs didn't`, payoff_quote: `Cheap isn't a price`, handoff_quote: `He renamed it JetLite, a budget airline under Jet's own roof, but would it ever be run like one`,
+      anchors: [{ kind: 'object', quote: `a seat from Bangalore to Delhi on Air Deccan` }, { kind: 'unit', quote: `could cost 500 rupees` }],
+      serves: 'proves', serves_why: 'a cheap fare is the last link of a whole way of running an airline, which the core says cannot be copied alone',
+      hinge: { kind: 'decision', s1_quote: `In April 2007 he bought Air Sahara for 1,450 crore rupees, less than the price first agreed`, s2_quote: `He renamed it JetLite, a budget airline under Jet's own roof, but would it ever be run like one` } },
+    { id: 'K3', beat: 'B3', baseline_quote: `Air Sahara brought a whole fleet to Jet's own`, commit_quote: `It made sense on paper, and Goyal said so himself`, collision_quote: `But Jet's own executives said the Sahara fleet was poorly maintained`, action_quote: `So Jet cut JetLite's costs`, backfire_quote: `But SpiceJet still flew a seat for 40 paise less per kilometre`, payoff_quote: `You can't charge budget prices and carry luxury costs`, handoff_quote: `The company said that would save about a million dollars a month, but the letters were going out ahead of Diwali`,
+      anchors: [{ kind: 'object', quote: `The same person might sell you a ticket, check your bag, work the gate and wheel the stepladder` }, { kind: 'unit', quote: `Flying one seat one kilometre fell from 4.30 rupees to 2.90` }, { kind: 'schema', quote: `Picture a food truck bolted into the restaurant's kitchen` }],
+      serves: 'complicates', serves_why: 'the second airline added a second cost base instead of lowering the first, and states the core',
+      hinge: { kind: 'decision', s1_quote: `In October 2008, with losses mounting, Jet's board decided to sack about one in every seven of its staff`, s2_quote: `The company said that would save about a million dollars a month, but the letters were going out ahead of Diwali` } },
+    { id: 'K4', beat: 'B4', baseline_quote: `The first letters went to hundreds of people, mostly cabin crew`, commit_quote: `Cutting staff is the textbook fix when costs are too high, and the board had voted for it`, collision_quote: `But the sacked crew protested, ministers attacked the airline, and at midnight Goyal held a press conference`, action_quote: `So Jet agreed to take everyone back`, backfire_quote: `But the bill hadn't gone anywhere`, payoff_quote: `It can't shrink its dining room or cancel the bill for its lease`, handoff_quote: `Goyal still had things to sell`,
+      anchors: [{ kind: 'object', quote: `The first letters went to hundreds of people, mostly cabin crew` }, { kind: 'unit', quote: `Jet lost 1,032 crore rupees` }, { kind: 'schema', quote: `Think of the restaurant` }],
+      serves: 'proves', serves_why: 'a layoff could not touch the fixed costs, because the crew and the planes are the bill',
+      hinge: { kind: 'decision', s1_quote: `Goyal still had things to sell`, s2_quote: `First he sold Etihad Airways of Abu Dhabi three pairs of landing rights at London's Heathrow airport, and leased them back` } },
+    { id: 'K5', beat: 'B5', baseline_quote: `A Heathrow slot is permission to land at a fixed time on one of the busiest runways in the world`, commit_quote: `It looked like a rescue: about 2,000 crore rupees for a quarter of Jet, and a stake in its frequent-flyer programme`, collision_quote: `But the deal was held up over Etihad's demand for more say in running the airline`, action_quote: `Goyal kept more than half, and the steering wheel`, backfire_quote: `But none of it touched what a seat cost to fly`, payoff_quote: `Etihad's money fixed the bank balance`, handoff_quote: `But that was cheap oil, a lucky season for a restaurant that still had every waiter`,
+      anchors: [{ kind: 'object', quote: `A Heathrow slot is permission to land at a fixed time on one of the busiest runways in the world` }, { kind: 'unit', quote: `about 2,000 crore rupees for a quarter of Jet` }, { kind: 'schema', quote: `Think of a family that sells its gold to pay the electricity bill` }],
+      serves: 'proves', serves_why: 'the sale of assets bought time and left the cost per seat where it was',
+      hinge: { kind: 'constraint', s1_quote: `Then oil prices crashed, and Jet made 1,212 crore rupees in the year to March 2016`, s2_quote: `But that was cheap oil, a lucky season for a restaurant that still had every waiter` } },
+    { id: 'K6', beat: 'B6', baseline_quote: `Oil prices climbed again in 2018, and every Indian airline paid more for fuel`, commit_quote: `Oil's the obvious answer`, collision_quote: `But in the quarter to September IndiGo lost 652 crore rupees, its first loss since it listed`, action_quote: `Goyal cut where he could`, backfire_quote: `But the savings were small beside the losses, and soon Jet was paying salaries in instalments`, payoff_quote: `Jet had 1.2 billion dollars more debt than cash`, handoff_quote: `The condition was full control, which meant Goyal stepping down, and Goyal had never given that up`,
+      anchors: [{ kind: 'object', quote: `every Indian airline paid more for fuel` }, { kind: 'unit', quote: `a Jet seat had cost about 1,200 rupees more to fly from Delhi to Mumbai than an IndiGo seat` }],
+      serves: 'proves', serves_why: 'the same shock hit both airlines and only the cost gap and the cushion separate them',
+      hinge: { kind: 'decision', s1_quote: `In November 2018 the Tata Group offered to buy a stake`, s2_quote: `The condition was full control, which meant Goyal stepping down, and Goyal had never given that up` } },
+    { id: 'K7', beat: 'B7', baseline_quote: `By then Goyal had sold three pairs of Heathrow slots, a stake in the frequent-flyer programme and a quarter of the airline`, commit_quote: `Any sane founder with an airline burning cash would take the next rescue`, collision_quote: `But Goyal said no to Tata`, action_quote: `In March, Etihad offered new money if the founding family's stake were capped at 22 percent`, backfire_quote: `But Goyal didn't want a cap`, payoff_quote: `Goyal never sold the controls`, handoff_quote: `The lenders took over with a promise of fresh money, and just over three weeks of flying left for the fleet`,
+      anchors: [{ kind: 'object', quote: `Goyal banged his fist on the table` }, { kind: 'unit', quote: `the founding family's stake were capped at 22 percent` }],
+      serves: 'builds', serves_why: 'a founder who sold assets but refused to give up control, which is why the last rescues were refused',
+      hinge: { kind: 'decision', s1_quote: `On 25 March 2019 Goyal and his wife, Anita, stepped down from the board`, s2_quote: `The lenders took over with a promise of fresh money, and just over three weeks of flying left for the fleet` } },
+    { id: 'K8', beat: 'B8', baseline_quote: `Jet's fleet fell from 123 aircraft in December to five by the middle of April`, commit_quote: `With the banks in charge, the sensible thing was to keep it flying`, collision_quote: `But on 16 April the State Bank told Jet it couldn't consider its request for 400 crore rupees of emergency money`, action_quote: `So Jet stopped flying`, backfire_quote: `But that left thousands of people with their jobs and their pay in doubt`, payoff_quote: `That emergency money would have bought about five weeks`, handoff_quote: `And who was left to carry the loss`,
+      anchors: [{ kind: 'object', quote: `On the night of 17 April the last plane landed` }, { kind: 'unit', quote: `Jet had lost more than 1,000 crore rupees in each of its last three reported quarters` }],
+      serves: 'proves', serves_why: 'a bridge of that size could not have held while the cost of a seat stayed high',
+      hinge: { kind: 'constraint', s1_quote: `After the lenders said no, more than 20,000 jobs were suddenly at stake`, s2_quote: `One of the people left to carry the loss was Geetanjalee Parelkar, a pilot who flew long-haul jets for Jet` } },
+    { id: 'K9', beat: 'B9', baseline_quote: `One of the people left to carry the loss was Geetanjalee Parelkar, a pilot who flew long-haul jets for Jet`, commit_quote: `Anyone would expect a pilot like that to find another cockpit within weeks`, collision_quote: `But the pay cuts and delays had already begun`, action_quote: `Others sold what they had`, backfire_quote: `But the airline's slots were gone fast: IndiGo and SpiceJet took over most of them at the best airports`, payoff_quote: `Pay did`, handoff_quote: `Where did the money go`,
+      anchors: [{ kind: 'object', quote: `put up my house in Mumbai for sale` }, { kind: 'unit', quote: `about 4,000 people were still on Jet's rolls` }],
+      serves: 'complicates', serves_why: 'when the other costs could not be cut, the staff paid for the gap',
+      hinge: { kind: 'decision', s1_quote: `The State Bank had already ordered a forensic audit of Jet's books, after a whistleblower's complaint`, s2_quote: `That audit was ordered in December 2018, months before the last flight` } },
+    { id: 'K10', beat: 'B10', baseline_quote: `That audit was ordered in December 2018, months before the last flight`, commit_quote: `When a company this big goes down, you've probably heard the obvious answer: somebody took the money`, collision_quote: `But the case that exists is small`, action_quote: `Still, in September 2023 the Enforcement Directorate announced it'd arrested Goyal, alleging that bank money had gone out through bogus expenses`, backfire_quote: `But no court has found it proved`, payoff_quote: `That's more than five times the sum alleged`, handoff_quote: `The airline was gone, but the company wasn't`,
+      anchors: [{ kind: 'object', quote: `That audit was ordered in December 2018, months before the last flight` }, { kind: 'unit', quote: `6 paise in every rupee` }, { kind: 'schema', quote: `like a restaurant that loses money on every table` }],
+      serves: 'proves', serves_why: 'the alleged sum is small beside the losses that the cost gap produced',
+      hinge: { kind: 'constraint', s1_quote: `The airline was gone, but the company wasn't`, s2_quote: `Everyone it owed, from banks to pilots, was about to be handed a place in a line` } },
+    { id: 'K11', beat: 'B11', baseline_quote: `Say you're owed pay by your employer, and the employer goes bust`, commit_quote: `In 2021 it made sense to hope`, collision_quote: `But read the plan`, action_quote: `The plan promised Jet back in the air by late 2022`, backfire_quote: `But it never flew`, payoff_quote: `Every month the plan sat on paper, someone paid for it`, handoff_quote: `Now the liquidator has to make sure people like Parelkar are paid`,
+      anchors: [{ kind: 'object', quote: `A group called Jalan-Kalrock had won the bid` }, { kind: 'unit', quote: `the lenders paid about 22 crore rupees a month` }, { kind: 'schema', quote: `Say you're owed pay by your employer` }],
+      serves: 'complicates', serves_why: 'the years nobody listed as a suspect are the cost that fell on the people at the back of the line',
+      hinge: { kind: 'decision', s1_quote: `But a ruling isn't a payment`, s2_quote: `Now the liquidator has to make sure people like Parelkar are paid` } },
+  ],
+};
+
+delete c.experience;
+fs.writeFileSync(path.join(__dirname, 'chain-v4.json'), JSON.stringify(c, null, 2));
+console.log('wrote chain-v4.json');

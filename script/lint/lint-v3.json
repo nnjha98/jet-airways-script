@@ -34,7 +34,7 @@
     },
     "fails": 0,
     "warns": 0,
-    "passes": 94,
+    "passes": 95,
     "score": 1,
     "experience": {
       "hedge_per_100": 0.08,
@@ -94,7 +94,8 @@
       "AH": 1,
       "AI": 1,
       "AJ": 1,
-      "AK": 1
+      "AK": 1,
+      "AL": 1
     }
   },
   "results": [
@@ -755,6 +756,13 @@
       "status": "PASS",
       "title": "Verbs over nouns: few static corporate nouns (balance sheet, synergise, operations, exposure); someone does something instead",
       "detail": "0 static nouns"
+    },
+    {
+      "lesson": "AL",
+      "id": "TL0",
+      "status": "PASS",
+      "title": "Round 12 (time order, figure bases, connectives, spoken sources, plain words) applies to a chain that declares round12",
+      "detail": "chain predates round 12: TL1, FB1 and EA7 to EA10 do not run"
     }
   ],
   "quantities": [
