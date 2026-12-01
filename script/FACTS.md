@@ -104,6 +104,8 @@ Source ids: S-xx = `sources/xx-*.txt`; R2-xx = `sources/round2/xx-*.txt`. Run 20
 | C-09 | Everyone at the company was invited to his 1988 wedding at the Taj Palace | scene | REPORTED | S-35 | the people theme | attribute |
 | C-10 | Lessors flew in from Dublin, Singapore and Dubai | detail | REPORTED | S-10 | collision | attribute |
 | C-11 | Mallya tweeted sympathy for Goyal "a few days" before | detail | REPORTED | S-35 | twin theme | one clause |
+| C-12 | "Impossible was not a word in his lexicon" (a former Jet Airways employee) | quote | REPORTED | S-35 BS 2019-04-20 | the strength that breaks the man (v5, B1 and B7) | spoken as "a former employee recalled that"; B7 answers it |
+| C-13 | Goyal "had a remarkable memory and knew every single employee's name" (Himmat Anand, a former executive) | detail | REPORTED | S-35 BS 2019-04-20 | the man who then sacked one in seven (v5, B4) | spoken as "a former executive said that" |
 
 ## Story signals
 
@@ -246,7 +248,7 @@ Why: v2 is built as conflict loops (`references/conflict-loops.md`). Each loop n
 | Claim | Finding |
 |---|---|
 | A 40-year government monopoly that Jet beat | sources give 1989, 1991 or 1994 for the monopoly's end, and Jet's 1993 launch came into Indian Airlines' market; no "40-year" figure sourced |
-| "4 out of 10 Indian flyers" (44 percent, then 36 percent) | the 44 percent figure is in no page saved; the sourced figure is 28 percent by early 2012 ("more than one passenger in four") |
+| "4 out of 10 Indian flyers" (44 percent, then 36 percent) | 44 percent for 2003-04 and 27.7 percent around 2007 are in the News Minute page (S-06, citing DGCA), but Business Standard (S-35) calls 28 percent in early 2012 the peak; the two bases cannot be reconciled, so only the Business Standard figure is spoken; 36 percent is in no page. (Corrected 2026-12-04: the v4 note said the 44 percent figure was in no saved page, which was wrong.) |
 | 6 cabin crew against 4 on a full-service flight | no source (the second time it is rejected) |
 | Corporate bosses paid for Jet's business class with company money | no data; only a vice-president saying companies cut premium travel in 2009 |
 | A "ten-year" commercial lease for the restaurant | no source; the picture says "its lease" |
@@ -279,3 +281,30 @@ Why: v2 is built as conflict loops (`references/conflict-loops.md`). Each loop n
 | "Parelkar and thousands of colleagues were still waiting for the cash to actually reach them" (seven years after the last flight) | no saved page says whether or when anyone was paid; Parelkar's own dues are not in the sources; only her April 2020 account |
 | "a third of India's domestic flights" | the 33 percent is a passenger share, not a share of flights |
 | "ahead of the banks" for the retirement dues | the tribunal's wording is "outside the liquidation pool" (Business Today 2026-07-01); "ahead of" is an inference |
+
+## Round 7 additions (2026-12-04, for v5; checks of the audit of v2, v3 and v4 against the saved pages)
+
+| Fact | Status | Source |
+|---|---|---|
+| Gopinath, 5 May 2005: "I would want the seat to go to say a retired person in Bangalore who might want to visit his daughter in Delhi"; "This is no gimmick"; "each flight will have about three seats that will be offered at Re 1" | [V] | Business Standard 2005-05-05 (sources/round4/12) |
+| A Bloomberg column: "Indians won't pay a premium of even 1 rupee per kilometer for hot meals and cold towels. After all, they're paying 2 rupees for a pilot, aren't they?" (opinion) | [V] (opinion, attributed) | Bloomberg via BS 2018-08-10 (sources/round4/13) |
+| Budget airlines gave "first-time flyers a new opportunity and middle-class families an alternative to full-service carriers that offered lounges and free meals on board" | [V] | Bloomberg via BS 2018-08-10 (sources/round3/08) |
+| Steve Forte: "Goyal did not want to relinquish control of anything, with predictable results"; "Maharaja Infallibility Syndrome" | [REPORTED] (opinion) | BS 2019-04-20 (S-35) |
+| Goyal "once told me that whenever someone told him that everything was okay and he should not worry, that was when he started to worry" (Forte); Goyal "believed in planting spies at all levels" who told him what he wanted to hear (Forte) | [REPORTED] (opinion) | BS 2019-04-20 (S-35); not used in v5 |
+| 6 May 2024: the Bombay High Court granted Goyal two months of interim medical bail in the money laundering case; the plea rested on medical and humanitarian grounds, that he and his wife both have cancer; a surety of Rs 1 lakh | [V-search] | search summaries of Business Standard, Verdictum, Free Press Journal, Bar and Bench, LiveLaw (the court's order list) 2024-05-06/07 |
+| Anita Goyal's death on 16 May 2024 | not confirmed | nothing in the search results; not spoken |
+| Jet's June 2018 order for 75 Boeing 737 Max (about $8.8 billion) while its debt was rising | [V] | Bloomberg via BS 2018-08-10 (sources/round3/08); not used |
+
+## Claims from the latest audit (latest_learnings.txt) that did NOT survive checking (2026-12-04)
+
+| Claim | Finding |
+|---|---|
+| "4 Boeing 737s beating a 40-year monopoly to carry 4 in 10 flyers" | the 40-year monopoly and 4 in 10 are not sourced (see the correction above) |
+| "6 cabin crew standing in the aisle instead of 4" | no source (the third time it is offered) |
+| Air Deccan "99% of Indians locked outside the airport gates" | no saved page gives it |
+| "Goyal faced an ugly choice ... shrink Jet into a small luxury airline or tear up the model" as his motive | no source gives his motive; the script states the two options as a description of the choice and says what he did |
+| "Goyal kept 51 percent and full control" | the source says Indian nationals kept "effective control" |
+| "Parelkar and thousands of colleagues were still waiting for the cash" | no source says whether or when anyone was paid |
+| "Etihad got its quarter. Goyal kept more than half" is "dilution" of 24 and 51 | the audit is right that exact figures read better; both are sourced and are spoken in v5 |
+
+- Correction (2026-12-04, while writing v5): an earlier draft of B8 said the quashed RBI circular "let banks restructure" loans. The source says the opposite of "let": the circular "ended all debt recast plans even on a one-day default", and PTI's claim is that quashing it left the banks "with no leeway to restructure the loan and pay the promised Rs 1,500 crore". v5 says only "a Reserve Bank circular on bad loans" and attributes the effect to PTI. (sources/round3/01)
