@@ -11,3 +11,14 @@ Voice-over scripts for a YouTube explainer on why Jet Airways collapsed, with th
 - `sources/`: URL lists and indexes only. Saved article text is not published.
 
 Status: the lint gates pass for v4; the blind-reader pass was skipped; nothing has been tested on viewers.
+
+## Research behind the script
+
+- `research/report.md`: the research brief built from 7 rival YouTube videos, with the timeline (each row links to the video at the second it was said) and the points rivals disagree on.
+- `research/rival-gap.md`: what the rival videos cover and what none of them say.
+- `research/synthesis.json`: the structured synthesis behind the brief.
+- `research/extractions/`: per-video summaries of the rivals.
+- `research/search.json`: the search queries and the videos found.
+- `script/FACTS.md`: the verified fact base used for v2 to v4, with the claims that did not survive checking.
+
+Not published: the rival transcripts and the saved article text (other people's text). `sources/` lists the URLs.

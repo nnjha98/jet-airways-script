@@ -1,0 +1,577 @@
+{
+  "key": "S8",
+  "relevance": {
+    "about_topic": true,
+    "share": "most",
+    "note": "The source provides a comprehensive chronological history of Jet Airways from its inception to its liquidation and the legal troubles of its founder."
+  },
+  "summary": "The video chronicles the journey of Naresh Goyal, who rose from a travel agency cashier to building Jet Airways, India's premier private airline. It details the airline's golden era, its strategic mistakes like the Air Sahara acquisition, and the rise of low-cost competitors like IndiGo. Ultimately, the airline collapsed due to debt, high fuel costs, and mismanagement, leading to the founder's arrest and the company's liquidation.",
+  "events": [
+    {
+      "date": "1949",
+      "sort_key": "1949",
+      "what": "Naresh Goyal was born in Sangrur, Punjab.",
+      "who": "Naresh Goyal",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "1949, संगरूर, पंजाब। एक जेवर के कारोबारी के घर बेटा पैदा होता है।",
+      "t": "01:38",
+      "verified": true,
+      "seconds": 98.44,
+      "id": "S8-e1"
+    },
+    {
+      "date": "1967",
+      "sort_key": "1967",
+      "what": "At age 18, Naresh started working as a cashier at East West Agencies in Delhi.",
+      "who": "Naresh Goyal",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "1967, 18 साल की उम्र। दिल्ली। रिश्ते के उसी मामा की travel agency East West Agencies। काम cashier का।",
+      "t": "02:40",
+      "verified": true,
+      "seconds": 160.62,
+      "id": "S8-e2"
+    },
+    {
+      "date": "1974",
+      "sort_key": "1974",
+      "what": "Naresh Goyal opened his own company, Jet Air, to act as a General Sales Agent.",
+      "who": "Naresh Goyal",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "1974 उन्होंने अपनी company खोली Jet Air।",
+      "t": "03:11",
+      "verified": true,
+      "seconds": 191.2,
+      "id": "S8-e3"
+    },
+    {
+      "date": "1980s",
+      "sort_key": "1980",
+      "what": "Naresh Goyal married Anita.",
+      "who": "Naresh Goyal and Anita",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "शादी 1980 के दशक में हुई।",
+      "t": "03:44",
+      "verified": true,
+      "seconds": 224.46,
+      "id": "S8-e4"
+    },
+    {
+      "date": "1993-05-05",
+      "sort_key": "1993-05-05",
+      "what": "Jet Airways took its first flight from Mumbai runway with a Boeing 737.",
+      "who": "Jet Airways",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "1993, 5 May। मुंबई के runway से एक Boeing 737 उड़ान भरता है।",
+      "t": "05:50",
+      "verified": true,
+      "seconds": 320.24,
+      "id": "S8-e5"
+    },
+    {
+      "date": "2004",
+      "sort_key": "2004",
+      "what": "Jet Airways expanded internationally, first to Colombo and then to London.",
+      "who": "Jet Airways",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "2004, Jet ने सरहद पार की। पहले Colombo, फिर London तक।",
+      "t": "07:24",
+      "verified": true,
+      "seconds": 444.481,
+      "id": "S8-e6"
+    },
+    {
+      "date": "2005",
+      "sort_key": "2005",
+      "what": "Jet Airways launched its IPO, raising approximately 1900 crore rupees.",
+      "who": "Jet Airways",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "2005, IPO। बाजार टूट पड़ा। करीब 1900 करोड़ रुपए जुटे।",
+      "t": "07:24",
+      "verified": true,
+      "seconds": 444.481,
+      "id": "S8-e7"
+    },
+    {
+      "date": "2007",
+      "sort_key": "2007",
+      "what": "The deal to acquire Air Sahara (renamed JetLite) was finalized for approximately 34 crore dollars.",
+      "who": "Jet Airways",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "2007 में deal पक्की हुई। करीब 34 करोड़ dollar में।",
+      "t": "09:35",
+      "verified": true,
+      "seconds": 575.861,
+      "id": "S8-e8"
+    },
+    {
+      "date": "2013",
+      "sort_key": "2013",
+      "what": "Etihad Airways purchased a 24% stake in Jet Airways for approximately 32 crore dollars.",
+      "who": "Etihad Airways",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "2013, गोयल को पैसों की सख्त जरूरत थी। अबू धाबी की Etihad ने Jet की 24 फीसदी हिस्सेदारी खरीदी। करीब 32 करोड़ dollar में।",
+      "t": "13:25",
+      "verified": true,
+      "seconds": 805.398,
+      "id": "S8-e9"
+    },
+    {
+      "date": "2019-03",
+      "sort_key": "2019-03",
+      "what": "Naresh Goyal left his position as chairman.",
+      "who": "Naresh Goyal",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "March 2019, जिस कुर्सी पर गोयल 25 साल बैठे थे, वह कुर्सी उन्हें छोड़नी पड़ी।",
+      "t": "13:56",
+      "verified": true,
+      "seconds": 871.698,
+      "id": "S8-e10"
+    },
+    {
+      "date": "2019-04-17",
+      "sort_key": "2019-04-17",
+      "what": "The final flight of Jet Airways operated from Amritsar to Mumbai.",
+      "who": "Jet Airways",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "17 April 2019, रात अमृतसर से मुंबई, Jet Airways की आखिरी उड़ान।",
+      "t": "15:05",
+      "verified": true,
+      "seconds": 905.838,
+      "id": "S8-e11"
+    },
+    {
+      "date": "2023-05",
+      "sort_key": "2023-05",
+      "what": "CBI filed an FIR following a complaint from Canara Bank.",
+      "who": "CBI",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "2023 मई। CBI एक FIR दर्ज करती है। शिकायत Canara Bank की।",
+      "t": "18:13",
+      "verified": true,
+      "seconds": 1093.72,
+      "id": "S8-e12"
+    },
+    {
+      "date": "2023-09-01",
+      "sort_key": "2023-09-01",
+      "what": "Naresh Goyal was arrested by the ED in Mumbai.",
+      "who": "Naresh Goyal",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "1 सितंबर 2023। मुंबई में ED का दफ्तर। घंटों की पूछताछ और फिर गिरफ्तारी।",
+      "t": "18:46",
+      "verified": true,
+      "seconds": 1126.56,
+      "id": "S8-e13"
+    },
+    {
+      "date": "2024-01",
+      "sort_key": "2024-01",
+      "what": "Naresh Goyal appeared in court in a distressed state.",
+      "who": "Naresh Goyal",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "जनवरी 2024। judge सुन रहे हैं, वकील चुप है और वह बूढ़ा आदमी रो रहा है।",
+      "t": "00:00",
+      "verified": true,
+      "seconds": 0.16,
+      "id": "S8-e14"
+    },
+    {
+      "date": "2024-05-06",
+      "sort_key": "2024-05-06",
+      "what": "Bombay High Court granted interim bail to Naresh Goyal on humanitarian grounds.",
+      "who": "Naresh Goyal",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "6 मई 2024। Bombay High Court। इंसानियत के आधार पर अंतरिम जमानत।",
+      "t": "19:49",
+      "verified": true,
+      "seconds": 1189.18,
+      "id": "S8-e15"
+    },
+    {
+      "date": "2024-05-16",
+      "sort_key": "2024-05-16",
+      "what": "Anita Goyal passed away.",
+      "who": "Anita Goyal",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "10 दिन बाद 16 मई। अनीता गोयल चल बसीं।",
+      "t": "19:49",
+      "verified": true,
+      "seconds": 1189.18,
+      "id": "S8-e16"
+    },
+    {
+      "date": "2024-11-07",
+      "sort_key": "2024-11-07",
+      "what": "The Supreme Court ordered the liquidation of Jet Airways.",
+      "who": "Supreme Court",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "7 नवंबर 2024। Supreme Court का फैसला आया। बहुत हुआ। योजना नाकाम। company को liquidate किया जाए।",
+      "t": "20:56",
+      "verified": true,
+      "seconds": 1256.34,
+      "id": "S8-e17"
+    }
+  ],
+  "figures": [
+    {
+      "metric": "Naresh Goyal's monthly salary as a cashier",
+      "value": "300",
+      "unit": "₹ महीना",
+      "as_of": "1967",
+      "context": "His starting salary at East West Agencies",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "तनख्वाह ₹300 महीना।",
+      "t": "02:40",
+      "verified": true,
+      "seconds": 63.76,
+      "id": "S8-f1"
+    },
+    {
+      "metric": "Jet Airways IPO amount raised",
+      "value": "1900",
+      "unit": "करोड़ रुपए",
+      "as_of": "2005",
+      "context": "Amount raised during the IPO",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "करीब 1900 करोड़ रुपए जुटे।",
+      "t": "07:24",
+      "verified": true,
+      "seconds": 444.481,
+      "id": "S8-f2"
+    },
+    {
+      "metric": "Naresh Goyal's net worth",
+      "value": "2 अरब",
+      "unit": "dollar",
+      "as_of": "2005",
+      "context": "Forbes list ranking",
+      "certainty": "stated",
+      "attributed_to": "Forbes",
+      "quote": "दौलत, करीब 2 अरब dollar।",
+      "t": "07:58",
+      "verified": true,
+      "seconds": 478.561,
+      "id": "S8-f3"
+    },
+    {
+      "metric": "Air Sahara acquisition cost",
+      "value": "50",
+      "unit": "करोड़ dollar",
+      "as_of": "2006",
+      "context": "Initial bid amount",
+      "certainty": "hedged",
+      "attributed_to": "",
+      "quote": "करीब 50 करोड़ dollar।",
+      "t": "09:35",
+      "verified": true,
+      "seconds": 575.861,
+      "id": "S8-f4"
+    },
+    {
+      "metric": "Air Sahara acquisition final price",
+      "value": "34",
+      "unit": "करोड़ dollar",
+      "as_of": "2007",
+      "context": "Final deal amount",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "करीब 34 करोड़ dollar में।",
+      "t": "09:35",
+      "verified": true,
+      "seconds": 575.861,
+      "id": "S8-f5"
+    },
+    {
+      "metric": "Etihad stake purchase amount",
+      "value": "32",
+      "unit": "करोड़ dollar",
+      "as_of": "2013",
+      "context": "For 24% stake",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "करीब 32 करोड़ dollar में।",
+      "t": "13:25",
+      "verified": true,
+      "seconds": 805.398,
+      "id": "S8-f6"
+    },
+    {
+      "metric": "Bank debt",
+      "value": "8,500",
+      "unit": "करोड़ रुपए",
+      "as_of": "2019",
+      "context": "Debt owed to banks",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "बैंकों का कर्ज करीब 8,500 करोड़ रुपए।",
+      "t": "16:12",
+      "verified": true,
+      "seconds": 972.038,
+      "id": "S8-f7"
+    },
+    {
+      "metric": "Vendor and lease company dues",
+      "value": "10,000",
+      "unit": "करोड़ से ऊपर",
+      "as_of": "2019",
+      "context": "Outstanding dues",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "vendor और lease कंपनियों का बकाया 10,000 करोड़ से ऊपर।",
+      "t": "16:12",
+      "verified": true,
+      "seconds": 972.038,
+      "id": "S8-f8"
+    },
+    {
+      "metric": "Unpaid employee salaries",
+      "value": "3,000",
+      "unit": "करोड़",
+      "as_of": "2019",
+      "context": "Outstanding salary dues",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "कर्मचारियों की रुकी तनख्वाहें करीब 3,000 करोड़",
+      "t": "16:12",
+      "verified": true,
+      "seconds": 1002.318,
+      "id": "S8-f9"
+    },
+    {
+      "metric": "Job losses",
+      "value": "20,000",
+      "unit": "सीधी",
+      "as_of": "2019",
+      "context": "Direct job losses",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "नौकरियां 20,000 सीधी।",
+      "t": "16:12",
+      "verified": true,
+      "seconds": 1002.318,
+      "id": "S8-f10"
+    },
+    {
+      "metric": "Canara Bank loan amount",
+      "value": "साढ़े 800",
+      "unit": "करोड़ रुपए",
+      "as_of": "2023",
+      "context": "Loan provided to Jet Airways",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "Bank ने Jet Airways को करीब साढ़े 800 करोड़ रुपए के loan दिए थे।",
+      "t": "18:13",
+      "verified": true,
+      "seconds": 1093.72,
+      "id": "S8-f11"
+    },
+    {
+      "metric": "Bad loan amount",
+      "value": "538",
+      "unit": "करोड़",
+      "as_of": "2023",
+      "context": "Amount that went bad",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "उनमें से 538 करोड़ डूब गए।",
+      "t": "18:13",
+      "verified": true,
+      "seconds": 1093.72,
+      "id": "S8-f12"
+    },
+    {
+      "metric": "Boeing 777 sale amount",
+      "value": "400",
+      "unit": "करोड़ रुपए",
+      "as_of": "2024-02",
+      "context": "Sale of three aircraft",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "करीब 400 करोड़ रुपए में।",
+      "t": "22:00",
+      "verified": true,
+      "seconds": 1320.84,
+      "id": "S8-f13"
+    },
+    {
+      "metric": "Subsequent auction amount",
+      "value": "568",
+      "unit": "करोड़ रुपए",
+      "as_of": "2024-04",
+      "context": "From April auction",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "अप्रैल की नीलामी से करीब 568 करोड़ रुपए और आए।",
+      "t": "22:00",
+      "verified": true,
+      "seconds": 1320.84,
+      "id": "S8-f14"
+    }
+  ],
+  "surprises": [
+    {
+      "point": "Naresh Goyal's humble beginnings",
+      "why_surprising": "He rose from a cashier earning 300 rupees a month to a billionaire.",
+      "quote": "यह आदमी अरबपति पैदा नहीं हुआ था। 11 साल की उम्र में इसके परिवार का घर नीलाम हो गया था।",
+      "t": "00:30",
+      "verified": true,
+      "seconds": 30.47,
+      "id": "S8-s1"
+    },
+    {
+      "point": "The last flight's technicality",
+      "why_surprising": "The final flight was technically under the JetLite code, not the Jet Airways code.",
+      "quote": "कागजों में वो आखिरी उड़ान Jet Airways के code पर नहीं थी। वो चली Jetlite के code पर S2 35102.",
+      "t": "15:05",
+      "verified": true,
+      "seconds": 905.838,
+      "id": "S8-s2"
+    }
+  ],
+  "causes": [
+    {
+      "factor": "Air Sahara acquisition",
+      "kind": "strategic",
+      "explanation": "The acquisition of Air Sahara (JetLite) was expensive and created operational friction between two different cultures and fleets.",
+      "quote": "घाटे में डूबी airline के लिए भारी premium दिया गया था। और JetLite को अलग company की तरह चलाने का फैसला शुरू से गलत।",
+      "t": "10:44",
+      "verified": true,
+      "seconds": 644.001,
+      "id": "S8-c1"
+    },
+    {
+      "factor": "Competition from Low-Cost Carriers",
+      "kind": "market",
+      "explanation": "IndiGo's efficient, single-type aircraft model and low-cost structure outperformed Jet's expensive full-service model.",
+      "quote": "Goyal की Jet romantic थी, Indigo robotic और आसमान romance से नहीं चलता, हिसाब से चलता है।",
+      "t": "12:18",
+      "verified": false,
+      "seconds": 738,
+      "id": "S8-c2"
+    },
+    {
+      "factor": "Economic pressures",
+      "kind": "external",
+      "explanation": "Rising fuel prices, a weak rupee, and low airfares squeezed profit margins.",
+      "quote": "2018, तेल फिर महंगा, रुपया कमजोर, किराए सस्ते।",
+      "t": "13:56",
+      "verified": true,
+      "seconds": 805.398,
+      "id": "S8-c3"
+    },
+    {
+      "factor": "Financial mismanagement/Fraud allegations",
+      "kind": "governance",
+      "explanation": "Allegations that loan money was diverted to personal expenses and family-related companies.",
+      "quote": "आरोप क्या था कि loan का पैसा airline के कामकाज में नहीं लगा। ED का दावा पैसा घूम फिरकर कहीं और पहुंचा।",
+      "t": "18:13",
+      "verified": true,
+      "seconds": 1093.72,
+      "id": "S8-c4"
+    }
+  ],
+  "entities": [
+    {
+      "name": "Naresh Goyal",
+      "type": "person",
+      "role": "Founder of Jet Airways"
+    },
+    {
+      "name": "Anita Goyal",
+      "type": "person",
+      "role": "Board Member of Jet Airways and wife of Naresh Goyal"
+    },
+    {
+      "name": "Jet Airways",
+      "type": "company",
+      "role": "Private airline"
+    },
+    {
+      "name": "IndiGo",
+      "type": "company",
+      "role": "Low-cost airline competitor"
+    },
+    {
+      "name": "Air Sahara",
+      "type": "company",
+      "role": "Acquired airline (later JetLite)"
+    },
+    {
+      "name": "Etihad Airways",
+      "type": "company",
+      "role": "Investor in Jet Airways"
+    },
+    {
+      "name": "Canara Bank",
+      "type": "institution",
+      "role": "Complainant in the fraud case"
+    },
+    {
+      "name": "Vijay Mallya",
+      "type": "person",
+      "role": "Owner of Kingfisher Airlines"
+    },
+    {
+      "name": "Rahul Bhatia",
+      "type": "person",
+      "role": "Co-founder of IndiGo"
+    },
+    {
+      "name": "Rakesh Gangwal",
+      "type": "person",
+      "role": "Co-founder of IndiGo"
+    },
+    {
+      "name": "Jalan Kalrock",
+      "type": "company",
+      "role": "Consortium that won the bid for Jet Airways"
+    }
+  ],
+  "claims_to_verify": [
+    {
+      "claim": "Loan money was diverted to personal expenses and family companies.",
+      "why": "hedged"
+    },
+    {
+      "claim": "The Air Sahara deal was done to stay ahead of Kingfisher.",
+      "why": "hedged"
+    }
+  ],
+  "stats": {
+    "events": {
+      "total": 17,
+      "verified": 17
+    },
+    "figures": {
+      "total": 14,
+      "verified": 14
+    },
+    "surprises": {
+      "total": 2,
+      "verified": 2
+    },
+    "causes": {
+      "total": 4,
+      "verified": 3
+    }
+  }
+}

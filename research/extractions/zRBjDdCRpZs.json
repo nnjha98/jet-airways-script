@@ -1,0 +1,592 @@
+{
+  "key": "S5",
+  "relevance": {
+    "about_topic": true,
+    "share": "most",
+    "note": "The transcript provides a detailed chronological analysis of Jet Airways' rise, strategic failures, and eventual collapse."
+  },
+  "summary": "Jet Airways rose from a small private airline in the 1990s to become the leader of Indian skies by offering premium service. However, the rise of low-cost carriers like Air Deccan and IndiGo created a market shift that Jet failed to navigate effectively. Despite attempts to acquire a budget wing through Air Sahara and receiving investment from Etihad, high operational costs, rising oil prices, and a weakening rupee led to its ultimate shutdown in 2019.",
+  "events": [
+    {
+      "date": "1993",
+      "sort_key": "1993",
+      "what": "Jet Airways took off with just four Boeing airplanes.",
+      "who": "Jet Airways",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "And in 1993, Jet Airways took off with just four Boeing airplanes.",
+      "t": "00:30",
+      "verified": true,
+      "seconds": 30.12,
+      "id": "S5-e1"
+    },
+    {
+      "date": "2005",
+      "sort_key": "2005",
+      "what": "Jet Airways went public.",
+      "who": "Naresh Goyal",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "and in 2005, when Jet Airways went public, that same cashier became a billionaire.",
+      "t": "01:31",
+      "verified": true,
+      "seconds": 91.16,
+      "id": "S5-e2"
+    },
+    {
+      "date": "2007",
+      "sort_key": "2007",
+      "what": "Naresh Goyal made a strategic decision (buying Air Sahara).",
+      "who": "Naresh Goyal",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "All of this goes back to one decision that Naresh Goyal had made back in 2007.",
+      "t": "02:01",
+      "verified": true,
+      "seconds": 121.172,
+      "id": "S5-e3"
+    },
+    {
+      "date": "April 2007",
+      "sort_key": "2007-04",
+      "what": "Jet bought Air Sahara for 1,450 crore rupees and renamed it JetLite.",
+      "who": "Jet Airways",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "In April 2007, Jet bought another airline called Air Sahara for 1,450 crore rupees and they renamed it to JetLite.",
+      "t": "06:38",
+      "verified": true,
+      "seconds": 398.415,
+      "id": "S5-e4"
+    },
+    {
+      "date": "May 2007",
+      "sort_key": "2007-05",
+      "what": "Vijay Mallya's Kingfisher Airline paid 550 crore rupees for a stake in Air Deccan.",
+      "who": "Vijay Mallya",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "Just a few weeks later, in May 2007, Vijay Mallya's Kingfisher Airline paid 550 crore rupees for a stake in Air Deccan.",
+      "t": "07:09",
+      "verified": true,
+      "seconds": 429.735,
+      "id": "S5-e5"
+    },
+    {
+      "date": "2008-2009",
+      "sort_key": "2008",
+      "what": "Oil prices shot up, causing Jet and JetLite to lose almost 1,000 crore rupees.",
+      "who": "Jet and Jet Lite",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "In 2008-2009, oil prices shot through the roof... Jet and Jet Lite together lost almost 1,000 crore rupees",
+      "t": "11:17",
+      "verified": false,
+      "seconds": 677,
+      "id": "S5-e6"
+    },
+    {
+      "date": "2013",
+      "sort_key": "2013",
+      "what": "Etihad Airways bought a 24% stake in Jet Airways for about 2,060 crore rupees.",
+      "who": "Etihad Airways",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "Abu Dhabi's Etihad Airways decided to save Jet Airways. They decided to buy a 24% stake in the company for about 2,060 crore rupees.",
+      "t": "13:21",
+      "verified": true,
+      "seconds": 801.339,
+      "id": "S5-e7"
+    },
+    {
+      "date": "2015-2016",
+      "sort_key": "2015",
+      "what": "Jet Airways made its biggest profits due to crashing oil prices.",
+      "who": "Jet Airways",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "when oil prices crashed in 2015 and 2016, Jet Airways made the biggest profits in its entire history.",
+      "t": "14:51",
+      "verified": true,
+      "seconds": 891.781,
+      "id": "S5-e8"
+    },
+    {
+      "date": "2018",
+      "sort_key": "2018",
+      "what": "Oil prices shot up and the rupee crashed.",
+      "who": "Jet Airways",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "In 2018, oil prices shot up again, and by October, crude oil had crossed $84 a barrel",
+      "t": "15:23",
+      "verified": true,
+      "seconds": 923.621,
+      "id": "S5-e9"
+    },
+    {
+      "date": "November 2018",
+      "sort_key": "2018-11",
+      "what": "Tata Group offered to help Jet Airways, but Jet refused.",
+      "who": "Tata Group",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "In November 2018, one of the biggest names in Indian business, the Tata Group, offered to help Jet Airways. But you know what? Jet Airways refused.",
+      "t": "16:58",
+      "verified": true,
+      "seconds": 1018.422,
+      "id": "S5-e10"
+    },
+    {
+      "date": "March 2019",
+      "sort_key": "2019-03",
+      "what": "Naresh Goyal and his wife stepped down from the board.",
+      "who": "Naresh Goyal",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "By the time Goyal and his wife finally stepped down from Jet's board in March 2019, it was way too late.",
+      "t": "17:28",
+      "verified": true,
+      "seconds": 1048.782,
+      "id": "S5-e11"
+    },
+    {
+      "date": "17th April 2019",
+      "sort_key": "2019-04-17",
+      "what": "Banks refused the 400 crore rupees Jet Airways needed to keep flying.",
+      "who": "Banks",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "And on 17th April 2019, the banks refused the 400 crore rupees that Jet Airways needed just to keep flying in the air.",
+      "t": "17:59",
+      "verified": true,
+      "seconds": 1079.422,
+      "id": "S5-e12"
+    }
+  ],
+  "figures": [
+    {
+      "metric": "Jet Airways initial planes",
+      "value": "four",
+      "unit": "Boeing airplanes",
+      "as_of": "1993",
+      "context": "When Jet Airways took off",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "And in 1993, Jet Airways took off with just four Boeing airplanes.",
+      "t": "00:30",
+      "verified": true,
+      "seconds": 30.12,
+      "id": "S5-f1"
+    },
+    {
+      "metric": "Market share of domestic flights",
+      "value": "more than four out of every 10",
+      "unit": "%",
+      "as_of": "peak",
+      "context": "Indians choosing Jet Airways for domestic flights",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "In fact, at its peak, more than four out of every 10 Indians who took a flight within India chose to fly with Jet Airways.",
+      "t": "01:01",
+      "verified": true,
+      "seconds": 61.08,
+      "id": "S5-f2"
+    },
+    {
+      "metric": "Naresh Goyal's starting salary",
+      "value": "300",
+      "unit": "rupees a month",
+      "as_of": "early career",
+      "context": "As a cashier at his uncle's travel agency",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "And he used to earn just 300 rupees a month.",
+      "t": "01:31",
+      "verified": true,
+      "seconds": 91.16,
+      "id": "S5-f3"
+    },
+    {
+      "metric": "Job losses due to collapse",
+      "value": "around 20,000",
+      "unit": "people",
+      "as_of": "collapse",
+      "context": "People who lost their jobs",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "And because of that, around 20,000 people also lost their jobs.",
+      "t": "02:01",
+      "verified": true,
+      "seconds": 121.172,
+      "id": "S5-f4"
+    },
+    {
+      "metric": "Air Sahara acquisition cost",
+      "value": "1,450",
+      "unit": "crore rupees",
+      "as_of": "April 2007",
+      "context": "Cost to buy Air Sahara",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "In April 2007, Jet bought another airline called Air Sahara for 1,450 crore rupees",
+      "t": "06:38",
+      "verified": true,
+      "seconds": 398.415,
+      "id": "S5-f5"
+    },
+    {
+      "metric": "Kingfisher stake in Air Deccan cost",
+      "value": "550",
+      "unit": "crore rupees",
+      "as_of": "May 2007",
+      "context": "Cost for a stake in Air Deccan",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "Just a few weeks later, in May 2007, Vijay Mallya's Kingfisher Airline paid 550 crore rupees for a stake in Air Deccan.",
+      "t": "07:09",
+      "verified": true,
+      "seconds": 429.735,
+      "id": "S5-f6"
+    },
+    {
+      "metric": "Jet and Jet Lite combined loss",
+      "value": "almost 1,000",
+      "unit": "crore rupees",
+      "as_of": "2008-2009",
+      "context": "Loss due to high oil prices",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "That year, Jet and Jet Lite together lost almost 1,000 crore rupees",
+      "t": "11:17",
+      "verified": true,
+      "seconds": 677.058,
+      "id": "S5-f7"
+    },
+    {
+      "metric": "IndiGo profit",
+      "value": "82",
+      "unit": "crore rupees",
+      "as_of": "2008-2009",
+      "context": "Profit made by IndiGo during the same period",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "but Indigo, on the other hand, which was just 2 years old at that time, made a profit of 82 crore rupees.",
+      "t": "11:17",
+      "verified": true,
+      "seconds": 677.058,
+      "id": "S5-f8"
+    },
+    {
+      "metric": "Cost per seat kilometer (IndiGo)",
+      "value": "3",
+      "unit": "rupees",
+      "as_of": "2017",
+      "context": "Cost to fly one seat for 1 kilometer",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "even back in 2017, this cost Indigo about 3 rupees",
+      "t": "11:47",
+      "verified": true,
+      "seconds": 707.898,
+      "id": "S5-f9"
+    },
+    {
+      "metric": "Cost per seat kilometer (Jet)",
+      "value": "more than 4",
+      "unit": "rupees",
+      "as_of": "2017",
+      "context": "Cost to fly one seat for 1 kilometer",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "and for Jet, it was more than 4 rupees.",
+      "t": "11:47",
+      "verified": true,
+      "seconds": 707.898,
+      "id": "S5-f10"
+    },
+    {
+      "metric": "Jet Airways employee layoff attempt",
+      "value": "around 1,900",
+      "unit": "employees",
+      "as_of": "October 2008",
+      "context": "Number of employees they decided to let go",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "In October 2008, they decided to let go of around 1,900 employees",
+      "t": "11:47",
+      "verified": true,
+      "seconds": 707.898,
+      "id": "S5-f11"
+    },
+    {
+      "metric": "Etihad stake purchase cost",
+      "value": "about 2,060",
+      "unit": "crore rupees",
+      "as_of": "2013",
+      "context": "Cost for a 24% stake",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "They decided to buy a 24% stake in the company for about 2,060 crore rupees.",
+      "t": "13:21",
+      "verified": true,
+      "seconds": 801.339,
+      "id": "S5-f12"
+    },
+    {
+      "metric": "Heathrow slot sale price",
+      "value": "$70 million",
+      "unit": "USD",
+      "as_of": "around 2013",
+      "context": "Sale of landing slots to Etihad",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "Jet Airways around that time sold its Heathrow slots to Etihad for around $70 million",
+      "t": "14:21",
+      "verified": true,
+      "seconds": 831.459,
+      "id": "S5-f13"
+    },
+    {
+      "metric": "Heathrow slot sale price (INR)",
+      "value": "around 380",
+      "unit": "crore rupees",
+      "as_of": "around 2013",
+      "context": "Conversion of $70 million",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "which comes out to around 380 crore rupees.",
+      "t": "14:21",
+      "verified": true,
+      "seconds": 861.541,
+      "id": "S5-f14"
+    },
+    {
+      "metric": "Crude oil price",
+      "value": "crossed $84",
+      "unit": "a barrel",
+      "as_of": "October 2018",
+      "context": "Highest in 4 years",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "by October, crude oil had crossed $84 a barrel",
+      "t": "15:23",
+      "verified": true,
+      "seconds": 923.621,
+      "id": "S5-f15"
+    },
+    {
+      "metric": "Rupee value loss",
+      "value": "more than 12%",
+      "unit": "%",
+      "as_of": "2018",
+      "context": "Loss of value against the dollar",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "It lost more than 12% of its value that year",
+      "t": "15:23",
+      "verified": true,
+      "seconds": 923.621,
+      "id": "S5-f16"
+    },
+    {
+      "metric": "Rupee to Dollar rate",
+      "value": "crossing 74",
+      "unit": "rupees a dollar",
+      "as_of": "2018",
+      "context": "Weakest level ever",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "crossing 74 rupees a dollar.",
+      "t": "15:23",
+      "verified": true,
+      "seconds": 923.621,
+      "id": "S5-f17"
+    },
+    {
+      "metric": "Jet Airways loss (April-Sept 2018)",
+      "value": "more than 2,500",
+      "unit": "crore rupees",
+      "as_of": "September 2018",
+      "context": "Loss during the oil/rupee storm",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "Between April and September 2018 alone, Jet Airways lost more than 2,500 crore rupees.",
+      "t": "15:56",
+      "verified": true,
+      "seconds": 956.061,
+      "id": "S5-f18"
+    },
+    {
+      "metric": "Bank refusal amount",
+      "value": "400",
+      "unit": "crore rupees",
+      "as_of": "17th April 2019",
+      "context": "Amount needed to keep flying",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "the banks refused the 400 crore rupees that Jet Airways needed just to keep flying in the air.",
+      "t": "17:59",
+      "verified": true,
+      "seconds": 1079.422,
+      "id": "S5-f19"
+    }
+  ],
+  "surprises": [
+    {
+      "point": "Naresh Goyal's humble beginnings",
+      "why_surprising": "He started as a cashier earning only 300 rupees a month and became a billionaire.",
+      "quote": "The man behind Jet Airways started his career as a cashier at his uncle's travel agency. And he used to earn just 300 rupees a month.",
+      "t": "01:31",
+      "verified": true,
+      "seconds": 91.16,
+      "id": "S5-s1"
+    },
+    {
+      "point": "The failure of the 'hybrid' model",
+      "why_surprising": "Buying a cheap airline (Air Sahara) to compete with low-cost carriers seemed brilliant on paper but failed because it maintained high-cost structures.",
+      "quote": "on paper, this looked absolutely brilliant... Jet Lite was selling tickets at budget prices while still carrying a big part of a full-service airline's costs.",
+      "t": "06:38",
+      "verified": false,
+      "seconds": 398,
+      "id": "S5-s2"
+    }
+  ],
+  "causes": [
+    {
+      "factor": "Strategic failure in market positioning",
+      "kind": "strategic",
+      "explanation": "Jet tried to be both a premium and a low-cost airline by acquiring Air Sahara, but it ended up carrying full-service costs while selling budget tickets.",
+      "quote": "It decided to be both. In April 2007, Jet bought another airline called Air Sahara for 1,450 crore rupees and they renamed it to JetLite.",
+      "t": "06:38",
+      "verified": true,
+      "seconds": 398.415,
+      "id": "S5-c1"
+    },
+    {
+      "factor": "High operational costs",
+      "kind": "financial",
+      "explanation": "Jet's premium model (meals, lounges, extra staff, diverse fleet) resulted in much higher costs per seat-kilometer compared to low-cost carriers.",
+      "quote": "The meals cost money, the lounges cost money, the extra staff cost money, and every different kind of plane needed its own pilots and engineers and also spare parts",
+      "t": "03:33",
+      "verified": true,
+      "seconds": 213.172,
+      "id": "S5-c2"
+    },
+    {
+      "factor": "External economic shocks",
+      "kind": "external",
+      "explanation": "The combination of rising oil prices and a crashing rupee hit Jet Airways extremely hard because fuel and maintenance are paid in dollars.",
+      "quote": "when oil goes up and the rupee falls at the same time, an airline gets hit basically from both sides.",
+      "t": "15:56",
+      "verified": true,
+      "seconds": 956.061,
+      "id": "S5-c3"
+    },
+    {
+      "factor": "Inability to cut costs",
+      "kind": "governance",
+      "explanation": "Attempts to lay off staff were blocked by government intervention, and the company's fixed lease and loan obligations made restructuring difficult.",
+      "quote": "In October 2008, they decided to let go of around 1,900 employees, but within just 2 days, the civil aviation minister himself stepped in.",
+      "t": "11:47",
+      "verified": true,
+      "seconds": 707.898,
+      "id": "S5-c4"
+    }
+  ],
+  "entities": [
+    {
+      "name": "Jet Airways",
+      "type": "company",
+      "role": "The subject airline that collapsed"
+    },
+    {
+      "name": "Naresh Goyal",
+      "type": "person",
+      "role": "Founder and Chairman of Jet Airways"
+    },
+    {
+      "name": "Indian Airlines",
+      "type": "company",
+      "role": "Former government-owned airline"
+    },
+    {
+      "name": "Air India",
+      "type": "company",
+      "role": "Government-owned airline"
+    },
+    {
+      "name": "Vijay Mallya",
+      "type": "person",
+      "role": "Rival airline owner (Kingfisher Airlines)"
+    },
+    {
+      "name": "Kingfisher Airlines",
+      "type": "company",
+      "role": "Premium rival airline"
+    },
+    {
+      "name": "Air Deccan",
+      "type": "company",
+      "role": "Low-cost airline started by G.R. Gopinath"
+    },
+    {
+      "name": "G.R. Gopinath",
+      "type": "person",
+      "role": "Founder of Air Deccan"
+    },
+    {
+      "name": "SpiceJet",
+      "type": "company",
+      "role": "Low-cost airline"
+    },
+    {
+      "name": "IndiGo",
+      "type": "company",
+      "role": "Successful low-cost airline"
+    },
+    {
+      "name": "Air Sahara",
+      "type": "company",
+      "role": "Airline acquired by Jet to become JetLite"
+    },
+    {
+      "name": "Etihad Airways",
+      "type": "company",
+      "role": "Abu Dhabi-based airline that invested in Jet"
+    },
+    {
+      "name": "Tata Group",
+      "type": "company",
+      "role": "Business group that offered to buy Jet"
+    }
+  ],
+  "claims_to_verify": [
+    {
+      "claim": "Jet Airways was the absolute king of Indian skies and the best in the world.",
+      "why": "promotional"
+    },
+    {
+      "claim": "The decision to buy Air Sahara was the primary reason for the collapse.",
+      "why": "vague"
+    }
+  ],
+  "stats": {
+    "events": {
+      "total": 12,
+      "verified": 11
+    },
+    "figures": {
+      "total": 19,
+      "verified": 19
+    },
+    "surprises": {
+      "total": 2,
+      "verified": 1
+    },
+    "causes": {
+      "total": 4,
+      "verified": 4
+    }
+  }
+}

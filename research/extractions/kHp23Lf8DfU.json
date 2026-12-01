@@ -1,0 +1,388 @@
+{
+  "key": "S3",
+  "relevance": {
+    "about_topic": true,
+    "share": "most",
+    "note": "The source provides a detailed chronological account of Jet Airways Flight 555's near-crash due to fuel exhaustion and weather."
+  },
+  "summary": "On August 17, 2015, Jet Airways Flight 555, a Boeing 737-800 flying from Doha to Cochin, faced severe weather and visibility issues. After multiple failed landing attempts at Cochin and a diversion to Trivandrum, the aircraft nearly ran out of fuel. The crew eventually performed a dangerous visual approach and landed safely on runway 32 at Trivandrum with only minutes of fuel remaining.",
+  "events": [
+    {
+      "date": "August 17, 2015",
+      "sort_key": "2015-08-17",
+      "what": "Jet Airways Boeing 737-800 prepares for flight from Doha to Cochin",
+      "who": "Jet Airways",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "It’s August 17, 2015, and this is Hamad (Pronounced HAMAADH) International Airport in Doha, Qatar.",
+      "t": "01:03",
+      "verified": true,
+      "seconds": 63.44,
+      "id": "S3-e1"
+    },
+    {
+      "date": "August 17, 2015",
+      "sort_key": "2015-08-17",
+      "what": "First go-around at Cochin due to hitting decision altitude without seeing runway",
+      "who": "Jet Airways 555 crew",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "So at 256 feet they pressed the Toga switch, applied max power, and executed their first go-around.",
+      "t": "08:47",
+      "verified": true,
+      "seconds": 527.705,
+      "id": "S3-e2"
+    },
+    {
+      "date": "August 17, 2015",
+      "sort_key": "2015-08-17",
+      "what": "Second go-around at Cochin",
+      "who": "Jet Airways 555 crew",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "So they executed their second go around for the day at 5.47am",
+      "t": "10:54",
+      "verified": true,
+      "seconds": 654.585,
+      "id": "S3-e3"
+    },
+    {
+      "date": "August 17, 2015",
+      "sort_key": "2015-08-17",
+      "what": "Third go-around at Cochin",
+      "who": "Jet Airways 555 crew",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "So, they executed a third go around for the day.",
+      "t": "13:07",
+      "verified": true,
+      "seconds": 787.185,
+      "id": "S3-e4"
+    },
+    {
+      "date": "August 17, 2015",
+      "sort_key": "2015-08-17",
+      "what": "Fourth go-around at Trivandrum",
+      "who": "Jet Airways 555 crew",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "They executed their fourth go-around for the day.",
+      "t": "16:55",
+      "verified": true,
+      "seconds": 1015.665,
+      "id": "S3-e5"
+    },
+    {
+      "date": "August 17, 2015",
+      "sort_key": "2015-08-17",
+      "what": "Fifth go-around at Trivandrum",
+      "who": "Jet Airways 555 crew",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "Unfortunately, they had to initiate their fifth go-around for the day.",
+      "t": "19:09",
+      "verified": true,
+      "seconds": 1149.385,
+      "id": "S3-e6"
+    },
+    {
+      "date": "August 17, 2015",
+      "sort_key": "2015-08-17",
+      "what": "Sixth go-around at Trivandrum",
+      "who": "Jet Airways 555 crew",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "so they had to conduct their 6th go-around for the day.",
+      "t": "20:48",
+      "verified": true,
+      "seconds": 1216.705,
+      "id": "S3-e7"
+    },
+    {
+      "date": "August 17, 2015",
+      "sort_key": "2015-08-17",
+      "what": "Successful landing on runway 32 at Trivandrum",
+      "who": "Jet Airways 555 crew",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "at At 7:10 am, they finally land on runway 32.",
+      "t": "22:24",
+      "verified": true,
+      "seconds": 1344.105,
+      "id": "S3-e8"
+    },
+    {
+      "date": "Summer 2019",
+      "sort_key": "2019",
+      "what": "Jet Airways ceased operations",
+      "who": "Jet Airways",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "Jet Airways ceased operations in Summer 2019",
+      "t": "23:32",
+      "verified": true,
+      "seconds": 1412.465,
+      "id": "S3-e9"
+    }
+  ],
+  "figures": [
+    {
+      "metric": "Passengers on board",
+      "value": "142",
+      "unit": "",
+      "as_of": "August 17, 2015",
+      "context": "Flight from Doha to Cochin",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "The plane was carrying 142 passengers and 8 crew members on board.",
+      "t": "01:35",
+      "verified": true,
+      "seconds": 95.16,
+      "id": "S3-f1"
+    },
+    {
+      "metric": "Fuel consumption rate",
+      "value": "500",
+      "unit": "kilograms",
+      "as_of": "unknown",
+      "context": "Every 10 minutes",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "consume approximately 500 kilograms of fuel every 10 minutes.",
+      "t": "02:06",
+      "verified": true,
+      "seconds": 126.04,
+      "id": "S3-f2"
+    },
+    {
+      "metric": "Captain's flying experience",
+      "value": "6700",
+      "unit": "hours",
+      "as_of": "August 17, 2015",
+      "context": "Total flying experience",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "The captain was 40 years old, and he had around 6700 hours of total flying experience",
+      "t": "02:06",
+      "verified": true,
+      "seconds": 126.04,
+      "id": "S3-f3"
+    },
+    {
+      "metric": "First officer's flying experience",
+      "value": "1500",
+      "unit": "hours",
+      "as_of": "August 17, 2015",
+      "context": "Total flying experience",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "He only had around 1500 hours of total flying experience",
+      "t": "02:37",
+      "verified": true,
+      "seconds": 157.88,
+      "id": "S3-f4"
+    },
+    {
+      "metric": "Fuel onboard at first go-around",
+      "value": "4699",
+      "unit": "kgs",
+      "as_of": "05:28am IST",
+      "context": "After first go-around at Cochin",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "The fuel onboard dropped to 4699 kgs.",
+      "t": "08:47",
+      "verified": true,
+      "seconds": 527.705,
+      "id": "S3-f5"
+    },
+    {
+      "metric": "Fuel onboard at second go-around",
+      "value": "3919",
+      "unit": "kilos",
+      "as_of": "05.47am",
+      "context": "After second go-around at Cochin",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "the fuel onboard had dropped to 3919 kilos.",
+      "t": "10:54",
+      "verified": true,
+      "seconds": 654.585,
+      "id": "S3-f6"
+    },
+    {
+      "metric": "Fuel onboard at third go-around",
+      "value": "2644",
+      "unit": "kilos",
+      "as_of": "unknown",
+      "context": "After third go-around at Cochin",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "Their current fuel onboard is 2644 kilos.",
+      "t": "13:40",
+      "verified": true,
+      "seconds": 820.065,
+      "id": "S3-f7"
+    },
+    {
+      "metric": "Fuel onboard after fourth go-around",
+      "value": "1324",
+      "unit": "kilos",
+      "as_of": "unknown",
+      "context": "After fourth go-around at Trivandrum",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "The fuel on board dropped to 1324 kilos.",
+      "t": "16:55",
+      "verified": true,
+      "seconds": 1015.665,
+      "id": "S3-f8"
+    },
+    {
+      "metric": "Fuel onboard after fifth go-around",
+      "value": "898",
+      "unit": "kilos",
+      "as_of": "unknown",
+      "context": "After fifth go-around at Trivandrum",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "The fuel depleted to 898 kilos.",
+      "t": "19:09",
+      "verified": true,
+      "seconds": 1149.385,
+      "id": "S3-f9"
+    },
+    {
+      "metric": "Fuel onboard after sixth go-around",
+      "value": "662",
+      "unit": "kilos",
+      "as_of": "unknown",
+      "context": "After sixth go-around at Trivandrum",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "The fuel was now at 662 kilos.",
+      "t": "20:48",
+      "verified": true,
+      "seconds": 1248.145,
+      "id": "S3-f10"
+    },
+    {
+      "metric": "Final fuel upon landing",
+      "value": "349",
+      "unit": "kilos",
+      "as_of": "07:10 am",
+      "context": "At landing on runway 32",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "the final fuel was 349 kilos.",
+      "t": "22:58",
+      "verified": true,
+      "seconds": 1378.705,
+      "id": "S3-f11"
+    }
+  ],
+  "surprises": [
+    {
+      "point": "The captain requested a visual approach in zero visibility.",
+      "why_surprising": "The plane had just failed instrument approaches and visibility was extremely poor.",
+      "quote": "he was requesting permission to do a non-instrument approach in zero visibility.",
+      "t": "18:02",
+      "verified": true,
+      "seconds": 1082.665,
+      "id": "S3-s1"
+    }
+  ],
+  "causes": [
+    {
+      "factor": "Lack of company policy regarding go-arounds",
+      "kind": "governance",
+      "explanation": "The airline had no official policy mandating diversion after a certain number of failed attempts.",
+      "quote": "The Final report attributed the cause to an absence of company policy about the number of approaches/go-arounds that a crew can attempt at an airport.",
+      "t": "22:58",
+      "verified": true,
+      "seconds": 1378.705,
+      "id": "S3-c1"
+    },
+    {
+      "factor": "Lack of policy on re-designating alternates",
+      "kind": "governance",
+      "explanation": "There was no policy regarding the re-designation of an alternate airport during inclement weather.",
+      "quote": "It also attributed it to the lack of policy around the re-designation of an alternate airport during inclement weather.",
+      "t": "22:58",
+      "verified": true,
+      "seconds": 1378.705,
+      "id": "S3-c2"
+    },
+    {
+      "factor": "Poor crew decision making",
+      "kind": "strategic",
+      "explanation": "The crew chose to re-designate Trivandrum as an alternate despite it having similar weather and worse navigational aids.",
+      "quote": "The poor decisions made by the crew to redesignate Trivandrum as an alternate airport when the airport had similar weather and worse navigational aids were also highlighted.",
+      "t": "23:32",
+      "verified": true,
+      "seconds": 1412.465,
+      "id": "S3-c3"
+    }
+  ],
+  "entities": [
+    {
+      "name": "Jet Airways",
+      "type": "company",
+      "role": "Airline involved in the incident"
+    },
+    {
+      "name": "Boeing 737-800",
+      "type": "product",
+      "role": "Aircraft type used"
+    },
+    {
+      "name": "Hamad International Airport",
+      "type": "place",
+      "role": "Origin airport"
+    },
+    {
+      "name": "Cochin International Airport",
+      "type": "place",
+      "role": "Primary destination"
+    },
+    {
+      "name": "Trivandrum",
+      "type": "place",
+      "role": "Alternate airport"
+    },
+    {
+      "name": "Bengaluru",
+      "type": "place",
+      "role": "Original alternate airport"
+    },
+    {
+      "name": "GOL",
+      "type": "company",
+      "role": "Brazilian operator that bought the aircraft"
+    }
+  ],
+  "claims_to_verify": [
+    {
+      "claim": "The captain obtained a Converted Met Visibility value of 2250m despite the lack of high visibility lighting.",
+      "why": "hedged"
+    }
+  ],
+  "stats": {
+    "events": {
+      "total": 9,
+      "verified": 9
+    },
+    "figures": {
+      "total": 11,
+      "verified": 11
+    },
+    "surprises": {
+      "total": 1,
+      "verified": 1
+    },
+    "causes": {
+      "total": 3,
+      "verified": 3
+    }
+  }
+}

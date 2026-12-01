@@ -1,0 +1,515 @@
+{
+  "key": "S7",
+  "relevance": {
+    "about_topic": true,
+    "share": "most",
+    "note": "The source provides a detailed chronological history of Jet Airways from its inception to its liquidation by the Supreme Court."
+  },
+  "summary": "Jet Airways, founded in 1992 by Naresh Goyal, rose to become one of India's top airlines with significant market share. However, high operational costs, specifically a negative gap between CASK and RASK, led to mounting debt. Despite attempts to raise capital through IPOs and acquisitions like Air Sahara, the company's debt reached massive levels, leading to bankruptcy in 2019 and a final liquidation order by the Supreme Court in 2024.",
+  "events": [
+    {
+      "date": "April 1992",
+      "sort_key": "1992-04",
+      "what": "Naresh Goyal started a private airline named Jet Airways with headquarters in Delhi.",
+      "who": "Naresh Goyal",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "अप्रैल 1992 में नरेश गोयल नाम के एक बिजनेसमैन ने जट एयरवेज नाम की एक प्राइवेट एयरलाइन कंपनी की शुरुआत की",
+      "t": "02:02",
+      "verified": true,
+      "seconds": 92.24,
+      "id": "S7-e1"
+    },
+    {
+      "date": "1993",
+      "sort_key": "1993",
+      "what": "Jet Airways started operations and became India's second largest airline within 4 years.",
+      "who": "Jet Airways",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "1993 में अपने शुरुआत के महज 4 साल के अंदर ही इसने करीब 20 पर का मार्केट शेयर के साथ भारत की दूसरी सबसे बड़ी एयरलाइन कंपनी बन चुकी थी",
+      "t": "00:31",
+      "verified": true,
+      "seconds": 31.84,
+      "id": "S7-e2"
+    },
+    {
+      "date": "14 January 1995",
+      "sort_key": "1995-01-14",
+      "what": "Jet Airways was given scheduled airline status.",
+      "who": "Jet Airways",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "14 जनवरी 1995 को जेट एयरवेज को एक शेड्यूल एयरलाइन का स्टेटस दिया गया",
+      "t": "02:15",
+      "verified": true,
+      "seconds": 122.399,
+      "id": "S7-e3"
+    },
+    {
+      "date": "2004",
+      "sort_key": "2004",
+      "what": "Jet Airways flew its first international flight from Chennai to Colombo.",
+      "who": "Jet Airways",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "साल 2004 में जट एयरवेज की पहली इंटरनेशनल फ्लाइट चेन्नई से कोलंबो के लिए उड़ान भरा",
+      "t": "03:55",
+      "verified": true,
+      "seconds": 216.72,
+      "id": "S7-e4"
+    },
+    {
+      "date": "April 2007",
+      "sort_key": "2007-04",
+      "what": "The company acquired Air Sahara for 170 million dollars and renamed it Jet Lite.",
+      "who": "Jet Airways",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "अगले साल अप्रैल 2007 में 170 मिलियन डॉलर में एयर सहारा को खरीद लिया इसके बाद इसका नाम चेंज करके जेट लाइट किया गया",
+      "t": "05:00",
+      "verified": true,
+      "seconds": 278.36,
+      "id": "S7-e5"
+    },
+    {
+      "date": "May 2009",
+      "sort_key": "2009-05",
+      "what": "Launched a second brand named Jet Connect to provide low-cost travel.",
+      "who": "Jet Airways",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "मई 2009 में कंपनी ने पैसेंजर्स को कम दाम में एयर ट्रैवल करवाने के लिए अपना एक दूसरा ब्रांड जट कनेक्ट नाम से लॉन्च किया",
+      "t": "05:15",
+      "verified": true,
+      "seconds": 309.039,
+      "id": "S7-e6"
+    },
+    {
+      "date": "April 2019",
+      "sort_key": "2019-04",
+      "what": "The company filed for bankruptcy due to lack of funds and stopped all operations.",
+      "who": "Jet Airways",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "अप्रैल 2019 में इस कंपनी ने पैसों की कमी के चलते बैंक रप्स फाइल कर दी और इस तरह से जेट एयरवेज का सारा ऑपरेशन बंद हो गया",
+      "t": "10:11",
+      "verified": true,
+      "seconds": 611.6,
+      "id": "S7-e7"
+    },
+    {
+      "date": "17 April 2019",
+      "sort_key": "2019-04-17",
+      "what": "The last flight of Jet Airways flew from Amritsar to Mumbai at 10:30 PM.",
+      "who": "Jet Airways",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "17 अप्रैल 2019 को रात के 10:30 बजे कंपनी की आखिरी फ्लाइट अमृतसर से मुंबई के लिए उड़ान भरी",
+      "t": "10:35",
+      "verified": true,
+      "seconds": 611.6,
+      "id": "S7-e8"
+    },
+    {
+      "date": "7 November 2024",
+      "sort_key": "2024-11-07",
+      "what": "The Supreme Court of India ordered the sale of all Jet Airways properties to repay debts.",
+      "who": "Supreme Court of India",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "7 नवंबर 20224 को सुप्रीम कोर्ट ऑफ इंडिया ने जेट एयरवेज के सभी संपत्तियों को बेचकर कर्ज चुकाने का आदेश दे दिया",
+      "t": "11:13",
+      "verified": true,
+      "seconds": 673.959,
+      "id": "S7-e9"
+    }
+  ],
+  "figures": [
+    {
+      "metric": "Market share at peak",
+      "value": "18%",
+      "unit": "%",
+      "as_of": "unknown",
+      "context": "One of the top airlines in the country",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "करीब 18 पर के मार्केट शेयर के साथ देश के टॉप एयरलाइंस में से एक थी",
+      "t": "00:31",
+      "verified": true,
+      "seconds": 31.84,
+      "id": "S7-f1"
+    },
+    {
+      "metric": "Market share in early years",
+      "value": "20%",
+      "unit": "%",
+      "as_of": "1996-97",
+      "context": "Became India's second largest airline",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "करीब 20 पर का मार्केट शेयर के साथ भारत की दूसरी सबसे बड़ी एयरलाइन कंपनी बन चुकी थी",
+      "t": "00:31",
+      "verified": true,
+      "seconds": 31.84,
+      "id": "S7-f2"
+    },
+    {
+      "metric": "Aircraft order value",
+      "value": "375 million",
+      "unit": "dollar",
+      "as_of": "unknown",
+      "context": "Order for Boeing 4737 400 and 6 Boeing 737 800",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "जट एयरवेज ने 375 मिलियन डॉलर में बोइंग के 4737 400 और छ बोइंग 737 800 एयरक्राफ्ट का ऑर्डर दिया",
+      "t": "02:33",
+      "verified": true,
+      "seconds": 153.4,
+      "id": "S7-f3"
+    },
+    {
+      "metric": "Passengers traveled",
+      "value": "24 lakh",
+      "unit": "passengers",
+      "as_of": "FY 1996-97",
+      "context": "Number of passengers traveled by the company",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "फाइनेंशियल ईयर 1996 से 97 में इस कंपनी ने करीब 24 लाख पैसेंजर्स को ट्र ट्रैवल करवाया",
+      "t": "02:33",
+      "verified": true,
+      "seconds": 153.4,
+      "id": "S7-f4"
+    },
+    {
+      "metric": "Aircraft order value",
+      "value": "550 million",
+      "unit": "dollar",
+      "as_of": "1999",
+      "context": "Order for 10 Boeing 737 800 aircraft",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "1999 में 550 मिलियन डॉलर में 10 बो 737 800 एयरक्राफ्ट का ऑर्डर दे दिया",
+      "t": "03:05",
+      "verified": true,
+      "seconds": 185.799,
+      "id": "S7-f5"
+    },
+    {
+      "metric": "IPO funds raised",
+      "value": "900 crore",
+      "unit": "crore",
+      "as_of": "2005",
+      "context": "Raised in exchange for 20% equity shares",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "कंपनी ने 20 पर इक्विटी शेयर के बदले करीब 900 करोड़ जुटाए",
+      "t": "04:07",
+      "verified": true,
+      "seconds": 247.519,
+      "id": "S7-f6"
+    },
+    {
+      "metric": "Air Sahara acquisition cost",
+      "value": "170 million",
+      "unit": "dollar",
+      "as_of": "April 2007",
+      "context": "Cost to buy Air Sahara",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "अप्रैल 2007 में 170 मिलियन डॉलर में एयर सहारा को खरीद लिया",
+      "t": "05:09",
+      "verified": true,
+      "seconds": 278.36,
+      "id": "S7-f7"
+    },
+    {
+      "metric": "Market share",
+      "value": "22.6%",
+      "unit": "%",
+      "as_of": "2010",
+      "context": "Became India's largest airline at that time",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "जिसके पास उस समय के मार्केट शेयर का करीब 22.6 पर हिस्सा था",
+      "t": "05:41",
+      "verified": true,
+      "seconds": 309.039,
+      "id": "S7-f8"
+    },
+    {
+      "metric": "CASK vs RASK gap",
+      "value": "+ 0.23",
+      "unit": "",
+      "as_of": "unknown",
+      "context": "Value indicating loss per kilometer traveled",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "जट एयरवेज के मामले में यह वैल्यू + 0.23 थी",
+      "t": "07:00",
+      "verified": true,
+      "seconds": 420.599,
+      "id": "S7-f9"
+    },
+    {
+      "metric": "IPO funds collected",
+      "value": "1900 crore",
+      "unit": "crore",
+      "as_of": "unknown",
+      "context": "Collected to reduce debt",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "आईपीओ के थ्रू करीब 1900 करोड़ कलेक्ट किया",
+      "t": "08:35",
+      "verified": true,
+      "seconds": 484.159,
+      "id": "S7-f10"
+    },
+    {
+      "metric": "Total debt",
+      "value": "8714 crore",
+      "unit": "crore",
+      "as_of": "March 2018",
+      "context": "Total debt accumulated on the company",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "मार्च 2018 तक कंपनी के ऊपर कुल 8714 करोड़ से भी अधिक कर्ज चढ़ चुका था",
+      "t": "09:09",
+      "verified": true,
+      "seconds": 515.88,
+      "id": "S7-f11"
+    },
+    {
+      "metric": "Debt amount",
+      "value": "10252 crore",
+      "unit": "crore",
+      "as_of": "End of 2015",
+      "context": "Debt level",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "2015 के आखिर में यह कर्ज 10252 करोड़ हो गया",
+      "t": "09:09",
+      "verified": true,
+      "seconds": 549.279,
+      "id": "S7-f12"
+    },
+    {
+      "metric": "Debt amount",
+      "value": "7654 crore",
+      "unit": "crore",
+      "as_of": "End of 2018",
+      "context": "Debt level",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "2018 के अंत तक यह कर्ज 7654 करोड़ तक हो गया",
+      "t": "09:09",
+      "verified": true,
+      "seconds": 549.279,
+      "id": "S7-f13"
+    },
+    {
+      "metric": "Revenue",
+      "value": "4000 crore",
+      "unit": "crore",
+      "as_of": "2014",
+      "context": "Annual revenue",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "2014 में करीब 4000 करोड़ का रेवेन्यू",
+      "t": "09:09",
+      "verified": true,
+      "seconds": 549.279,
+      "id": "S7-f14"
+    },
+    {
+      "metric": "Revenue",
+      "value": "2000 crore",
+      "unit": "crore",
+      "as_of": "2015",
+      "context": "Annual revenue",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "2015 में करीब 2000 करोड़ का रेवेन्यू",
+      "t": "09:09",
+      "verified": true,
+      "seconds": 549.279,
+      "id": "S7-f15"
+    },
+    {
+      "metric": "Revenue",
+      "value": "636 crore",
+      "unit": "crore",
+      "as_of": "2018",
+      "context": "Annual revenue",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "2018 तक आते-आते इसका रेवेन्यू कम होते-होते मात्र 636 करोड़ रह गया",
+      "t": "09:09",
+      "verified": true,
+      "seconds": 549.279,
+      "id": "S7-f16"
+    },
+    {
+      "metric": "Revenue",
+      "value": "33300 crore",
+      "unit": "crore",
+      "as_of": "December 2018",
+      "context": "Revenue generated by leveraging low fuel rates",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "दिसंबर 20188 तक कंपनी ने करीब 33300 करोड़ का रेवेन्यू जनरेट किया",
+      "t": "09:41",
+      "verified": true,
+      "seconds": 581,
+      "id": "S7-f17"
+    }
+  ],
+  "surprises": [
+    {
+      "point": "The company's own success led to its downfall.",
+      "why_surprising": "The speaker suggests that the rapid growth and expansion eventually consumed the company.",
+      "quote": "अगर एक लाइन में कहूं तो जट एयरवेज की खुद की सफलता उसे निगल गई",
+      "t": "01:01",
+      "verified": true,
+      "seconds": 61.879,
+      "id": "S7-s1"
+    },
+    {
+      "point": "Misuse of IPO funds.",
+      "why_surprising": "Instead of paying off debt, only 25% of the 1900 crore collected was used for debt repayment.",
+      "quote": "इन पैसों का सिर्फ 25 पर हिस्सा ही कंपनी के कर्ज को चुकाने के लिए लगाया गया बाकी का पैसा कंपनी के अलग अलग खर्चों को पूरा करने के लिए यूज कर लिया गया",
+      "t": "08:35",
+      "verified": true,
+      "seconds": 515.88,
+      "id": "S7-s2"
+    }
+  ],
+  "causes": [
+    {
+      "factor": "High operational costs relative to revenue (CASK vs RASK).",
+      "kind": "financial",
+      "explanation": "The cost to fly a passenger one kilometer was higher than the revenue earned from that passenger.",
+      "quote": "जब तक कॉस्ट पर अवेलेबल सीट किलोमीटर यानी कि सीएसके की वैल्यू रेवेन्यू पर अवेले वल सीट किलोमीटर यानी कि आरएसके से कम होती है तब कंपनी प्रॉफिट में रहती है",
+      "t": "07:00",
+      "verified": false,
+      "seconds": 420,
+      "id": "S7-c1"
+    },
+    {
+      "factor": "Inefficient cost structure compared to competitors.",
+      "kind": "strategic",
+      "explanation": "Jet Airways' cost per passenger kilometer was 30-35% higher than its competitors, while ticket prices were similar.",
+      "quote": "जट एयरवेज को जितना पैसा खर्च करना पड़ रहा था वो उसके कंपीटीटर से 30 से 35 पर अधिक था जबकि जट एयरवेज का टिकट प्राइस लगभग उन कंपनियों के बराबर ही था",
+      "t": "08:04",
+      "verified": true,
+      "seconds": 451.8,
+      "id": "S7-c2"
+    },
+    {
+      "factor": "Mismanagement of capital.",
+      "kind": "governance",
+      "explanation": "Funds raised through IPOs intended for debt reduction were largely diverted to other expenses.",
+      "quote": "सही मायने में इस पैसे का एक बड़ा हिस्सा कंपनी के कर्ज को चुकाने के लिए खर्च करना चाहिए था लेकिन ऐसा नहीं किया गया",
+      "t": "08:35",
+      "verified": true,
+      "seconds": 515.88,
+      "id": "S7-c3"
+    },
+    {
+      "factor": "Increasing debt and decreasing revenue.",
+      "kind": "financial",
+      "explanation": "The company faced a cycle of rising debt and shrinking revenue, making it impossible to sustain operations.",
+      "quote": "समय के साथ-साथ कर्ज घटना चाहिए था लेकिन ऐसा हुआ नहीं कंपनी का कर्ज और लगातार बढ़ता रहा",
+      "t": "09:09",
+      "verified": true,
+      "seconds": 549.279,
+      "id": "S7-c4"
+    }
+  ],
+  "entities": [
+    {
+      "name": "Jet Airways",
+      "type": "company",
+      "role": "The subject airline that failed"
+    },
+    {
+      "name": "Naresh Goyal",
+      "type": "person",
+      "role": "Founder of Jet Airways"
+    },
+    {
+      "name": "Air India",
+      "type": "company",
+      "role": "Former state-owned airline"
+    },
+    {
+      "name": "Manmohan Singh",
+      "type": "person",
+      "role": "Former Prime Minister and Finance Minister who introduced liberalization"
+    },
+    {
+      "name": "Boeing",
+      "type": "company",
+      "role": "Aircraft manufacturer"
+    },
+    {
+      "name": "Air Sahara",
+      "type": "company",
+      "role": "Acquired company renamed to Jet Lite"
+    },
+    {
+      "name": "Jet Lite",
+      "type": "company",
+      "role": "Rebranded Air Sahara"
+    },
+    {
+      "name": "Jet Connect",
+      "type": "company",
+      "role": "Low-cost brand launched by Jet Airways"
+    },
+    {
+      "name": "SpiceJet",
+      "type": "company",
+      "role": "Competitor"
+    },
+    {
+      "name": "Cal륙 (Colorock)",
+      "type": "company",
+      "role": "Company that attempted to buy and restart Jet Airways"
+    },
+    {
+      "name": "Supreme Court of India",
+      "type": "institution",
+      "role": "Authority that ordered liquidation"
+    }
+  ],
+  "claims_to_verify": [
+    {
+      "claim": "Jet Airways' CASK was 0.23 higher than RASK.",
+      "why": "vague"
+    },
+    {
+      "claim": "The company generated 33300 crore revenue in December 2018.",
+      "why": "hedged"
+    }
+  ],
+  "stats": {
+    "events": {
+      "total": 9,
+      "verified": 9
+    },
+    "figures": {
+      "total": 17,
+      "verified": 17
+    },
+    "surprises": {
+      "total": 2,
+      "verified": 2
+    },
+    "causes": {
+      "total": 4,
+      "verified": 3
+    }
+  }
+}

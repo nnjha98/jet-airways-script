@@ -1,0 +1,391 @@
+{
+  "key": "S6",
+  "relevance": {
+    "about_topic": true,
+    "share": "most",
+    "note": "The transcript provides a detailed business case study of Jet Airways' rise and collapse, focusing on Naresh Goyal's decisions."
+  },
+  "summary": "Jet Airways, founded by Naresh Goyal, rose from a travel agency to India's leading airline through strategic networking and premium service. However, the company collapsed due to a combination of ego-driven acquisitions like Air Sahara, intense competition from low-cost carriers like IndiGo, and massive debt. Ultimately, the downfall was accelerated by alleged financial irregularities where company funds were diverted to Goyal's private interests.",
+  "events": [
+    {
+      "date": "1967",
+      "sort_key": "1967",
+      "what": "Naresh Goyal started working as a cashier in his uncle's travel agency in Patiala.",
+      "who": "Naresh Goyal",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "1967 के पटियाला से जहां नरेश गोयल नाम का एक 18 साल का लड़का अपने मामा की ट्रैवल एजेंसी में कैशियर के तौर पर काम करता था।",
+      "t": "01:02",
+      "verified": true,
+      "seconds": 62.8,
+      "id": "S6-e1"
+    },
+    {
+      "date": "1974",
+      "sort_key": "1974",
+      "what": "Naresh Goyal opened his own company, Jet Air, which acted as a General Sales Agent (GSA).",
+      "who": "Naresh Goyal",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "7 साल बाद 1974 में नरेश गोयल ने अपनी खुद की कंपनी खोली jेट एयर।",
+      "t": "01:02",
+      "verified": true,
+      "seconds": 62.8,
+      "id": "S6-e2"
+    },
+    {
+      "date": "1991",
+      "sort_key": "1991",
+      "what": "Announcement of the Open Sky Policy in India, opening the skies to private companies.",
+      "who": "Indian Government",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "साल 1991 में भारत में ओपन स्काई पॉलिसी का अनाउंसमेंट किया गया",
+      "t": "02:07",
+      "verified": true,
+      "seconds": 94.799,
+      "id": "S6-e3"
+    },
+    {
+      "date": "1993-05-05",
+      "sort_key": "1993-05-05",
+      "what": "Jet Airways flew its first commercial flight.",
+      "who": "Jet Airways",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "5 मई 1993 जेट एयरवेज ने अपनी पहली कमर्शियल उड़ान भरी",
+      "t": "02:37",
+      "verified": true,
+      "seconds": 157.76,
+      "id": "S6-e4"
+    },
+    {
+      "date": "1997",
+      "sort_key": "1997",
+      "what": "The Indian Government introduced a rule prohibiting foreign airlines from holding stakes in domestic airlines.",
+      "who": "Indian Government",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "1997 में आया। इंडियन गवर्नमेंट ने अचानक एक नया नियम निकाला।",
+      "t": "03:40",
+      "verified": true,
+      "seconds": 220.159,
+      "id": "S6-e5"
+    },
+    {
+      "date": "2005",
+      "sort_key": "2005",
+      "what": "Jet Airways launched its IPO, which was a blockbuster hit.",
+      "who": "Jet Airways",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "साल 2005 जेट एयरवेज शेयर बाजार में अपना आईपीओ लेकर आई",
+      "t": "04:42",
+      "verified": true,
+      "seconds": 250.319,
+      "id": "S6-e6"
+    },
+    {
+      "date": "2005-05",
+      "sort_key": "2005-05",
+      "what": "Vijay Mallya launched Kingfisher Airlines.",
+      "who": "Vijay Mallya",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "मई 2005 में मालिया ने अपनी किंग फिशर एयरलाइंस लॉन्च की।",
+      "t": "05:13",
+      "verified": true,
+      "seconds": 313.199,
+      "id": "S6-e7"
+    },
+    {
+      "date": "2007-04",
+      "sort_key": "2007-04",
+      "what": "Naresh Goyal acquired Air Sahara for ₹250 crore to block Vijay Mallya.",
+      "who": "Naresh Goyal",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "अप्रैल 2007 में नरेश गोयल ने उस घाटे वाली कचरा कंपनी के लिए मुंह मांगी रकम दे दी ₹250 करोड़।",
+      "t": "05:44",
+      "verified": true,
+      "seconds": 344.72,
+      "id": "S6-e8"
+    },
+    {
+      "date": "2009",
+      "sort_key": "2009",
+      "what": "Jet Airways launched another low-cost airline, Jet Connect, to compete with IndiGo.",
+      "who": "Jet Airways",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "इंडिगो से लड़ने के लिए उन्होंने 2009 में एक और सस्ती एयरलाइन खोल दी। जेट कनेक्ट।",
+      "t": "09:51",
+      "verified": true,
+      "seconds": 591.68,
+      "id": "S6-e9"
+    },
+    {
+      "date": "2019-04-17",
+      "sort_key": "2019-04-17",
+      "what": "The final Jet Airways flight arrived from Amritsar to Mumbai, after which the airline ceased operations.",
+      "who": "Jet Airways",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "17 अप्रैल 2019 की वो मनहूस रात जेट एयरवेज की आखिरी फ्लाइट अमृतसर से मुंबई की ओर आई",
+      "t": "11:24",
+      "verified": true,
+      "seconds": 684.64,
+      "id": "S6-e10"
+    },
+    {
+      "date": "2023-09",
+      "sort_key": "2023-09",
+      "what": "ED arrested Naresh Goyal in connection with a ₹538 crore fraud involving Canara Bank.",
+      "who": "Naresh Goyal",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "सितंबर 2023 में उसी 74 साल के इंसान को ईडी ने गिरफ्तार कर लिया।",
+      "t": "12:57",
+      "verified": true,
+      "seconds": 777.44,
+      "id": "S6-e11"
+    }
+  ],
+  "figures": [
+    {
+      "metric": "Employees losing livelihoods",
+      "value": "20,000",
+      "unit": "employees",
+      "as_of": "2019",
+      "context": "Number of employees whose livelihoods were snatched overnight.",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "20,000 एम्प्लाइजस की रोजी-रोटी",
+      "t": "00:00",
+      "verified": true,
+      "seconds": 0.88,
+      "id": "S6-f1"
+    },
+    {
+      "metric": "Bank debt lost",
+      "value": "8,000",
+      "unit": "crore",
+      "as_of": "2019",
+      "context": "Amount of Indian banks' money that vanished.",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "भारत के बैंकों का ₹8,000 करोड़ हवा में ऐसे गायब हुआ",
+      "t": "00:00",
+      "verified": true,
+      "seconds": 0.88,
+      "id": "S6-f2"
+    },
+    {
+      "metric": "Naresh Goyal's starting salary",
+      "value": "300",
+      "unit": "₹",
+      "as_of": "1967",
+      "context": "Salary as a cashier in his uncle's agency.",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "सैलरी थी महज ₹300।",
+      "t": "01:02",
+      "verified": true,
+      "seconds": 62.8,
+      "id": "S6-f3"
+    },
+    {
+      "metric": "Partnership stake in Jet Airways",
+      "value": "20-20%",
+      "unit": "%",
+      "as_of": "pre-1997",
+      "context": "Stakes held by Gulf Air and Kuwait Airways.",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "इन दोनों विदेशी एयरलाइंस की 20-20% की हिस्सेदारी थी",
+      "t": "02:37",
+      "verified": true,
+      "seconds": 157.76,
+      "id": "S6-f4"
+    },
+    {
+      "metric": "Naresh Goyal's stake in Jet Airways",
+      "value": "60%",
+      "unit": "%",
+      "as_of": "pre-1997",
+      "context": "Stake held by Naresh Goyal.",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "बाकी की 60% नरेश गोयल की।",
+      "t": "02:37",
+      "verified": true,
+      "seconds": 157.76,
+      "id": "S6-f5"
+    },
+    {
+      "metric": "Acquisition cost of Air Sahara",
+      "value": "250",
+      "unit": "crore",
+      "as_of": "2007",
+      "context": "Amount paid for the loss-making company.",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "₹250 करोड़।",
+      "t": "06:14",
+      "verified": true,
+      "seconds": 374.88,
+      "id": "S6-f6"
+    },
+    {
+      "metric": "Canara Bank fraud amount",
+      "value": "538",
+      "unit": "crore",
+      "as_of": "2023",
+      "context": "Amount involved in the fraud leading to Goyal's arrest.",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "कैनरा बैंक के 538 करोड़ के फ्रॉड में",
+      "t": "12:57",
+      "verified": true,
+      "seconds": 777.44,
+      "id": "S6-f7"
+    }
+  ],
+  "surprises": [
+    {
+      "point": "The collapse was not due to competition from IndiGo.",
+      "why_surprising": "The speaker claims the real cause was internal sabotage/ego by the owner.",
+      "quote": "अगर आप में से किसी को भी यह लगता है कि Jet Airway सिर्फ इसलिए बर्बाद हुआ क्योंकि इंडिगो ने मार्केट में सस्ते टिकट बेचना शुरू कर दिया तो आप एक बहुत बड़े धोखे में जी गए।",
+      "t": "00:32",
+      "verified": true,
+      "seconds": 0.88,
+      "id": "S6-s1"
+    },
+    {
+      "point": "Company funds were used for personal expenses.",
+      "why_surprising": "Official bank accounts were used to pay for the owner's domestic staff and family.",
+      "quote": "जब 20,000 लोग सड़क पर भूखे मर रहे थे। उस वक्त नरेश गोयल के घर के नौकरों, पर्सनल स्टाफ और उनके परिवार के पर्सनल खर्चे जेट एयरवेज के ऑफिशियल बैंक अकाउंट से चुकाए जा रहे थे।",
+      "t": "12:57",
+      "verified": false,
+      "seconds": 777,
+      "id": "S6-s2"
+    }
+  ],
+  "causes": [
+    {
+      "factor": "Ego-driven acquisition of Air Sahara",
+      "kind": "strategic",
+      "explanation": "Purchased a loss-making company at a high price just to prevent Vijay Mallya from acquiring it.",
+      "quote": "सिर्फ और सिर्फ माले का रास्ता काटने के लिए अप्रैल 2007 में नरेश गोयल ने उस घाटे वाली कचरा कंपनी के लिए मुंह मांगी रकम दे दी ₹250 करोड़।",
+      "t": "05:44",
+      "verified": true,
+      "seconds": 344.72,
+      "id": "S6-c1"
+    },
+    {
+      "factor": "High maintenance costs due to diverse fleet",
+      "kind": "financial",
+      "explanation": "Operating multiple types of aircraft (737, 777, Airbus A30, ATR) increased training and spare part costs.",
+      "quote": "जेट एयरवेज के पास जहाजों का पूरा चिड़ियाघर था। 737, 777, एयरबस A30 और छोटे एटीआर प्लेेंस। नतीजा हर प्लेन के लिए अलग से पायलट की ट्रेनिंग, अलग से स्पेयर पार्ट और अलग से इंजीनियर।",
+      "t": "07:46",
+      "verified": true,
+      "seconds": 466.88,
+      "id": "S6-c2"
+    },
+    {
+      "factor": "IndiGo's efficient operational model",
+      "kind": "market",
+      "explanation": "IndiGo used a single aircraft type (Airbus A320) and faster turnaround times (25 mins) to maximize revenue.",
+      "quote": "इंडिगो ने 25 मिनट का रूल बना दिया। ... इंडिगो का जहाज दिन भर में जेट एयरवेज के जहाज से दो से तीन ज्यादा उड़ाने भर रहा था।",
+      "t": "08:50",
+      "verified": false,
+      "seconds": 530,
+      "id": "S6-c3"
+    },
+    {
+      "factor": "Diversion of funds to private entities",
+      "kind": "governance",
+      "explanation": "Money was transferred to shell companies in Dubai, Ireland, and Tax under the guise of consultancy fees.",
+      "quote": "फर्जी कंसलटेंसी और प्रोफेशनल फीस के नाम पर फेक इनवॉइसेस बनाए गए और करोड़ों में रुपए दुबई, आयरलैंड और टेक्स जैसे देशों में बैठी शेल कंपनीज़ को ट्रांसफर कर दिए गए।",
+      "t": "12:27",
+      "verified": true,
+      "seconds": 747.04,
+      "id": "S6-c4"
+    }
+  ],
+  "entities": [
+    {
+      "name": "Jet Airways",
+      "type": "company",
+      "role": "The subject airline that collapsed."
+    },
+    {
+      "name": "Naresh Goyal",
+      "type": "person",
+      "role": "Founder and former chairman of Jet Airways."
+    },
+    {
+      "name": "IndiGo",
+      "type": "company",
+      "role": "Low-cost competitor."
+    },
+    {
+      "name": "Vijay Mallya",
+      "type": "person",
+      "role": "Founder of Kingfisher Airlines and rival to Naresh Goyal."
+    },
+    {
+      "name": "Air Sahara",
+      "type": "company",
+      "role": "The loss-making company acquired by Jet Airways."
+    },
+    {
+      "name": "Tata",
+      "type": "company",
+      "role": "Potential investor that withdrew due to Goyal's refusal to step down."
+    },
+    {
+      "name": "Etihad Airways",
+      "type": "company",
+      "role": "Potential investor that withdrew due to Goyal's refusal to step down."
+    },
+    {
+      "name": "Ernst & Young",
+      "type": "institution",
+      "role": "Forensic audit firm hired by SBI."
+    },
+    {
+      "name": "State Bank of India",
+      "type": "institution",
+      "role": "Bank that ordered the forensic audit."
+    }
+  ],
+  "claims_to_verify": [
+    {
+      "claim": "The 1997 rule was brought to stop Tata and Singapore Airlines joint venture.",
+      "why": "attributed"
+    },
+    {
+      "claim": "Naresh Goyal's private GSA companies were receiving advance commissions from Jet Airways while the airline was in debt.",
+      "why": "hedged"
+    }
+  ],
+  "stats": {
+    "events": {
+      "total": 11,
+      "verified": 11
+    },
+    "figures": {
+      "total": 7,
+      "verified": 7
+    },
+    "surprises": {
+      "total": 2,
+      "verified": 1
+    },
+    "causes": {
+      "total": 4,
+      "verified": 3
+    }
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "key": "S2",
+  "relevance": {
+    "about_topic": true,
+    "share": "most",
+    "note": "The speaker discusses the bankruptcy of Jet Airways, comparing its service model to Indigo's."
+  },
+  "summary": "The speaker recounts a personal experience with Jet Airways involving flight cancellations and mismanagement. He attributes the airline's failure to internal mismanagement and siphoning of funds, contrasting its high-service model with Indigo's low-cost, no-frills approach.",
+  "events": [
+    {
+      "date": "recently",
+      "sort_key": "",
+      "what": "The speaker took a flight on Jet Airways where two flights were combined into one.",
+      "who": "Jet Airways",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "I took a flight on Jet Airways. So you know, how recent this is.",
+      "t": "00:38",
+      "verified": true,
+      "seconds": 38.32,
+      "id": "S2-e1"
+    },
+    {
+      "date": "unknown",
+      "sort_key": "",
+      "what": "The speaker tweeted about his cancelled ticket, which allegedly caused stocks to fall.",
+      "who": "Kenny Sebastian",
+      "certainty": "hedged",
+      "attributed_to": "",
+      "quote": "Kenny Sebastian tweeted and boom! Stocks fell.",
+      "t": "01:39",
+      "verified": true,
+      "seconds": 99.12,
+      "id": "S2-e2"
+    }
+  ],
+  "figures": [],
+  "surprises": [
+    {
+      "point": "The speaker's tweet allegedly coincided with a stock drop.",
+      "why_surprising": "The speaker felt guilty thinking his single tweet caused the airline's downfall.",
+      "quote": "Kenny Sebastian tweeted and boom! Stocks fell.",
+      "t": "01:39",
+      "verified": true,
+      "seconds": 99.12,
+      "id": "S2-s1"
+    }
+  ],
+  "causes": [
+    {
+      "factor": "Mismanagement and siphoning of funds",
+      "kind": "governance",
+      "explanation": "The speaker claims the company went bankrupt due to internal mismanagement and funds being siphoned out.",
+      "quote": "it was mismanagement, okay. Classic! Classic! Someone internally was just siphoning out funds for shit.",
+      "t": "01:39",
+      "verified": true,
+      "seconds": 99.12,
+      "id": "S2-c1"
+    },
+    {
+      "factor": "High service costs",
+      "kind": "strategic",
+      "explanation": "Jet Airways provided comforts like blankets and food choices which contrasted with the low-cost model of Indigo.",
+      "quote": "Jet airways made the mistake of giving us comfort.",
+      "t": "02:12",
+      "verified": true,
+      "seconds": 132.38,
+      "id": "S2-c2"
+    }
+  ],
+  "entities": [
+    {
+      "name": "Jet Airways",
+      "type": "company",
+      "role": "failed airline"
+    },
+    {
+      "name": "Indigo",
+      "type": "company",
+      "role": "successful airline"
+    },
+    {
+      "name": "Kenny Sebastian",
+      "type": "person",
+      "role": "speaker"
+    }
+  ],
+  "claims_to_verify": [
+    {
+      "claim": "Kenny Sebastian's tweet caused Jet Airways stocks to fall.",
+      "why": "hedged"
+    },
+    {
+      "claim": "The airline failed because someone was siphoning out funds.",
+      "why": "hedged"
+    }
+  ],
+  "stats": {
+    "events": {
+      "total": 2,
+      "verified": 2
+    },
+    "figures": {
+      "total": 0,
+      "verified": 0
+    },
+    "surprises": {
+      "total": 1,
+      "verified": 1
+    },
+    "causes": {
+      "total": 2,
+      "verified": 2
+    }
+  }
+}

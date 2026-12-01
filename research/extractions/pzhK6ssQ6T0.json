@@ -1,0 +1,478 @@
+{
+  "key": "S4",
+  "relevance": {
+    "about_topic": true,
+    "share": "most",
+    "note": "The source provides a detailed chronological account of Jet Airways' rise, strategic errors, financial struggles, and eventual grounding."
+  },
+  "summary": "Jet Airways, founded in 1992 by Naresh Goyal, rose to become India's largest private airline before a series of strategic and financial missteps led to its downfall. Key factors included the expensive and poorly due-diligenced acquisition of Air Sahara, intense competition from low-cost carriers like IndiGo, and high debt levels. The airline was further crippled by the 2008 financial crisis, soaring fuel prices, and currency devaluation, leading to its eventual grounding in 2019.",
+  "events": [
+    {
+      "date": "1992",
+      "sort_key": "1992",
+      "what": "Jet Airways was founded by Naresh Goyal with funding from Gulf Air and Kuwait Airways.",
+      "who": "Naresh Goyal, Gulf Air, Kuwait Airways",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "in 1992 jet airways was founded by naresh goyal",
+      "t": "00:34",
+      "verified": true,
+      "seconds": 34.32,
+      "id": "S4-e1"
+    },
+    {
+      "date": "1995",
+      "sort_key": "1995",
+      "what": "The airline was officially allowed to operate scheduled passenger services.",
+      "who": "Jet Airways",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "in 1995 they were officially allowed to operate scheduled passenger services",
+      "t": "01:06",
+      "verified": true,
+      "seconds": 66,
+      "id": "S4-e2"
+    },
+    {
+      "date": "1996",
+      "sort_key": "1996",
+      "what": "Jet Airways placed its first aircraft order from Boeing for 10 aircraft.",
+      "who": "Jet Airways, Boeing",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "in 1996 jet airways placed their first aircraft order from boeing for 10 aircraft",
+      "t": "01:06",
+      "verified": true,
+      "seconds": 66,
+      "id": "S4-e3"
+    },
+    {
+      "date": "1997",
+      "sort_key": "1997",
+      "what": "The government banned foreign airlines from taking equity stakes, forcing Naresh Goyal to buy back shares.",
+      "who": "Indian Government, Naresh Goyal",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "in 1997 the government banned foreign airlines from taking equity stakes",
+      "t": "01:38",
+      "verified": true,
+      "seconds": 98.479,
+      "id": "S4-e4"
+    },
+    {
+      "date": "2004",
+      "sort_key": "2004",
+      "what": "The airline launched international flights.",
+      "who": "Jet Airways",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "the airline was able to launch international flights in 2004",
+      "t": "02:09",
+      "verified": true,
+      "seconds": 129.92,
+      "id": "S4-e5"
+    },
+    {
+      "date": "May 2005",
+      "sort_key": "2005-05",
+      "what": "Jet Airways launched flights to London.",
+      "who": "Jet Airways",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "in may 2005 they launched flights to london",
+      "t": "02:09",
+      "verified": true,
+      "seconds": 129.92,
+      "id": "S4-e6"
+    },
+    {
+      "date": "2006",
+      "sort_key": "2006",
+      "what": "Jet Airways proposed an acquisition of Air Sahara worth half a billion dollars, which initially fell through due to government regulation delays.",
+      "who": "Jet Airways, Air Sahara, Government",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "jet airways had proposed an acquisition worth half a billion dollars",
+      "t": "02:41",
+      "verified": true,
+      "seconds": 161.44,
+      "id": "S4-e7"
+    },
+    {
+      "date": "2007",
+      "sort_key": "2007",
+      "what": "Jet Airways reached a new agreement to acquire Air Sahara for a few hundred million dollars.",
+      "who": "Jet Airways, Air Sahara",
+      "certainty": "hedged",
+      "attributed_to": "different sources",
+      "quote": "well in 2007 they finally reached a new agreement for what seemed like a better deal",
+      "t": "03:42",
+      "verified": true,
+      "seconds": 222.72,
+      "id": "S4-e8"
+    },
+    {
+      "date": "2008",
+      "sort_key": "2008",
+      "what": "The financial crisis hit, causing oil prices to soar.",
+      "who": "Global economy",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "after air sahara's integration into jet airways the 2008 financial crisis hit",
+      "t": "07:19",
+      "verified": true,
+      "seconds": 439.199,
+      "id": "S4-e9"
+    },
+    {
+      "date": "2019",
+      "sort_key": "2019",
+      "what": "Operations came to a standstill and employees went unpaid.",
+      "who": "Jet Airways, Employees",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "but in 2019 things came to a standstill",
+      "t": "10:22",
+      "verified": true,
+      "seconds": 622.079,
+      "id": "S4-e10"
+    },
+    {
+      "date": "August 2020",
+      "sort_key": "2020-08",
+      "what": "The airline was supposedly temporarily grounded.",
+      "who": "Jet Airways",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "as of august 2020 it's unclear what will happen to jet airways",
+      "t": "10:52",
+      "verified": true,
+      "seconds": 652.64,
+      "id": "S4-e11"
+    }
+  ],
+  "figures": [
+    {
+      "metric": "domestic market share in 1996",
+      "value": "20",
+      "unit": "%",
+      "as_of": "1996",
+      "context": "achieved by the young airline",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "that year they already achieved a 20 domestic market share",
+      "t": "01:38",
+      "verified": true,
+      "seconds": 98.479,
+      "id": "S4-f1"
+    },
+    {
+      "metric": "proposed Air Sahara acquisition value",
+      "value": "half a billion",
+      "unit": "dollars",
+      "as_of": "2006",
+      "context": "initial proposed amount",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "worth half a billion dollars",
+      "t": "03:12",
+      "verified": true,
+      "seconds": 192.56,
+      "id": "S4-f2"
+    },
+    {
+      "metric": "Air Sahara acquisition price",
+      "value": "a few hundred million",
+      "unit": "dollars",
+      "as_of": "2007",
+      "context": "final deal price",
+      "certainty": "hedged",
+      "attributed_to": "different sources",
+      "quote": "a few hundred million dollars as opposed to half a billion",
+      "t": "03:42",
+      "verified": true,
+      "seconds": 222.72,
+      "id": "S4-f3"
+    },
+    {
+      "metric": "daily losses for Kingfisher and Jet Airways",
+      "value": "up to 10 crore",
+      "unit": "rupees",
+      "as_of": "undated",
+      "context": "claimed by Times of India",
+      "certainty": "attributed",
+      "attributed_to": "Times of India",
+      "quote": "claiming they were losing up to 10 crore rupees daily",
+      "t": "04:15",
+      "verified": true,
+      "seconds": 255.2,
+      "id": "S4-f4"
+    },
+    {
+      "metric": "estimated daily loss in USD",
+      "value": "2 million",
+      "unit": "dollars",
+      "as_of": "undated",
+      "context": "conversion of 10 crore rupees",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "the estimated conversion of that would be 2 million dollars a day",
+      "t": "04:15",
+      "verified": true,
+      "seconds": 255.2,
+      "id": "S4-f5"
+    },
+    {
+      "metric": "combined domestic market share (Jet and Kingfisher)",
+      "value": "almost 50",
+      "unit": "%",
+      "as_of": "undated",
+      "context": "achieved through partnership",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "kingfisher and jet airways would achieve almost 50 percent market share domestically",
+      "t": "04:47",
+      "verified": true,
+      "seconds": 287.68,
+      "id": "S4-f6"
+    },
+    {
+      "metric": "crude oil price increase",
+      "value": "nearly 80",
+      "unit": "%",
+      "as_of": "2008",
+      "context": "over the last 12 months",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "having jumped nearly 80 percent over the last 12 months",
+      "t": "07:19",
+      "verified": true,
+      "seconds": 439.199,
+      "id": "S4-f7"
+    },
+    {
+      "metric": "Jet Airways target revenue",
+      "value": "500 million",
+      "unit": "dollars",
+      "as_of": "2008-2009",
+      "context": "aim for the period",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "aiming for a revenue of 500 million dollars for 2008-2009",
+      "t": "07:49",
+      "verified": true,
+      "seconds": 439.199,
+      "id": "S4-f8"
+    },
+    {
+      "metric": "jet fuel cost share",
+      "value": "34",
+      "unit": "%",
+      "as_of": "undated",
+      "context": "of cost at Indian carriers",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "jet fuel accounts for 34 of cost at indian carriers",
+      "t": "08:50",
+      "verified": true,
+      "seconds": 530.8,
+      "id": "S4-f9"
+    },
+    {
+      "metric": "global average jet fuel cost share",
+      "value": "24",
+      "unit": "%",
+      "as_of": "undated",
+      "context": "comparison to Indian carriers",
+      "certainty": "stated",
+      "attributed_to": "",
+      "quote": "while the average is only 24 globally",
+      "t": "08:50",
+      "verified": true,
+      "seconds": 530.8,
+      "id": "S4-f10"
+    }
+  ],
+  "surprises": [
+    {
+      "point": "The scale of the low-cost carrier threat was not predicted.",
+      "why_surprising": "News articles from the time did not foresee how powerful LCCs would become.",
+      "quote": "it's fascinating reading news articles from this time because no one was predicting just how powerful low-cost airlines would become in india",
+      "t": "04:47",
+      "verified": true,
+      "seconds": 287.68,
+      "id": "S4-s1"
+    }
+  ],
+  "causes": [
+    {
+      "factor": "Poor due diligence on Air Sahara acquisition",
+      "kind": "strategic",
+      "explanation": "Jet Airways paid too much for a loss-making airline with poorly maintained, non-airworthy planes.",
+      "quote": "the newspaper claimed the jet airways could have done better due diligence",
+      "t": "03:12",
+      "verified": true,
+      "seconds": 192.56,
+      "id": "S4-c1"
+    },
+    {
+      "factor": "Competition from Low-Cost Carriers (LCCs)",
+      "kind": "market",
+      "explanation": "IndiGo, SpiceJet, and Go Air put immense price pressure on full-service carriers.",
+      "quote": "the immense price pressure the low-cost airlines put on full-service airlines in india",
+      "t": "02:09",
+      "verified": true,
+      "seconds": 129.92,
+      "id": "S4-c2"
+    },
+    {
+      "factor": "High debt levels",
+      "kind": "financial",
+      "explanation": "The acquisition of Air Sahara left the company with too much debt.",
+      "quote": "partly because of bad timing and partly because of too much debt",
+      "t": "06:49",
+      "verified": true,
+      "seconds": 409.039,
+      "id": "S4-c3"
+    },
+    {
+      "factor": "Soaring fuel prices",
+      "kind": "external",
+      "explanation": "The 2008 financial crisis caused crude oil prices to jump significantly.",
+      "quote": "pushing oil prices through the roof",
+      "t": "07:19",
+      "verified": true,
+      "seconds": 439.199,
+      "id": "S4-c4"
+    },
+    {
+      "factor": "Currency devaluation",
+      "kind": "external",
+      "explanation": "The rupee halved against the US dollar, doubling costs for airlines with USD-denominated expenses.",
+      "quote": "the value of the rupee fell and over the past decade it has halved in comparison to the us dollar",
+      "t": "08:50",
+      "verified": true,
+      "seconds": 530.8,
+      "id": "S4-c5"
+    },
+    {
+      "factor": "Ineffective low-cost subsidiary management",
+      "kind": "strategic",
+      "explanation": "Using the same management for both full-service and low-cost airlines led to failure.",
+      "quote": "Most full service carriers that try launching low-cost airlines fail especially if they use the same management for both airlines",
+      "t": "09:20",
+      "verified": true,
+      "seconds": 560.959,
+      "id": "S4-c6"
+    }
+  ],
+  "entities": [
+    {
+      "name": "Jet Airways",
+      "type": "company",
+      "role": "Subject airline"
+    },
+    {
+      "name": "Naresh Goyal",
+      "type": "person",
+      "role": "Founder and owner"
+    },
+    {
+      "name": "Gulf Air",
+      "type": "company",
+      "role": "Initial funder"
+    },
+    {
+      "name": "Kuwait Airways",
+      "type": "company",
+      "role": "Initial funder"
+    },
+    {
+      "name": "Boeing",
+      "type": "company",
+      "role": "Aircraft manufacturer"
+    },
+    {
+      "name": "Air Sahara",
+      "type": "company",
+      "role": "Acquired airline"
+    },
+    {
+      "name": "Jet Light",
+      "type": "company",
+      "role": "Rebranded Air Sahara"
+    },
+    {
+      "name": "Kingfisher",
+      "type": "company",
+      "role": "Partner airline"
+    },
+    {
+      "name": "IndiGo",
+      "type": "company",
+      "role": "Low-cost competitor"
+    },
+    {
+      "name": "SpiceJet",
+      "type": "company",
+      "role": "Low-cost competitor"
+    },
+    {
+      "name": "Go Air",
+      "type": "company",
+      "role": "Low-cost competitor"
+    },
+    {
+      "name": "Air India",
+      "type": "company",
+      "role": "Government-run competitor"
+    },
+    {
+      "name": "Emirates",
+      "type": "company",
+      "role": "International competitor"
+    },
+    {
+      "name": "Etihad",
+      "type": "company",
+      "role": "International competitor"
+    },
+    {
+      "name": "Qatar",
+      "type": "company",
+      "role": "International competitor"
+    }
+  ],
+  "claims_to_verify": [
+    {
+      "claim": "Jet Airways had contact with the Indian criminal underworld regarding financial transactions in 2001.",
+      "why": "hedged"
+    },
+    {
+      "claim": "Jet Airways was formed largely through foreign shell companies funded by the Indian underworld in 2016.",
+      "why": "hedged"
+    },
+    {
+      "claim": "Goyal received illegal money from Middle Eastern carriers in 2002.",
+      "why": "hedged"
+    }
+  ],
+  "stats": {
+    "events": {
+      "total": 11,
+      "verified": 11
+    },
+    "figures": {
+      "total": 10,
+      "verified": 10
+    },
+    "surprises": {
+      "total": 1,
+      "verified": 1
+    },
+    "causes": {
+      "total": 6,
+      "verified": 6
+    }
+  }
+}

@@ -1,0 +1,3166 @@
+{
+  "topic": "the fall of jet airways",
+  "generatedAt": "2026-11-28T18:30:58.607Z",
+  "sourcesUsed": [
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S8"
+  ],
+  "sourcesExcluded": [],
+  "overview": "Founded in 1992 by Naresh Goyal, Jet Airways rose from a travel agency to become India's premier private airline by offering premium services. The airline's dominance was eventually challenged by the rise of low-cost carriers like IndiGo and strategic missteps, most notably the expensive and poorly due-diligenced acquisition of Air Sahara. Financial instability was further exacerbated by the 2008 financial crisis, soaring fuel prices, and a weakening rupee. Allegations of financial mismanagement and the siphoning of company funds to private interests further crippled the business. Despite an investment from Etihad Airways, the airline could not sustain its high operational costs and mounting debt. Jet Airways ultimately ceased operations in 2019, leading to the arrest of Naresh Goyal and a final liquidation order by the Supreme Court in 2024.",
+  "one_line": "Jet Airways' transition from India's leading premium airline to bankruptcy was driven by high operational costs, intense low-cost competition, and alleged financial mismanagement.",
+  "entities": [
+    {
+      "name": "Jet Airways",
+      "type": "company",
+      "role": "The subject airline that collapsed"
+    },
+    {
+      "name": "Naresh Goyal",
+      "type": "person",
+      "role": "Founder and former chairman of Jet Airways"
+    },
+    {
+      "name": "IndiGo",
+      "type": "company",
+      "role": "Successful low-cost competitor"
+    },
+    {
+      "name": "Air Sahara",
+      "type": "company",
+      "role": "The loss-making company acquired by Jet to become JetLite"
+    },
+    {
+      "name": "Etihad Airways",
+      "type": "company",
+      "role": "Abu Dhabi-based airline that invested in Jet"
+    },
+    {
+      "name": "Vijay Mallya",
+      "type": "person",
+      "role": "Founder of Kingfisher Airlines and rival to Naresh Goyal"
+    },
+    {
+      "name": "Canara Bank",
+      "type": "institution",
+      "role": "Complainant in the fraud case"
+    },
+    {
+      "name": "Supreme Court of India",
+      "type": "institution",
+      "role": "Authority that ordered liquidation"
+    },
+    {
+      "name": "Anita Goyal",
+      "type": "person",
+      "role": "Board Member of Jet Airways and wife of Naresh Goyal"
+    },
+    {
+      "name": "Tata Group",
+      "type": "company",
+      "role": "Business group that offered to help Jet Airways"
+    }
+  ],
+  "open_questions": [
+    {
+      "question": "To what extent did the specific decision to acquire Air Sahara to block Vijay Mallya contribute to the total debt compared to external economic factors?",
+      "why": "Sources debate whether the collapse was primarily due to ego-driven acquisitions or unavoidable market shifts like fuel prices and the rupee crash."
+    }
+  ],
+  "contested": [
+    {
+      "claim": "The Air Sahara acquisition was driven by ego to prevent Vijay Mallya from acquiring it.",
+      "why_contested": "Some sources attribute the downfall to broader economic factors and mismanagement rather than this specific competitive motive."
+    },
+    {
+      "claim": "Kenny Sebastian's tweet caused Jet Airways stocks to fall.",
+      "why_contested": "This claim is noted as hedged in the research notes."
+    }
+  ],
+  "verification_queries": [
+    "What was the exact final acquisition price of Air Sahara in Indian Rupees?",
+    "What was the total debt amount of Jet Airways at the time of its 2019 bankruptcy?",
+    "How much was the total amount of fraud alleged by Canara Bank against Naresh Goyal?",
+    "What was the exact percentage of the rupee's devaluation against the USD during the period of Jet Airways' decline?",
+    "What was the specific CASK to RASK gap value reported by auditors?",
+    "How much did Etihad Airways pay for its 24% stake in Jet Airways?",
+    "What was the total amount of unpaid employee salaries at the time of grounding?",
+    "What was the exact amount of funds raised during the Jet Airways IPO?",
+    "What was the total value of the aircraft order placed with Boeing?",
+    "What was the final fuel weight in kilograms upon the landing of Flight 555 at Trivandrum?"
+  ],
+  "timeline": [
+    {
+      "date": "1949",
+      "sort_key": "1949",
+      "event": "Naresh Goyal was born in Sangrur, Punjab.",
+      "significance": "",
+      "conflict": "",
+      "note": "",
+      "fact_ids": [
+        "S8-e1"
+      ],
+      "source_count": 1,
+      "verified_quotes": 1,
+      "evidence": [
+        {
+          "id": "S8-e1",
+          "doc": "S8",
+          "t": 98.44,
+          "verified": true,
+          "quote": "1949, संगरूर, पंजाब। एक जेवर के कारोबारी के घर बेटा पैदा होता है।"
+        }
+      ]
+    },
+    {
+      "date": "1967",
+      "sort_key": "1967",
+      "event": "Naresh Goyal started working as a cashier at his uncle's travel agency, East West Agencies in Delhi, at age 18.",
+      "significance": "",
+      "conflict": "",
+      "note": "",
+      "fact_ids": [
+        "S6-e1",
+        "S8-e2"
+      ],
+      "source_count": 2,
+      "verified_quotes": 2,
+      "evidence": [
+        {
+          "id": "S6-e1",
+          "doc": "S6",
+          "t": 62.8,
+          "verified": true,
+          "quote": "1967 के पटियाला से जहां नरेश गोयल नाम का एक 18 साल का लड़का अपने मामा की ट्रैवल एजेंसी में कैशियर के तौर पर काम करता था।"
+        },
+        {
+          "id": "S8-e2",
+          "doc": "S8",
+          "t": 160.62,
+          "verified": true,
+          "quote": "1967, 18 साल की उम्र। दिल्ली। रिश्ते के उसी मामा की travel agency East West Agencies। काम cashier का।"
+        }
+      ]
+    },
+    {
+      "date": "1974",
+      "sort_key": "1974",
+      "event": "Naresh Goyal opened his own company, Jet Air, which acted as a General Sales Agent (GSA).",
+      "significance": "",
+      "conflict": "",
+      "note": "",
+      "fact_ids": [
+        "S6-e2",
+        "S6-e3",
+        "S8-e3"
+      ],
+      "source_count": 2,
+      "verified_quotes": 3,
+      "evidence": [
+        {
+          "id": "S6-e2",
+          "doc": "S6",
+          "t": 62.8,
+          "verified": true,
+          "quote": "7 साल बाद 1974 में नरेश गोयल ने अपनी खुद की कंपनी खोली jेट एयर।"
+        },
+        {
+          "id": "S6-e3",
+          "doc": "S6",
+          "t": 94.799,
+          "verified": true,
+          "quote": "साल 1991 में भारत में ओपन स्काई पॉलिसी का अनाउंसमेंट किया गया"
+        },
+        {
+          "id": "S8-e3",
+          "doc": "S8",
+          "t": 191.2,
+          "verified": true,
+          "quote": "1974 उन्होंने अपनी company खोली Jet Air।"
+        }
+      ]
+    },
+    {
+      "date": "1980s",
+      "sort_key": "1980",
+      "event": "Naresh Goyal married Anita.",
+      "significance": "",
+      "conflict": "",
+      "note": "",
+      "fact_ids": [
+        "S8-e4"
+      ],
+      "source_count": 1,
+      "verified_quotes": 1,
+      "evidence": [
+        {
+          "id": "S8-e4",
+          "doc": "S8",
+          "t": 224.46,
+          "verified": true,
+          "quote": "शादी 1980 के दशक में हुई।"
+        }
+      ]
+    },
+    {
+      "date": "1991",
+      "sort_key": "1991",
+      "event": "The Indian Government announced the Open Sky Policy, opening the skies to private companies.",
+      "significance": "",
+      "conflict": "",
+      "note": "",
+      "fact_ids": [
+        "S6-e3"
+      ],
+      "source_count": 1,
+      "verified_quotes": 1,
+      "evidence": [
+        {
+          "id": "S6-e3",
+          "doc": "S6",
+          "t": 94.799,
+          "verified": true,
+          "quote": "साल 1991 में भारत में ओपन स्काई पॉलिसी का अनाउंसमेंट किया गया"
+        }
+      ]
+    },
+    {
+      "date": "1992",
+      "sort_key": "1992",
+      "event": "Jet Airways was founded by Naresh Goyal with funding from Gulf Air and Kuwait Airways, headquartered in Delhi.",
+      "significance": "",
+      "conflict": "",
+      "note": "",
+      "fact_ids": [
+        "S4-e1",
+        "S7-e1"
+      ],
+      "source_count": 2,
+      "verified_quotes": 2,
+      "evidence": [
+        {
+          "id": "S4-e1",
+          "doc": "S4",
+          "t": 34.32,
+          "verified": true,
+          "quote": "in 1992 jet airways was founded by naresh goyal"
+        },
+        {
+          "id": "S7-e1",
+          "doc": "S7",
+          "t": 92.24,
+          "verified": true,
+          "quote": "अप्रैल 1992 में नरेश गोयल नाम के एक बिजनेसमैन ने जट एयरवेज नाम की एक प्राइवेट एयरलाइन कंपनी की शुरुआत की"
+        }
+      ]
+    },
+    {
+      "date": "1993",
+      "sort_key": "1993",
+      "event": "Jet Airways began operations with four Boeing airplanes and became India's second largest airline within 4 years.",
+      "significance": "",
+      "conflict": "",
+      "note": "",
+      "fact_ids": [
+        "S5-e1",
+        "S7-e2"
+      ],
+      "source_count": 2,
+      "verified_quotes": 2,
+      "evidence": [
+        {
+          "id": "S5-e1",
+          "doc": "S5",
+          "t": 30.12,
+          "verified": true,
+          "quote": "And in 1993, Jet Airways took off with just four Boeing airplanes."
+        },
+        {
+          "id": "S7-e2",
+          "doc": "S7",
+          "t": 31.84,
+          "verified": true,
+          "quote": "1993 में अपने शुरुआत के महज 4 साल के अंदर ही इसने करीब 20 पर का मार्केट शेयर के साथ भारत की दूसरी सबसे बड़ी एयरलाइन कंपनी बन चुकी थी"
+        }
+      ]
+    },
+    {
+      "date": "May 5, 1993",
+      "sort_key": "1993-05-05",
+      "event": "Jet Airways flew its first commercial flight from a Mumbai runway with a Boeing 737.",
+      "significance": "",
+      "conflict": "",
+      "note": "",
+      "fact_ids": [
+        "S6-e4",
+        "S8-e5"
+      ],
+      "source_count": 2,
+      "verified_quotes": 2,
+      "evidence": [
+        {
+          "id": "S6-e4",
+          "doc": "S6",
+          "t": 157.76,
+          "verified": true,
+          "quote": "5 मई 1993 जेट एयरवेज ने अपनी पहली कमर्शियल उड़ान भरी"
+        },
+        {
+          "id": "S8-e5",
+          "doc": "S8",
+          "t": 320.24,
+          "verified": true,
+          "quote": "1993, 5 May। मुंबई के runway से एक Boeing 737 उड़ान भरता है।"
+        }
+      ]
+    },
+    {
+      "date": "January 14, 1995",
+      "sort_key": "1995-01-14",
+      "event": "Jet Airways was officially allowed to operate scheduled passenger services.",
+      "significance": "",
+      "conflict": "",
+      "note": "",
+      "fact_ids": [
+        "S4-e2",
+        "S7-e3"
+      ],
+      "source_count": 2,
+      "verified_quotes": 2,
+      "evidence": [
+        {
+          "id": "S4-e2",
+          "doc": "S4",
+          "t": 66,
+          "verified": true,
+          "quote": "in 1995 they were officially allowed to operate scheduled passenger services"
+        },
+        {
+          "id": "S7-e3",
+          "doc": "S7",
+          "t": 122.399,
+          "verified": true,
+          "quote": "14 जनवरी 1995 को जेट एयरवेज को एक शेड्यूल एयरलाइन का स्टेटस दिया गया"
+        }
+      ]
+    },
+    {
+      "date": "1996",
+      "sort_key": "1996",
+      "event": "Jet Airways placed its first aircraft order from Boeing for 10 aircraft.",
+      "significance": "",
+      "conflict": "",
+      "note": "",
+      "fact_ids": [
+        "S4-e3"
+      ],
+      "source_count": 1,
+      "verified_quotes": 1,
+      "evidence": [
+        {
+          "id": "S4-e3",
+          "doc": "S4",
+          "t": 66,
+          "verified": true,
+          "quote": "in 1996 jet airways placed their first aircraft order from boeing for 10 aircraft"
+        }
+      ]
+    },
+    {
+      "date": "1997",
+      "sort_key": "1997",
+      "event": "The Indian Government introduced a rule prohibiting foreign airlines from holding equity stakes in domestic airlines, forcing Naresh Goyal to buy back shares.",
+      "significance": "",
+      "conflict": "",
+      "note": "",
+      "fact_ids": [
+        "S4-e4",
+        "S6-e5"
+      ],
+      "source_count": 2,
+      "verified_quotes": 2,
+      "evidence": [
+        {
+          "id": "S4-e4",
+          "doc": "S4",
+          "t": 98.479,
+          "verified": true,
+          "quote": "in 1997 the government banned foreign airlines from taking equity stakes"
+        },
+        {
+          "id": "S6-e5",
+          "doc": "S6",
+          "t": 220.159,
+          "verified": true,
+          "quote": "1997 में आया। इंडियन गवर्नमेंट ने अचानक एक नया नियम निकाला।"
+        }
+      ]
+    },
+    {
+      "date": "2004",
+      "sort_key": "2004",
+      "event": "Jet Airways launched international flights, starting with a flight from Chennai to Colombo.",
+      "significance": "",
+      "conflict": "",
+      "note": "",
+      "fact_ids": [
+        "S4-e5",
+        "S7-e4",
+        "S8-e6"
+      ],
+      "source_count": 3,
+      "verified_quotes": 3,
+      "evidence": [
+        {
+          "id": "S4-e5",
+          "doc": "S4",
+          "t": 129.92,
+          "verified": true,
+          "quote": "the airline was able to launch international flights in 2004"
+        },
+        {
+          "id": "S7-e4",
+          "doc": "S7",
+          "t": 216.72,
+          "verified": true,
+          "quote": "साल 2004 में जट एयरवेज की पहली इंटरनेशनल फ्लाइट चेन्नई से कोलंबो के लिए उड़ान भरा"
+        },
+        {
+          "id": "S8-e6",
+          "doc": "S8",
+          "t": 444.481,
+          "verified": true,
+          "quote": "2004, Jet ने सरहद पार की। पहले Colombo, फिर London तक।"
+        }
+      ]
+    },
+    {
+      "date": "2005",
+      "sort_key": "2005",
+      "event": "Jet Airways launched its IPO, which was a blockbuster hit, raising approximately 1900 crore rupees.",
+      "significance": "",
+      "conflict": "",
+      "note": "",
+      "fact_ids": [
+        "S5-e2",
+        "S5-e6",
+        "S6-e6",
+        "S8-e7"
+      ],
+      "source_count": 3,
+      "verified_quotes": 3,
+      "evidence": [
+        {
+          "id": "S5-e2",
+          "doc": "S5",
+          "t": 91.16,
+          "verified": true,
+          "quote": "and in 2005, when Jet Airways went public, that same cashier became a billionaire."
+        },
+        {
+          "id": "S5-e6",
+          "doc": "S5",
+          "t": 677,
+          "verified": false,
+          "quote": "In 2008-2009, oil prices shot through the roof... Jet and Jet Lite together lost almost 1,000 crore rupees"
+        },
+        {
+          "id": "S6-e6",
+          "doc": "S6",
+          "t": 250.319,
+          "verified": true,
+          "quote": "साल 2005 जेट एयरवेज शेयर बाजार में अपना आईपीओ लेकर आई"
+        },
+        {
+          "id": "S8-e7",
+          "doc": "S8",
+          "t": 444.481,
+          "verified": true,
+          "quote": "2005, IPO। बाजार टूट पड़ा। करीब 1900 करोड़ रुपए जुटे।"
+        }
+      ]
+    },
+    {
+      "date": "May 2005",
+      "sort_key": "2005-05",
+      "event": "Jet Airways launched flights to London and Vijay Mallya launched Kingfisher Airlines.",
+      "significance": "",
+      "conflict": "",
+      "note": "",
+      "fact_ids": [
+        "S4-e6",
+        "S6-e7"
+      ],
+      "source_count": 2,
+      "verified_quotes": 2,
+      "evidence": [
+        {
+          "id": "S4-e6",
+          "doc": "S4",
+          "t": 129.92,
+          "verified": true,
+          "quote": "in may 2005 they launched flights to london"
+        },
+        {
+          "id": "S6-e7",
+          "doc": "S6",
+          "t": 313.199,
+          "verified": true,
+          "quote": "मई 2005 में मालिया ने अपनी किंग फिशर एयरलाइंस लॉन्च की।"
+        }
+      ]
+    },
+    {
+      "date": "2006",
+      "sort_key": "2006",
+      "event": "Jet Airways proposed an acquisition of Air Sahara worth half a billion dollars, which initially fell through due to government regulation delays.",
+      "significance": "",
+      "conflict": "",
+      "note": "",
+      "fact_ids": [
+        "S4-e7"
+      ],
+      "source_count": 1,
+      "verified_quotes": 1,
+      "evidence": [
+        {
+          "id": "S4-e7",
+          "doc": "S4",
+          "t": 161.44,
+          "verified": true,
+          "quote": "jet airways had proposed an acquisition worth half a billion dollars"
+        }
+      ]
+    },
+    {
+      "date": "April 2007",
+      "sort_key": "2007-04",
+      "event": "Jet Airways acquired Air Sahara for a price between 170 million dollars, 1,450 crore rupees, and ₹250 crore, renaming it JetLite.",
+      "significance": "",
+      "conflict": "Different sources report different acquisition prices: 170 million dollars (S7-e5), 1,450 crore rupees (S5-e4), and ₹250 crore (S6-e8).",
+      "note": "",
+      "fact_ids": [
+        "S4-e8",
+        "S5-e3",
+        "S5-e4",
+        "S6-e8",
+        "S7-e5",
+        "S8-e8"
+      ],
+      "source_count": 5,
+      "verified_quotes": 6,
+      "evidence": [
+        {
+          "id": "S4-e8",
+          "doc": "S4",
+          "t": 222.72,
+          "verified": true,
+          "quote": "well in 2007 they finally reached a new agreement for what seemed like a better deal"
+        },
+        {
+          "id": "S5-e3",
+          "doc": "S5",
+          "t": 121.172,
+          "verified": true,
+          "quote": "All of this goes back to one decision that Naresh Goyal had made back in 2007."
+        },
+        {
+          "id": "S5-e4",
+          "doc": "S5",
+          "t": 398.415,
+          "verified": true,
+          "quote": "In April 2007, Jet bought another airline called Air Sahara for 1,450 crore rupees and they renamed it to JetLite."
+        },
+        {
+          "id": "S6-e8",
+          "doc": "S6",
+          "t": 344.72,
+          "verified": true,
+          "quote": "अप्रैल 2007 में नरेश गोयल ने उस घाटे वाली कचरा कंपनी के लिए मुंह मांगी रकम दे दी ₹250 करोड़।"
+        },
+        {
+          "id": "S7-e5",
+          "doc": "S7",
+          "t": 278.36,
+          "verified": true,
+          "quote": "अगले साल अप्रैल 2007 में 170 मिलियन डॉलर में एयर सहारा को खरीद लिया इसके बाद इसका नाम चेंज करके जेट लाइट किया गया"
+        },
+        {
+          "id": "S8-e8",
+          "doc": "S8",
+          "t": 575.861,
+          "verified": true,
+          "quote": "2007 में deal पक्की हुई। करीब 34 करोड़ dollar में।"
+        }
+      ]
+    },
+    {
+      "date": "May 2007",
+      "sort_key": "2007-05",
+      "event": "Vijay Mallya's Kingfisher Airline paid 550 crore rupees for a stake in Air Deccan.",
+      "significance": "",
+      "conflict": "",
+      "note": "",
+      "fact_ids": [
+        "S5-e5"
+      ],
+      "source_count": 1,
+      "verified_quotes": 1,
+      "evidence": [
+        {
+          "id": "S5-e5",
+          "doc": "S5",
+          "t": 429.735,
+          "verified": true,
+          "quote": "Just a few weeks later, in May 2007, Vijay Mallya's Kingfisher Airline paid 550 crore rupees for a stake in Air Deccan."
+        }
+      ]
+    },
+    {
+      "date": "2008",
+      "sort_key": "2008",
+      "event": "The financial crisis hit, causing oil prices to soar.",
+      "significance": "",
+      "conflict": "",
+      "note": "",
+      "fact_ids": [
+        "S4-e9"
+      ],
+      "source_count": 1,
+      "verified_quotes": 1,
+      "evidence": [
+        {
+          "id": "S4-e9",
+          "doc": "S4",
+          "t": 439.199,
+          "verified": true,
+          "quote": "after air sahara's integration into jet airways the 2008 financial crisis hit"
+        }
+      ]
+    },
+    {
+      "date": "2008-2009",
+      "sort_key": "2008",
+      "event": "Oil prices shot up, causing Jet and JetLite to lose almost 1,000 crore rupees.",
+      "significance": "",
+      "conflict": "",
+      "note": "Unverified.",
+      "fact_ids": [
+        "S5-e6"
+      ],
+      "source_count": 1,
+      "verified_quotes": 0,
+      "evidence": [
+        {
+          "id": "S5-e6",
+          "doc": "S5",
+          "t": 677,
+          "verified": false,
+          "quote": "In 2008-2009, oil prices shot through the roof... Jet and Jet Lite together lost almost 1,000 crore rupees"
+        }
+      ]
+    },
+    {
+      "date": "2009",
+      "sort_key": "2009",
+      "event": "Jet Airways launched another low-cost airline, Jet Connect, to compete with IndiGo.",
+      "significance": "",
+      "conflict": "",
+      "note": "",
+      "fact_ids": [
+        "S6-e9",
+        "S7-e6"
+      ],
+      "source_count": 2,
+      "verified_quotes": 2,
+      "evidence": [
+        {
+          "id": "S6-e9",
+          "doc": "S6",
+          "t": 591.68,
+          "verified": true,
+          "quote": "इंडिगो से लड़ने के लिए उन्होंने 2009 में एक और सस्ती एयरलाइन खोल दी। जेट कनेक्ट।"
+        },
+        {
+          "id": "S7-e6",
+          "doc": "S7",
+          "t": 309.039,
+          "verified": true,
+          "quote": "मई 2009 में कंपनी ने पैसेंजर्स को कम दाम में एयर ट्रैवल करवाने के लिए अपना एक दूसरा ब्रांड जट कनेक्ट नाम से लॉन्च किया"
+        }
+      ]
+    },
+    {
+      "date": "2013",
+      "sort_key": "2013",
+      "event": "Etihad Airways bought a 24% stake in Jet Airways for approximately 2,060 crore rupees (about 32 crore dollars).",
+      "significance": "",
+      "conflict": "Different sources report different values for the stake: 2,060 crore rupees (S5-e7) and 32 crore dollars (S8-e9).",
+      "note": "",
+      "fact_ids": [
+        "S5-e7",
+        "S8-e9"
+      ],
+      "source_count": 2,
+      "verified_quotes": 2,
+      "evidence": [
+        {
+          "id": "S5-e7",
+          "doc": "S5",
+          "t": 801.339,
+          "verified": true,
+          "quote": "Abu Dhabi's Etihad Airways decided to save Jet Airways. They decided to buy a 24% stake in the company for about 2,060 crore rupees."
+        },
+        {
+          "id": "S8-e9",
+          "doc": "S8",
+          "t": 805.398,
+          "verified": true,
+          "quote": "2013, गोयल को पैसों की सख्त जरूरत थी। अबू धाबी की Etihad ने Jet की 24 फीसदी हिस्सेदारी खरीदी। करीब 32 करोड़ dollar में।"
+        }
+      ]
+    },
+    {
+      "date": "2015-2016",
+      "sort_key": "2015",
+      "event": "Jet Airways made its biggest profits due to crashing oil prices.",
+      "significance": "",
+      "conflict": "",
+      "note": "",
+      "fact_ids": [
+        "S5-e8"
+      ],
+      "source_count": 1,
+      "verified_quotes": 1,
+      "evidence": [
+        {
+          "id": "S5-e8",
+          "doc": "S5",
+          "t": 891.781,
+          "verified": true,
+          "quote": "when oil prices crashed in 2015 and 2016, Jet Airways made the biggest profits in its entire history."
+        }
+      ]
+    },
+    {
+      "date": "August 17, 2015",
+      "sort_key": "2015-08-17",
+      "event": "A Jet Airways Boeing 737-800 flight from Doha to Cochin/Trivandrum experienced six go-arounds before a successful landing at Trivandrum on runway 32.",
+      "significance": "",
+      "conflict": "",
+      "note": "",
+      "fact_ids": [
+        "S3-e1",
+        "S3-e2",
+        "S3-e3",
+        "S3-e4",
+        "S3-e5",
+        "S3-e6",
+        "S3-e7",
+        "S3-e8"
+      ],
+      "source_count": 1,
+      "verified_quotes": 8,
+      "evidence": [
+        {
+          "id": "S3-e1",
+          "doc": "S3",
+          "t": 63.44,
+          "verified": true,
+          "quote": "It’s August 17, 2015, and this is Hamad (Pronounced HAMAADH) International Airport in Doha, Qatar."
+        },
+        {
+          "id": "S3-e2",
+          "doc": "S3",
+          "t": 527.705,
+          "verified": true,
+          "quote": "So at 256 feet they pressed the Toga switch, applied max power, and executed their first go-around."
+        },
+        {
+          "id": "S3-e3",
+          "doc": "S3",
+          "t": 654.585,
+          "verified": true,
+          "quote": "So they executed their second go around for the day at 5.47am"
+        },
+        {
+          "id": "S3-e4",
+          "doc": "S3",
+          "t": 787.185,
+          "verified": true,
+          "quote": "So, they executed a third go around for the day."
+        },
+        {
+          "id": "S3-e5",
+          "doc": "S3",
+          "t": 1015.665,
+          "verified": true,
+          "quote": "They executed their fourth go-around for the day."
+        },
+        {
+          "id": "S3-e6",
+          "doc": "S3",
+          "t": 1149.385,
+          "verified": true,
+          "quote": "Unfortunately, they had to initiate their fifth go-around for the day."
+        },
+        {
+          "id": "S3-e7",
+          "doc": "S3",
+          "t": 1216.705,
+          "verified": true,
+          "quote": "so they had to conduct their 6th go-around for the day."
+        },
+        {
+          "id": "S3-e8",
+          "doc": "S3",
+          "t": 1344.105,
+          "verified": true,
+          "quote": "at At 7:10 am, they finally land on runway 32."
+        }
+      ]
+    },
+    {
+      "date": "2018",
+      "sort_key": "2018",
+      "event": "Oil prices shot up and the rupee crashed.",
+      "significance": "",
+      "conflict": "",
+      "note": "",
+      "fact_ids": [
+        "S5-e9"
+      ],
+      "source_count": 1,
+      "verified_quotes": 1,
+      "evidence": [
+        {
+          "id": "S5-e9",
+          "doc": "S5",
+          "t": 923.621,
+          "verified": true,
+          "quote": "In 2018, oil prices shot up again, and by October, crude oil had crossed $84 a barrel"
+        }
+      ]
+    },
+    {
+      "date": "November 2018",
+      "sort_key": "2018-11",
+      "event": "Tata Group offered to help Jet Airways, but Jet refused.",
+      "significance": "",
+      "conflict": "",
+      "note": "",
+      "fact_ids": [
+        "S5-e10"
+      ],
+      "source_count": 1,
+      "verified_quotes": 1,
+      "evidence": [
+        {
+          "id": "S5-e10",
+          "doc": "S5",
+          "t": 1018.422,
+          "verified": true,
+          "quote": "In November 2018, one of the biggest names in Indian business, the Tata Group, offered to help Jet Airways. But you know what? Jet Airways refused."
+        }
+      ]
+    },
+    {
+      "date": "Spring 2019",
+      "sort_key": "2019",
+      "event": "Jet Airways ceased operations as operations came to a standstill and employees went unpaid.",
+      "significance": "",
+      "conflict": "",
+      "note": "",
+      "fact_ids": [
+        "S3-e9",
+        "S4-e10"
+      ],
+      "source_count": 2,
+      "verified_quotes": 2,
+      "evidence": [
+        {
+          "id": "S3-e9",
+          "doc": "S3",
+          "t": 1412.465,
+          "verified": true,
+          "quote": "Jet Airways ceased operations in Summer 2019"
+        },
+        {
+          "id": "S4-e10",
+          "doc": "S4",
+          "t": 622.079,
+          "verified": true,
+          "quote": "but in 2019 things came to a standstill"
+        }
+      ]
+    },
+    {
+      "date": "March 2019",
+      "sort_key": "2019-03",
+      "event": "Naresh Goyal and his wife stepped down from the board, and Naresh Goyal left his position as chairman.",
+      "significance": "",
+      "conflict": "",
+      "note": "",
+      "fact_ids": [
+        "S5-e11",
+        "S8-e10"
+      ],
+      "source_count": 2,
+      "verified_quotes": 2,
+      "evidence": [
+        {
+          "id": "S5-e11",
+          "doc": "S5",
+          "t": 1048.782,
+          "verified": true,
+          "quote": "By the time Goyal and his wife finally stepped down from Jet's board in March 2019, it was way too late."
+        },
+        {
+          "id": "S8-e10",
+          "doc": "S8",
+          "t": 871.698,
+          "verified": true,
+          "quote": "March 2019, जिस कुर्सी पर गोयल 25 साल बैठे थे, वह कुर्सी उन्हें छोड़नी पड़ी।"
+        }
+      ]
+    },
+    {
+      "date": "April 17, 2019",
+      "sort_key": "2019-04-17",
+      "event": "Banks refused the 400 crore rupees Jet Airways needed to keep flying.",
+      "significance": "",
+      "conflict": "",
+      "note": "",
+      "fact_ids": [
+        "S5-e12"
+      ],
+      "source_count": 1,
+      "verified_quotes": 1,
+      "evidence": [
+        {
+          "id": "S5-e12",
+          "doc": "S5",
+          "t": 1079.422,
+          "verified": true,
+          "quote": "And on 17th April 2019, the banks refused the 400 crore rupees that Jet Airways needed just to keep flying in the air."
+        }
+      ]
+    },
+    {
+      "date": "April 17, 2019",
+      "sort_key": "2019-04-17",
+      "event": "The final Jet Airways flight arrived from Amritsar to Mumbai at 10:30 PM, after which the company filed for bankruptcy and ceased all operations.",
+      "significance": "",
+      "conflict": "",
+      "note": "",
+      "fact_ids": [
+        "S6-e10",
+        "S7-e7",
+        "S7-e8",
+        "S8-e11"
+      ],
+      "source_count": 3,
+      "verified_quotes": 4,
+      "evidence": [
+        {
+          "id": "S6-e10",
+          "doc": "S6",
+          "t": 684.64,
+          "verified": true,
+          "quote": "17 अप्रैल 2019 की वो मनहूस रात जेट एयरवेज की आखिरी फ्लाइट अमृतसर से मुंबई की ओर आई"
+        },
+        {
+          "id": "S7-e7",
+          "doc": "S7",
+          "t": 611.6,
+          "verified": true,
+          "quote": "अप्रैल 2019 में इस कंपनी ने पैसों की कमी के चलते बैंक रप्स फाइल कर दी और इस तरह से जेट एयरवेज का सारा ऑपरेशन बंद हो गया"
+        },
+        {
+          "id": "S7-e8",
+          "doc": "S7",
+          "t": 611.6,
+          "verified": true,
+          "quote": "17 अप्रैल 2019 को रात के 10:30 बजे कंपनी की आखिरी फ्लाइट अमृतसर से मुंबई के लिए उड़ान भरी"
+        },
+        {
+          "id": "S8-e11",
+          "doc": "S8",
+          "t": 905.838,
+          "verified": true,
+          "quote": "17 April 2019, रात अमृतसर से मुंबई, Jet Airways की आखिरी उड़ान।"
+        }
+      ]
+    },
+    {
+      "date": "August 2020",
+      "sort_key": "2020-08",
+      "event": "The airline was supposedly temporarily grounded.",
+      "significance": "",
+      "conflict": "",
+      "note": "Supposedly.",
+      "fact_ids": [
+        "S4-e11"
+      ],
+      "source_count": 1,
+      "verified_quotes": 1,
+      "evidence": [
+        {
+          "id": "S4-e11",
+          "doc": "S4",
+          "t": 652.64,
+          "verified": true,
+          "quote": "as of august 2020 it's unclear what will happen to jet airways"
+        }
+      ]
+    },
+    {
+      "date": "May 2023",
+      "sort_key": "2023-05",
+      "event": "CBI filed an FIR following a complaint from Canara Bank.",
+      "significance": "",
+      "conflict": "",
+      "note": "",
+      "fact_ids": [
+        "S8-e12"
+      ],
+      "source_count": 1,
+      "verified_quotes": 1,
+      "evidence": [
+        {
+          "id": "S8-e12",
+          "doc": "S8",
+          "t": 1093.72,
+          "verified": true,
+          "quote": "2023 मई। CBI एक FIR दर्ज करती है। शिकायत Canara Bank की।"
+        }
+      ]
+    },
+    {
+      "date": "September 2023",
+      "sort_key": "2023-09",
+      "event": "ED arrested Naresh Goyal in Mumbai in connection with a ₹538 crore fraud involving Canara Bank.",
+      "significance": "",
+      "conflict": "",
+      "note": "",
+      "fact_ids": [
+        "S6-e1",
+        "S8-e13"
+      ],
+      "source_count": 2,
+      "verified_quotes": 2,
+      "evidence": [
+        {
+          "id": "S6-e1",
+          "doc": "S6",
+          "t": 62.8,
+          "verified": true,
+          "quote": "1967 के पटियाला से जहां नरेश गोयल नाम का एक 18 साल का लड़का अपने मामा की ट्रैवल एजेंसी में कैशियर के तौर पर काम करता था।"
+        },
+        {
+          "id": "S8-e13",
+          "doc": "S8",
+          "t": 1126.56,
+          "verified": true,
+          "quote": "1 सितंबर 2023। मुंबई में ED का दफ्तर। घंटों की पूछताछ और फिर गिरफ्तारी।"
+        }
+      ]
+    },
+    {
+      "date": "January 2024",
+      "sort_key": "2024-01",
+      "event": "Naresh Goyal appeared in court in a distressed state.",
+      "significance": "",
+      "conflict": "",
+      "note": "",
+      "fact_ids": [
+        "S8-e14"
+      ],
+      "source_count": 1,
+      "verified_quotes": 1,
+      "evidence": [
+        {
+          "id": "S8-e14",
+          "doc": "S8",
+          "t": 0.16,
+          "verified": true,
+          "quote": "जनवरी 2024। judge सुन रहे हैं, वकील चुप है और वह बूढ़ा आदमी रो रहा है।"
+        }
+      ]
+    },
+    {
+      "date": "May 6, 2024",
+      "sort_key": "2024-05-06",
+      "event": "Bombay High Court granted interim bail to Naresh Goyal on humanitarian grounds.",
+      "significance": "",
+      "conflict": "",
+      "note": "",
+      "fact_ids": [
+        "S8-e15"
+      ],
+      "source_count": 1,
+      "verified_quotes": 1,
+      "evidence": [
+        {
+          "id": "S8-e15",
+          "doc": "S8",
+          "t": 1189.18,
+          "verified": true,
+          "quote": "6 मई 2024। Bombay High Court। इंसानियत के आधार पर अंतरिम जमानत।"
+        }
+      ]
+    },
+    {
+      "date": "May 16, 2024",
+      "sort_key": "2024-05-16",
+      "event": "Anita Goyal passed away.",
+      "significance": "",
+      "conflict": "",
+      "note": "",
+      "fact_ids": [
+        "S8-e16"
+      ],
+      "source_count": 1,
+      "verified_quotes": 1,
+      "evidence": [
+        {
+          "id": "S8-e16",
+          "doc": "S8",
+          "t": 1189.18,
+          "verified": true,
+          "quote": "10 दिन बाद 16 मई। अनीता गोयल चल बसीं।"
+        }
+      ]
+    },
+    {
+      "date": "November 7, 2024",
+      "sort_key": "2024-11-07",
+      "event": "The Supreme Court of India ordered the sale of all Jet Airways properties and the liquidation of the airline to repay debts.",
+      "significance": "",
+      "conflict": "",
+      "note": "",
+      "fact_ids": [
+        "S8-e17"
+      ],
+      "source_count": 1,
+      "verified_quotes": 1,
+      "evidence": [
+        {
+          "id": "S8-e17",
+          "doc": "S8",
+          "t": 1256.34,
+          "verified": true,
+          "quote": "7 नवंबर 2024। Supreme Court का फैसला आया। बहुत हुआ। योजना नाकाम। company को liquidate किया जाए।"
+        }
+      ]
+    },
+    {
+      "date": "Recently",
+      "sort_key": "2024-12",
+      "event": "A speaker took a flight on Jet Airways where two flights were combined into one.",
+      "significance": "",
+      "conflict": "",
+      "note": "",
+      "fact_ids": [
+        "S2-e1"
+      ],
+      "source_count": 1,
+      "verified_quotes": 1,
+      "evidence": [
+        {
+          "id": "S2-e1",
+          "doc": "S2",
+          "t": 38.32,
+          "verified": true,
+          "quote": "I took a flight on Jet Airways. So you know, how recent this is."
+        }
+      ]
+    },
+    {
+      "date": "Unknown",
+      "sort_key": "9999",
+      "event": "Kenny Sebastian tweeted about his cancelled ticket, which allegedly caused stocks to fall.",
+      "significance": "",
+      "conflict": "",
+      "note": "Allegedly.",
+      "fact_ids": [
+        "S2-e2"
+      ],
+      "source_count": 1,
+      "verified_quotes": 1,
+      "evidence": [
+        {
+          "id": "S2-e2",
+          "doc": "S2",
+          "t": 99.12,
+          "verified": true,
+          "quote": "Kenny Sebastian tweeted and boom! Stocks fell."
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "metric": "Passengers on board",
+      "value": "142",
+      "as_of": "August 17, 2015",
+      "context": "Flight from Doha to Cochin",
+      "conflict": "",
+      "note": "",
+      "fact_ids": [
+        "S3-f1"
+      ],
+      "source_count": 1,
+      "verified_quotes": 1,
+      "evidence": [
+        {
+          "id": "S3-f1",
+          "doc": "S3",
+          "t": 95.16,
+          "verified": true,
+          "quote": "The plane was carrying 142 passengers and 8 crew members on board."
+        }
+      ]
+    },
+    {
+      "metric": "Fuel consumption rate",
+      "value": "500 kilograms",
+      "as_of": "unknown",
+      "context": "Every 10 minutes",
+      "conflict": "",
+      "note": "",
+      "fact_ids": [
+        "S3-f2"
+      ],
+      "source_count": 1,
+      "verified_quotes": 1,
+      "evidence": [
+        {
+          "id": "S3-f2",
+          "doc": "S3",
+          "t": 126.04,
+          "verified": true,
+          "quote": "consume approximately 500 kilograms of fuel every 10 minutes."
+        }
+      ]
+    },
+    {
+      "metric": "Captain's flying experience",
+      "value": "6700 hours",
+      "as_of": "August 17, 2015",
+      "context": "Total flying experience",
+      "conflict": "",
+      "note": "",
+      "fact_ids": [
+        "S3-f3"
+      ],
+      "source_count": 1,
+      "verified_quotes": 1,
+      "evidence": [
+        {
+          "id": "S3-f3",
+          "doc": "S3",
+          "t": 126.04,
+          "verified": true,
+          "quote": "The captain was 40 years old, and he had around 6700 hours of total flying experience"
+        }
+      ]
+    },
+    {
+      "metric": "First officer's flying experience",
+      "value": "1500 hours",
+      "as_of": "August 17, 2015",
+      "context": "Total flying experience",
+      "conflict": "",
+      "note": "",
+      "fact_ids": [
+        "S3-f4"
+      ],
+      "source_count": 1,
+      "verified_quotes": 1,
+      "evidence": [
+        {
+          "id": "S3-f4",
+          "doc": "S3",
+          "t": 157.88,
+          "verified": true,
+          "quote": "He only had around 1500 hours of total flying experience"
+        }
+      ]
+    },
+    {
+      "metric": "Fuel onboard at first go-around",
+      "value": "4699 kgs",
+      "as_of": "05:28am IST",
+      "context": "After first go-around at Cochin",
+      "conflict": "",
+      "note": "",
+      "fact_ids": [
+        "S3-f5"
+      ],
+      "source_count": 1,
+      "verified_quotes": 1,
+      "evidence": [
+        {
+          "id": "S3-f5",
+          "doc": "S3",
+          "t": 527.705,
+          "verified": true,
+          "quote": "The fuel onboard dropped to 4699 kgs."
+        }
+      ]
+    },
+    {
+      "metric": "Fuel onboard at second go-around",
+      "value": "3919 kilos",
+      "as_of": "05.47am",
+      "context": "After second go-around at Cochin",
+      "conflict": "",
+      "note": "",
+      "fact_ids": [
+        "S3-f6"
+      ],
+      "source_count": 1,
+      "verified_quotes": 1,
+      "evidence": [
+        {
+          "id": "S3-f6",
+          "doc": "S3",
+          "t": 654.585,
+          "verified": true,
+          "quote": "the fuel onboard had dropped to 3919 kilos."
+        }
+      ]
+    },
+    {
+      "metric": "Fuel onboard at third go-around",
+      "value": "2644 kilos",
+      "as_of": "unknown",
+      "context": "After third go-around at Cochin",
+      "conflict": "",
+      "note": "",
+      "fact_ids": [
+        "S3-f7"
+      ],
+      "source_count": 1,
+      "verified_quotes": 1,
+      "evidence": [
+        {
+          "id": "S3-f7",
+          "doc": "S3",
+          "t": 820.065,
+          "verified": true,
+          "quote": "Their current fuel onboard is 2644 kilos."
+        }
+      ]
+    },
+    {
+      "metric": "Fuel onboard after fourth go-around",
+      "value": "1324 kilos",
+      "as_of": "unknown",
+      "context": "After fourth go-around at Trivandrum",
+      "conflict": "",
+      "note": "",
+      "fact_ids": [
+        "S3-f8"
+      ],
+      "source_count": 1,
+      "verified_quotes": 1,
+      "evidence": [
+        {
+          "id": "S3-f8",
+          "doc": "S3",
+          "t": 1015.665,
+          "verified": true,
+          "quote": "The fuel on board dropped to 1324 kilos."
+        }
+      ]
+    },
+    {
+      "metric": "Fuel onboard after fifth go-around",
+      "value": "898 kilos",
+      "as_of": "unknown",
+      "context": "After fifth go-around at Trivandrum",
+      "conflict": "",
+      "note": "",
+      "fact_ids": [
+        "S3-f9"
+      ],
+      "source_count": 1,
+      "verified_quotes": 1,
+      "evidence": [
+        {
+          "id": "S3-f9",
+          "doc": "S3",
+          "t": 1149.385,
+          "verified": true,
+          "quote": "The fuel depleted to 898 kilos."
+        }
+      ]
+    },
+    {
+      "metric": "Fuel onboard after sixth go-around",
+      "value": "662 kilos",
+      "as_of": "unknown",
+      "context": "After sixth go-around at Trivandrum",
+      "conflict": "",
+      "note": "",
+      "fact_ids": [
+        "S3-f10"
+      ],
+      "source_count": 1,
+      "verified_quotes": 1,
+      "evidence": [
+        {
+          "id": "S3-f10",
+          "doc": "S3",
+          "t": 1248.145,
+          "verified": true,
+          "quote": "The fuel was now at 662 kilos."
+        }
+      ]
+    },
+    {
+      "metric": "Final fuel upon landing",
+      "value": "349 kilos",
+      "as_of": "07:10 am",
+      "context": "At landing on runway 32",
+      "conflict": "",
+      "note": "",
+      "fact_ids": [
+        "S3-f11"
+      ],
+      "source_count": 1,
+      "verified_quotes": 1,
+      "evidence": [
+        {
+          "id": "S3-f11",
+          "doc": "S3",
+          "t": 1378.705,
+          "verified": true,
+          "quote": "the final fuel was 349 kilos."
+        }
+      ]
+    },
+    {
+      "metric": "Domestic market share",
+      "value": "20 %",
+      "as_of": "1996",
+      "context": "achieved by the young airline",
+      "conflict": "S4-f1 says 20% in 1996, S7-f2 says 20% in 1996-97",
+      "note": "",
+      "fact_ids": [
+        "S4-f1",
+        "S7-f2"
+      ],
+      "source_count": 2,
+      "verified_quotes": 2,
+      "evidence": [
+        {
+          "id": "S4-f1",
+          "doc": "S4",
+          "t": 98.479,
+          "verified": true,
+          "quote": "that year they already achieved a 20 domestic market share"
+        },
+        {
+          "id": "S7-f2",
+          "doc": "S7",
+          "t": 31.84,
+          "verified": true,
+          "quote": "करीब 20 पर का मार्केट शेयर के साथ भारत की दूसरी सबसे बड़ी एयरलाइन कंपनी बन चुकी थी"
+        }
+      ]
+    },
+    {
+      "metric": "Air Sahara acquisition value",
+      "value": "half a billion dollars",
+      "as_of": "2006",
+      "context": "initial proposed amount",
+      "conflict": "S4-f2 says half a billion dollars, S8-f4 says 50 crore dollars",
+      "note": "S8-f4 is [hedged]",
+      "fact_ids": [
+        "S4-f2",
+        "S8-f4"
+      ],
+      "source_count": 2,
+      "verified_quotes": 2,
+      "evidence": [
+        {
+          "id": "S4-f2",
+          "doc": "S4",
+          "t": 192.56,
+          "verified": true,
+          "quote": "worth half a billion dollars"
+        },
+        {
+          "id": "S8-f4",
+          "doc": "S8",
+          "t": 575.861,
+          "verified": true,
+          "quote": "करीब 50 करोड़ dollar।"
+        }
+      ]
+    },
+    {
+      "metric": "Air Sahara acquisition price",
+      "value": "a few hundred million dollars",
+      "as_of": "2007",
+      "context": "final deal price",
+      "conflict": "S4-f3 says a few hundred million dollars, S5-f5 says 1,450 crore rupees, S6-f6 says 250 crore, S7-f7 says 170 million dollar, S8-f5 says 34 crore dollars",
+      "note": "S4-f3 is [hedged]",
+      "fact_ids": [
+        "S4-f3",
+        "S5-f5",
+        "S6-f6",
+        "S7-f7",
+        "S8-f5"
+      ],
+      "source_count": 5,
+      "verified_quotes": 5,
+      "evidence": [
+        {
+          "id": "S4-f3",
+          "doc": "S4",
+          "t": 222.72,
+          "verified": true,
+          "quote": "a few hundred million dollars as opposed to half a billion"
+        },
+        {
+          "id": "S5-f5",
+          "doc": "S5",
+          "t": 398.415,
+          "verified": true,
+          "quote": "In April 2007, Jet bought another airline called Air Sahara for 1,450 crore rupees"
+        },
+        {
+          "id": "S6-f6",
+          "doc": "S6",
+          "t": 374.88,
+          "verified": true,
+          "quote": "₹250 करोड़।"
+        },
+        {
+          "id": "S7-f7",
+          "doc": "S7",
+          "t": 278.36,
+          "verified": true,
+          "quote": "अप्रैल 2007 में 170 मिलियन डॉलर में एयर सहारा को खरीद लिया"
+        },
+        {
+          "id": "S8-f5",
+          "doc": "S8",
+          "t": 575.861,
+          "verified": true,
+          "quote": "करीब 34 करोड़ dollar में।"
+        }
+      ]
+    },
+    {
+      "metric": "Daily losses for Kingfisher and Jet Airways",
+      "value": "up to 10 crore rupees",
+      "as_of": "undated",
+      "context": "claimed by Times of India",
+      "conflict": "",
+      "note": "S4-f4 is [attributed]",
+      "fact_ids": [
+        "S4-f4"
+      ],
+      "source_count": 1,
+      "verified_quotes": 1,
+      "evidence": [
+        {
+          "id": "S4-f4",
+          "doc": "S4",
+          "t": 255.2,
+          "verified": true,
+          "quote": "claiming they were losing up to 10 crore rupees daily"
+        }
+      ]
+    },
+    {
+      "metric": "Estimated daily loss in USD",
+      "value": "2 million dollars",
+      "as_of": "undated",
+      "context": "conversion of 10 crore rupees",
+      "conflict": "",
+      "note": "",
+      "fact_ids": [
+        "S4-f5"
+      ],
+      "source_count": 1,
+      "verified_quotes": 1,
+      "evidence": [
+        {
+          "id": "S4-f5",
+          "doc": "S4",
+          "t": 255.2,
+          "verified": true,
+          "quote": "the estimated conversion of that would be 2 million dollars a day"
+        }
+      ]
+    },
+    {
+      "metric": "Combined domestic market share (Jet and Kingfisher)",
+      "value": "almost 50 %",
+      "as_of": "undated",
+      "context": "achieved through partnership",
+      "conflict": "",
+      "note": "",
+      "fact_ids": [
+        "S4-f6"
+      ],
+      "source_count": 1,
+      "verified_quotes": 1,
+      "evidence": [
+        {
+          "id": "S4-f6",
+          "doc": "S4",
+          "t": 287.68,
+          "verified": true,
+          "quote": "kingfisher and jet airways would achieve almost 50 percent market share domestically"
+        }
+      ]
+    },
+    {
+      "metric": "Crude oil price increase",
+      "value": "nearly 80 %",
+      "as_of": "2008",
+      "context": "over the last 12 months",
+      "conflict": "",
+      "note": "",
+      "fact_ids": [
+        "S4-f7"
+      ],
+      "source_count": 1,
+      "verified_quotes": 1,
+      "evidence": [
+        {
+          "id": "S4-f7",
+          "doc": "S4",
+          "t": 439.199,
+          "verified": true,
+          "quote": "having jumped nearly 80 percent over the last 12 months"
+        }
+      ]
+    },
+    {
+      "metric": "Jet Airways target revenue",
+      "value": "500 million dollars",
+      "as_of": "2008-2009",
+      "context": "aim for the period",
+      "conflict": "",
+      "note": "",
+      "fact_ids": [
+        "S4-f8"
+      ],
+      "source_count": 1,
+      "verified_quotes": 1,
+      "evidence": [
+        {
+          "id": "S4-f8",
+          "doc": "S4",
+          "t": 439.199,
+          "verified": true,
+          "quote": "aiming for a revenue of 500 million dollars for 2008-2009"
+        }
+      ]
+    },
+    {
+      "metric": "Jet fuel cost share",
+      "value": "34 %",
+      "as_of": "undated",
+      "context": "of cost at Indian carriers",
+      "conflict": "",
+      "note": "",
+      "fact_ids": [
+        "S4-f9"
+      ],
+      "source_count": 1,
+      "verified_quotes": 1,
+      "evidence": [
+        {
+          "id": "S4-f9",
+          "doc": "S4",
+          "t": 530.8,
+          "verified": true,
+          "quote": "jet fuel accounts for 34 of cost at indian carriers"
+        }
+      ]
+    },
+    {
+      "metric": "Global average jet fuel cost share",
+      "value": "24 %",
+      "as_of": "undated",
+      "context": "comparison to Indian carriers",
+      "conflict": "",
+      "note": "",
+      "fact_ids": [
+        "S4-f10"
+      ],
+      "source_count": 1,
+      "verified_quotes": 1,
+      "evidence": [
+        {
+          "id": "S4-f10",
+          "doc": "S4",
+          "t": 530.8,
+          "verified": true,
+          "quote": "while the average is only 24 globally"
+        }
+      ]
+    },
+    {
+      "metric": "Jet Airways initial planes",
+      "value": "four Boeing airplanes",
+      "as_of": "1993",
+      "context": "When Jet Airways took off",
+      "conflict": "",
+      "note": "",
+      "fact_ids": [
+        "S5-f1"
+      ],
+      "source_count": 1,
+      "verified_quotes": 1,
+      "evidence": [
+        {
+          "id": "S5-f1",
+          "doc": "S5",
+          "t": 30.12,
+          "verified": true,
+          "quote": "And in 1993, Jet Airways took off with just four Boeing airplanes."
+        }
+      ]
+    },
+    {
+      "metric": "Market share of domestic flights",
+      "value": "more than four out of every 10 %",
+      "as_of": "peak",
+      "context": "Indians choosing Jet Airways for domestic flights",
+      "conflict": "",
+      "note": "",
+      "fact_ids": [
+        "S5-f2"
+      ],
+      "source_count": 1,
+      "verified_quotes": 1,
+      "evidence": [
+        {
+          "id": "S5-f2",
+          "doc": "S5",
+          "t": 61.08,
+          "verified": true,
+          "quote": "In fact, at its peak, more than four out of every 10 Indians who took a flight within India chose to fly with Jet Airways."
+        }
+      ]
+    },
+    {
+      "metric": "Naresh Goyal's starting salary",
+      "value": "300 rupees a month",
+      "as_of": "early career",
+      "context": "As a cashier at his uncle's travel agency",
+      "conflict": "S5-f3 says 300 rupees a month, S6-f3 says 300 ₹, S8-f1 says 300 ₹ महीना",
+      "note": "",
+      "fact_ids": [
+        "S5-f3",
+        "S6-f3",
+        "S8-f1"
+      ],
+      "source_count": 3,
+      "verified_quotes": 3,
+      "evidence": [
+        {
+          "id": "S5-f3",
+          "doc": "S5",
+          "t": 91.16,
+          "verified": true,
+          "quote": "And he used to earn just 300 rupees a month."
+        },
+        {
+          "id": "S6-f3",
+          "doc": "S6",
+          "t": 62.8,
+          "verified": true,
+          "quote": "सैलरी थी महज ₹300।"
+        },
+        {
+          "id": "S8-f1",
+          "doc": "S8",
+          "t": 63.76,
+          "verified": true,
+          "quote": "तनख्वाह ₹300 महीना।"
+        }
+      ]
+    },
+    {
+      "metric": "Job losses due to collapse",
+      "value": "around 20,000 people",
+      "as_of": "collapse",
+      "context": "People who lost their jobs",
+      "conflict": "S5-f4 says around 20,000 people, S6-f1 says 20,000 employees, S8-f10 says 20,000 सीधी",
+      "note": "",
+      "fact_ids": [
+        "S5-f4",
+        "S6-f1",
+        "S8-f10"
+      ],
+      "source_count": 3,
+      "verified_quotes": 3,
+      "evidence": [
+        {
+          "id": "S5-f4",
+          "doc": "S5",
+          "t": 121.172,
+          "verified": true,
+          "quote": "And because of that, around 20,000 people also lost their jobs."
+        },
+        {
+          "id": "S6-f1",
+          "doc": "S6",
+          "t": 0.88,
+          "verified": true,
+          "quote": "20,000 एम्प्लाइजस की रोजी-रोटी"
+        },
+        {
+          "id": "S8-f10",
+          "doc": "S8",
+          "t": 1002.318,
+          "verified": true,
+          "quote": "नौकरियां 20,000 सीधी।"
+        }
+      ]
+    },
+    {
+      "metric": "Kingfisher stake in Air Deccan cost",
+      "value": "550 crore rupees",
+      "as_of": "May 2007",
+      "context": "Cost for a stake in Air Deccan",
+      "conflict": "",
+      "note": "",
+      "fact_ids": [
+        "S5-f6"
+      ],
+      "source_count": 1,
+      "verified_quotes": 1,
+      "evidence": [
+        {
+          "id": "S5-f6",
+          "doc": "S5",
+          "t": 429.735,
+          "verified": true,
+          "quote": "Just a few weeks later, in May 2007, Vijay Mallya's Kingfisher Airline paid 550 crore rupees for a stake in Air Deccan."
+        }
+      ]
+    },
+    {
+      "metric": "Jet and Jet Lite combined loss",
+      "value": "almost 1,000 crore rupees",
+      "as_of": "2008-2009",
+      "context": "Loss due to high oil prices",
+      "conflict": "",
+      "note": "",
+      "fact_ids": [
+        "S5-f7"
+      ],
+      "source_count": 1,
+      "verified_quotes": 1,
+      "evidence": [
+        {
+          "id": "S5-f7",
+          "doc": "S5",
+          "t": 677.058,
+          "verified": true,
+          "quote": "That year, Jet and Jet Lite together lost almost 1,000 crore rupees"
+        }
+      ]
+    },
+    {
+      "metric": "IndiGo profit",
+      "value": "82 crore rupees",
+      "as_of": "2008-2009",
+      "context": "Profit made by IndiGo during the same period",
+      "conflict": "",
+      "note": "",
+      "fact_ids": [
+        "S5-f8"
+      ],
+      "source_count": 1,
+      "verified_quotes": 1,
+      "evidence": [
+        {
+          "id": "S5-f8",
+          "doc": "S5",
+          "t": 677.058,
+          "verified": true,
+          "quote": "but Indigo, on the other hand, which was just 2 years old at that time, made a profit of 82 crore rupees."
+        }
+      ]
+    },
+    {
+      "metric": "Cost per seat kilometer (IndiGo)",
+      "value": "3 rupees",
+      "as_of": "2017",
+      "context": "Cost to fly one seat for 1 kilometer",
+      "conflict": "",
+      "note": "",
+      "fact_ids": [
+        "S5-f9"
+      ],
+      "source_count": 1,
+      "verified_quotes": 1,
+      "evidence": [
+        {
+          "id": "S5-f9",
+          "doc": "S5",
+          "t": 707.898,
+          "verified": true,
+          "quote": "even back in 2017, this cost Indigo about 3 rupees"
+        }
+      ]
+    },
+    {
+      "metric": "Cost per seat kilometer (Jet)",
+      "value": "more than 4 rupees",
+      "as_of": "2017",
+      "context": "Cost to fly one seat for 1 kilometer",
+      "conflict": "",
+      "note": "",
+      "fact_ids": [
+        "S5-f10"
+      ],
+      "source_count": 1,
+      "verified_quotes": 1,
+      "evidence": [
+        {
+          "id": "S5-f10",
+          "doc": "S5",
+          "t": 707.898,
+          "verified": true,
+          "quote": "and for Jet, it was more than 4 rupees."
+        }
+      ]
+    },
+    {
+      "metric": "Jet Airways employee layoff attempt",
+      "value": "around 1,900 employees",
+      "as_of": "October 2008",
+      "context": "Number of employees they decided to let go",
+      "conflict": "",
+      "note": "",
+      "fact_ids": [
+        "S5-f11"
+      ],
+      "source_count": 1,
+      "verified_quotes": 1,
+      "evidence": [
+        {
+          "id": "S5-f11",
+          "doc": "S5",
+          "t": 707.898,
+          "verified": true,
+          "quote": "In October 2008, they decided to let go of around 1,900 employees"
+        }
+      ]
+    },
+    {
+      "metric": "Etihad stake purchase cost",
+      "value": "about 2,060 crore rupees",
+      "as_of": "2013",
+      "context": "Cost for a 24% stake",
+      "conflict": "S5-f12 says about 2,060 crore rupees, S8-f6 says 32 crore dollars",
+      "note": "",
+      "fact_ids": [
+        "S5-f12",
+        "S8-f6"
+      ],
+      "source_count": 2,
+      "verified_quotes": 2,
+      "evidence": [
+        {
+          "id": "S5-f12",
+          "doc": "S5",
+          "t": 801.339,
+          "verified": true,
+          "quote": "They decided to buy a 24% stake in the company for about 2,060 crore rupees."
+        },
+        {
+          "id": "S8-f6",
+          "doc": "S8",
+          "t": 805.398,
+          "verified": true,
+          "quote": "करीब 32 करोड़ dollar में।"
+        }
+      ]
+    },
+    {
+      "metric": "Heathrow slot sale price",
+      "value": "$70 million USD",
+      "as_of": "around 2013",
+      "context": "Sale of landing slots to Etihad",
+      "conflict": "S5-f13 says $70 million USD, S5-f14 says around 380 crore rupees",
+      "note": "",
+      "fact_ids": [
+        "S5-f13",
+        "S5-f14"
+      ],
+      "source_count": 1,
+      "verified_quotes": 2,
+      "evidence": [
+        {
+          "id": "S5-f13",
+          "doc": "S5",
+          "t": 831.459,
+          "verified": true,
+          "quote": "Jet Airways around that time sold its Heathrow slots to Etihad for around $70 million"
+        },
+        {
+          "id": "S5-f14",
+          "doc": "S5",
+          "t": 861.541,
+          "verified": true,
+          "quote": "which comes out to around 380 crore rupees."
+        }
+      ]
+    },
+    {
+      "metric": "Crude oil price",
+      "value": "crossed $84 a barrel",
+      "as_of": "October 2018",
+      "context": "Highest in 4 years",
+      "conflict": "",
+      "note": "",
+      "fact_ids": [
+        "S5-f15"
+      ],
+      "source_count": 1,
+      "verified_quotes": 1,
+      "evidence": [
+        {
+          "id": "S5-f15",
+          "doc": "S5",
+          "t": 923.621,
+          "verified": true,
+          "quote": "by October, crude oil had crossed $84 a barrel"
+        }
+      ]
+    },
+    {
+      "metric": "Rupee value loss",
+      "value": "more than 12%",
+      "as_of": "2018",
+      "context": "Loss of value against the dollar",
+      "conflict": "",
+      "note": "",
+      "fact_ids": [
+        "S5-f16"
+      ],
+      "source_count": 1,
+      "verified_quotes": 1,
+      "evidence": [
+        {
+          "id": "S5-f16",
+          "doc": "S5",
+          "t": 923.621,
+          "verified": true,
+          "quote": "It lost more than 12% of its value that year"
+        }
+      ]
+    },
+    {
+      "metric": "Rupee to Dollar rate",
+      "value": "crossing 74 rupees a dollar",
+      "as_of": "2018",
+      "context": "Weakest level ever",
+      "conflict": "",
+      "note": "",
+      "fact_ids": [
+        "S5-f17"
+      ],
+      "source_count": 1,
+      "verified_quotes": 1,
+      "evidence": [
+        {
+          "id": "S5-f17",
+          "doc": "S5",
+          "t": 923.621,
+          "verified": true,
+          "quote": "crossing 74 rupees a dollar."
+        }
+      ]
+    },
+    {
+      "metric": "Jet Airways loss (April-Sept 2018)",
+      "value": "more than 2,500 crore rupees",
+      "as_of": "September 2018",
+      "context": "Loss during the oil/rupee storm",
+      "conflict": "",
+      "note": "",
+      "fact_ids": [
+        "S5-f18"
+      ],
+      "source_count": 1,
+      "verified_quotes": 1,
+      "evidence": [
+        {
+          "id": "S5-f18",
+          "doc": "S5",
+          "t": 956.061,
+          "verified": true,
+          "quote": "Between April and September 2018 alone, Jet Airways lost more than 2,500 crore rupees."
+        }
+      ]
+    },
+    {
+      "metric": "Bank refusal amount",
+      "value": "400 crore rupees",
+      "as_of": "17th April 2019",
+      "context": "Amount needed to keep flying",
+      "conflict": "",
+      "note": "",
+      "fact_ids": [
+        "S5-f19"
+      ],
+      "source_count": 1,
+      "verified_quotes": 1,
+      "evidence": [
+        {
+          "id": "S5-f19",
+          "doc": "S5",
+          "t": 1079.422,
+          "verified": true,
+          "quote": "the banks refused the 400 crore rupees that Jet Airways needed just to keep flying in the air."
+        }
+      ]
+    },
+    {
+      "metric": "Bank debt lost",
+      "value": "8,000 crore",
+      "as_of": "2019",
+      "context": "Amount of Indian banks' money that vanished.",
+      "conflict": "",
+      "note": "",
+      "fact_ids": [
+        "S6-f2"
+      ],
+      "source_count": 1,
+      "verified_quotes": 1,
+      "evidence": [
+        {
+          "id": "S6-f2",
+          "doc": "S6",
+          "t": 0.88,
+          "verified": true,
+          "quote": "भारत के बैंकों का ₹8,000 करोड़ हवा में ऐसे गायब हुआ"
+        }
+      ]
+    },
+    {
+      "metric": "Partnership stake in Jet Airways",
+      "value": "20-20%",
+      "as_of": "pre-1997",
+      "context": "Stakes held by Gulf Air and Kuwait Airways.",
+      "conflict": "",
+      "note": "",
+      "fact_ids": [
+        "S6-f4"
+      ],
+      "source_count": 1,
+      "verified_quotes": 1,
+      "evidence": [
+        {
+          "id": "S6-f4",
+          "doc": "S6",
+          "t": 157.76,
+          "verified": true,
+          "quote": "इन दोनों विदेशी एयरलाइंस की 20-20% की हिस्सेदारी थी"
+        }
+      ]
+    },
+    {
+      "metric": "Naresh Goyal's stake in Jet Airways",
+      "value": "60%",
+      "as_of": "pre-1997",
+      "context": "Stake held by Naresh Goyal.",
+      "conflict": "",
+      "note": "",
+      "fact_ids": [
+        "S6-f5"
+      ],
+      "source_count": 1,
+      "verified_quotes": 1,
+      "evidence": [
+        {
+          "id": "S6-f5",
+          "doc": "S6",
+          "t": 157.76,
+          "verified": true,
+          "quote": "बाकी की 60% नरेश गोयल की।"
+        }
+      ]
+    },
+    {
+      "metric": "Canara Bank fraud amount",
+      "value": "538 crore",
+      "as_of": "2023",
+      "context": "Amount involved in the fraud leading to Goyal's arrest.",
+      "conflict": "S6-f7 says 538 crore, S8-f11 says साढ़े 800 करोड़ रुपए, S8-f12 says 538 करोड़",
+      "note": "",
+      "fact_ids": [
+        "S6-f7",
+        "S8-f11",
+        "S8-f12"
+      ],
+      "source_count": 2,
+      "verified_quotes": 3,
+      "evidence": [
+        {
+          "id": "S6-f7",
+          "doc": "S6",
+          "t": 777.44,
+          "verified": true,
+          "quote": "कैनरा बैंक के 538 करोड़ के फ्रॉड में"
+        },
+        {
+          "id": "S8-f11",
+          "doc": "S8",
+          "t": 1093.72,
+          "verified": true,
+          "quote": "Bank ने Jet Airways को करीब साढ़े 800 करोड़ रुपए के loan दिए थे।"
+        },
+        {
+          "id": "S8-f12",
+          "doc": "S8",
+          "t": 1093.72,
+          "verified": true,
+          "quote": "उनमें से 538 करोड़ डूब गए।"
+        }
+      ]
+    },
+    {
+      "metric": "Market share at peak",
+      "value": "18%",
+      "as_of": "unknown",
+      "context": "One of the top airlines in the country",
+      "conflict": "",
+      "note": "",
+      "fact_ids": [
+        "S7-f1"
+      ],
+      "source_count": 1,
+      "verified_quotes": 1,
+      "evidence": [
+        {
+          "id": "S7-f1",
+          "doc": "S7",
+          "t": 31.84,
+          "verified": true,
+          "quote": "करीब 18 पर के मार्केट शेयर के साथ देश के टॉप एयरलाइंस में से एक थी"
+        }
+      ]
+    },
+    {
+      "metric": "Passengers traveled",
+      "value": "24 lakh passengers",
+      "as_of": "FY 1996-97",
+      "context": "Number of passengers traveled by the company",
+      "conflict": "",
+      "note": "",
+      "fact_ids": [
+        "S7-f4"
+      ],
+      "source_count": 1,
+      "verified_quotes": 1,
+      "evidence": [
+        {
+          "id": "S7-f4",
+          "doc": "S7",
+          "t": 153.4,
+          "verified": true,
+          "quote": "फाइनेंशियल ईयर 1996 से 97 में इस कंपनी ने करीब 24 लाख पैसेंजर्स को ट्र ट्रैवल करवाया"
+        }
+      ]
+    },
+    {
+      "metric": "Aircraft order value",
+      "value": "375 million dollar",
+      "as_of": "unknown",
+      "context": "Order for Boeing 4737 400 and 6 Boeing 737 800",
+      "conflict": "",
+      "note": "",
+      "fact_ids": [
+        "S7-f3"
+      ],
+      "source_count": 1,
+      "verified_quotes": 1,
+      "evidence": [
+        {
+          "id": "S7-f3",
+          "doc": "S7",
+          "t": 153.4,
+          "verified": true,
+          "quote": "जट एयरवेज ने 375 मिलियन डॉलर में बोइंग के 4737 400 और छ बोइंग 737 800 एयरक्राफ्ट का ऑर्डर दिया"
+        }
+      ]
+    },
+    {
+      "metric": "Aircraft order value",
+      "value": "550 million dollar",
+      "as_of": "1999",
+      "context": "Order for 10 Boeing 737 800 aircraft",
+      "conflict": "",
+      "note": "",
+      "fact_ids": [
+        "S7-f5"
+      ],
+      "source_count": 1,
+      "verified_quotes": 1,
+      "evidence": [
+        {
+          "id": "S7-f5",
+          "doc": "S7",
+          "t": 185.799,
+          "verified": true,
+          "quote": "1999 में 550 मिलियन डॉलर में 10 बो 737 800 एयरक्राफ्ट का ऑर्डर दे दिया"
+        }
+      ]
+    },
+    {
+      "metric": "IPO funds raised",
+      "value": "900 crore",
+      "as_of": "2005",
+      "context": "Raised in exchange for 20% equity shares",
+      "conflict": "S7-f6 says 900 crore, S7-f10 says 1900 crore, S8-f2 says 1900 करोड़ रुपए",
+      "note": "",
+      "fact_ids": [
+        "S7-f6",
+        "S7-f10",
+        "S8-f2"
+      ],
+      "source_count": 2,
+      "verified_quotes": 3,
+      "evidence": [
+        {
+          "id": "S7-f6",
+          "doc": "S7",
+          "t": 247.519,
+          "verified": true,
+          "quote": "कंपनी ने 20 पर इक्विटी शेयर के बदले करीब 900 करोड़ जुटाए"
+        },
+        {
+          "id": "S7-f10",
+          "doc": "S7",
+          "t": 484.159,
+          "verified": true,
+          "quote": "आईपीओ के थ्रू करीब 1900 करोड़ कलेक्ट किया"
+        },
+        {
+          "id": "S8-f2",
+          "doc": "S8",
+          "t": 444.481,
+          "verified": true,
+          "quote": "करीब 1900 करोड़ रुपए जुटे।"
+        }
+      ]
+    },
+    {
+      "metric": "Market share",
+      "value": "22.6%",
+      "as_of": "2010",
+      "context": "Became India's largest airline at that time",
+      "conflict": "",
+      "note": "",
+      "fact_ids": [
+        "S7-f8"
+      ],
+      "source_count": 1,
+      "verified_quotes": 1,
+      "evidence": [
+        {
+          "id": "S7-f8",
+          "doc": "S7",
+          "t": 309.039,
+          "verified": true,
+          "quote": "जिसके पास उस समय के मार्केट शेयर का करीब 22.6 पर हिस्सा था"
+        }
+      ]
+    },
+    {
+      "metric": "CASK vs RASK gap",
+      "value": "+ 0.23",
+      "as_of": "unknown",
+      "context": "Value indicating loss per kilometer traveled",
+      "conflict": "",
+      "note": "",
+      "fact_ids": [
+        "S7-f9"
+      ],
+      "source_count": 1,
+      "verified_quotes": 1,
+      "evidence": [
+        {
+          "id": "S7-f9",
+          "doc": "S7",
+          "t": 420.599,
+          "verified": true,
+          "quote": "जट एयरवेज के मामले में यह वैल्यू + 0.23 थी"
+        }
+      ]
+    },
+    {
+      "metric": "Total debt",
+      "value": "8714 crore",
+      "as_of": "March 2018",
+      "context": "Total debt accumulated on the company",
+      "conflict": "",
+      "note": "",
+      "fact_ids": [
+        "S7-f11"
+      ],
+      "source_count": 1,
+      "verified_quotes": 1,
+      "evidence": [
+        {
+          "id": "S7-f11",
+          "doc": "S7",
+          "t": 515.88,
+          "verified": true,
+          "quote": "मार्च 2018 तक कंपनी के ऊपर कुल 8714 करोड़ से भी अधिक कर्ज चढ़ चुका था"
+        }
+      ]
+    },
+    {
+      "metric": "Debt amount",
+      "value": "10252 crore",
+      "as_of": "End of 2015",
+      "context": "Debt level",
+      "conflict": "",
+      "note": "",
+      "fact_ids": [
+        "S7-f12"
+      ],
+      "source_count": 1,
+      "verified_quotes": 1,
+      "evidence": [
+        {
+          "id": "S7-f12",
+          "doc": "S7",
+          "t": 549.279,
+          "verified": true,
+          "quote": "2015 के आखिर में यह कर्ज 10252 करोड़ हो गया"
+        }
+      ]
+    },
+    {
+      "metric": "Debt amount",
+      "value": "7654 crore",
+      "as_of": "End of 2018",
+      "context": "Debt level",
+      "conflict": "",
+      "note": "",
+      "fact_ids": [
+        "S7-f13"
+      ],
+      "source_count": 1,
+      "verified_quotes": 1,
+      "evidence": [
+        {
+          "id": "S7-f13",
+          "doc": "S7",
+          "t": 549.279,
+          "verified": true,
+          "quote": "2018 के अंत तक यह कर्ज 7654 करोड़ तक हो गया"
+        }
+      ]
+    },
+    {
+      "metric": "Revenue",
+      "value": "4000 crore",
+      "as_of": "2014",
+      "context": "Annual revenue",
+      "conflict": "",
+      "note": "",
+      "fact_ids": [
+        "S7-f14"
+      ],
+      "source_count": 1,
+      "verified_quotes": 1,
+      "evidence": [
+        {
+          "id": "S7-f14",
+          "doc": "S7",
+          "t": 549.279,
+          "verified": true,
+          "quote": "2014 में करीब 4000 करोड़ का रेवेन्यू"
+        }
+      ]
+    },
+    {
+      "metric": "Revenue",
+      "value": "2000 crore",
+      "as_of": "2015",
+      "context": "Annual revenue",
+      "conflict": "",
+      "note": "",
+      "fact_ids": [
+        "S7-f15"
+      ],
+      "source_count": 1,
+      "verified_quotes": 1,
+      "evidence": [
+        {
+          "id": "S7-f15",
+          "doc": "S7",
+          "t": 549.279,
+          "verified": true,
+          "quote": "2015 में करीब 2000 करोड़ का रेवेन्यू"
+        }
+      ]
+    },
+    {
+      "metric": "Revenue",
+      "value": "636 crore",
+      "as_of": "2018",
+      "context": "Annual revenue",
+      "conflict": "",
+      "note": "",
+      "fact_ids": [
+        "S7-f16"
+      ],
+      "source_count": 1,
+      "verified_quotes": 1,
+      "evidence": [
+        {
+          "id": "S7-f16",
+          "doc": "S7",
+          "t": 549.279,
+          "verified": true,
+          "quote": "2018 तक आते-आते इसका रेवेन्यू कम होते-होते मात्र 636 करोड़ रह गया"
+        }
+      ]
+    },
+    {
+      "metric": "Revenue",
+      "value": "33300 crore",
+      "as_of": "December 2018",
+      "context": "Revenue generated by leveraging low fuel rates",
+      "conflict": "",
+      "note": "",
+      "fact_ids": [
+        "S7-f17"
+      ],
+      "source_count": 1,
+      "verified_quotes": 1,
+      "evidence": [
+        {
+          "id": "S7-f17",
+          "doc": "S7",
+          "t": 581,
+          "verified": true,
+          "quote": "दिसंबर 20188 तक कंपनी ने करीब 33300 करोड़ का रेवेन्यू जनरेट किया"
+        }
+      ]
+    },
+    {
+      "metric": "Naresh Goyal's net worth",
+      "value": "2 अरब dollar",
+      "as_of": "2005",
+      "context": "Forbes list ranking",
+      "conflict": "",
+      "note": "",
+      "fact_ids": [
+        "S8-f3"
+      ],
+      "source_count": 1,
+      "verified_quotes": 1,
+      "evidence": [
+        {
+          "id": "S8-f3",
+          "doc": "S8",
+          "t": 478.561,
+          "verified": true,
+          "quote": "दौलत, करीब 2 अरब dollar।"
+        }
+      ]
+    },
+    {
+      "metric": "Bank debt",
+      "value": "8,500 करोड़ रुपए",
+      "as_of": "2019",
+      "context": "Debt owed to banks",
+      "conflict": "",
+      "note": "",
+      "fact_ids": [
+        "S8-f7"
+      ],
+      "source_count": 1,
+      "verified_quotes": 1,
+      "evidence": [
+        {
+          "id": "S8-f7",
+          "doc": "S8",
+          "t": 972.038,
+          "verified": true,
+          "quote": "बैंकों का कर्ज करीब 8,500 करोड़ रुपए।"
+        }
+      ]
+    },
+    {
+      "metric": "Vendor and lease company dues",
+      "value": "10,000 करोड़ से ऊपर",
+      "as_of": "2019",
+      "context": "Outstanding dues",
+      "conflict": "",
+      "note": "",
+      "fact_ids": [
+        "S8-f8"
+      ],
+      "source_count": 1,
+      "verified_quotes": 1,
+      "evidence": [
+        {
+          "id": "S8-f8",
+          "doc": "S8",
+          "t": 972.038,
+          "verified": true,
+          "quote": "vendor और lease कंपनियों का बकाया 10,000 करोड़ से ऊपर।"
+        }
+      ]
+    },
+    {
+      "metric": "Unpaid employee salaries",
+      "value": "3,000 करोड़",
+      "as_of": "2019",
+      "context": "Outstanding salary dues",
+      "conflict": "",
+      "note": "",
+      "fact_ids": [
+        "S8-f9"
+      ],
+      "source_count": 1,
+      "verified_quotes": 1,
+      "evidence": [
+        {
+          "id": "S8-f9",
+          "doc": "S8",
+          "t": 1002.318,
+          "verified": true,
+          "quote": "कर्मचारियों की रुकी तनख्वाहें करीब 3,000 करोड़"
+        }
+      ]
+    },
+    {
+      "metric": "Boeing 777 sale amount",
+      "value": "400 करोड़ रुपए",
+      "as_of": "2024-02",
+      "context": "Sale of three aircraft",
+      "conflict": "",
+      "note": "",
+      "fact_ids": [
+        "S8-f13"
+      ],
+      "source_count": 1,
+      "verified_quotes": 1,
+      "evidence": [
+        {
+          "id": "S8-f13",
+          "doc": "S8",
+          "t": 1320.84,
+          "verified": true,
+          "quote": "करीब 400 करोड़ रुपए में।"
+        }
+      ]
+    },
+    {
+      "metric": "Subsequent auction amount",
+      "value": "568 करोड़ रुपए",
+      "as_of": "2024-04",
+      "context": "From April auction",
+      "conflict": "",
+      "note": "",
+      "fact_ids": [
+        "S8-f14"
+      ],
+      "source_count": 1,
+      "verified_quotes": 1,
+      "evidence": [
+        {
+          "id": "S8-f14",
+          "doc": "S8",
+          "t": 1320.84,
+          "verified": true,
+          "quote": "अप्रैल की नीलामी से करीब 568 करोड़ रुपए और आए।"
+        }
+      ]
+    }
+  ],
+  "surprises": [
+    {
+      "point": "Naresh Goyal rose from a cashier earning only 300 rupees a month to a billionaire.",
+      "why_surprising": "The extreme wealth gap between his starting salary and his eventual status is a dramatic rags-to-riches story.",
+      "strength": "high",
+      "note": "",
+      "conflict": "",
+      "fact_ids": [
+        "S5-s1",
+        "S8-s1"
+      ],
+      "source_count": 2,
+      "verified_quotes": 2,
+      "evidence": [
+        {
+          "id": "S5-s1",
+          "doc": "S5",
+          "t": 91.16,
+          "verified": true,
+          "quote": "The man behind Jet Airways started his career as a cashier at his uncle's travel agency. And he used to earn just 300 rupees a month."
+        },
+        {
+          "id": "S8-s1",
+          "doc": "S8",
+          "t": 30.47,
+          "verified": true,
+          "quote": "यह आदमी अरबपति पैदा नहीं हुआ था। 11 साल की उम्र में इसके परिवार का घर नीलाम हो गया था।"
+        }
+      ]
+    },
+    {
+      "point": "Only 25% of the 1900 crore collected from the IPO was actually used to repay debt.",
+      "why_surprising": "Investors expect IPO funds to be used for debt reduction, but the vast majority went elsewhere.",
+      "strength": "high",
+      "note": "",
+      "conflict": "",
+      "fact_ids": [
+        "S7-s2"
+      ],
+      "source_count": 1,
+      "verified_quotes": 1,
+      "evidence": [
+        {
+          "id": "S7-s2",
+          "doc": "S7",
+          "t": 515.88,
+          "verified": true,
+          "quote": "इन पैसों का सिर्फ 25 पर हिस्सा ही कंपनी के कर्ज को चुकाने के लिए लगाया गया बाकी का पैसा कंपनी के अलग अलग खर्चों को पूरा करने के लिए यूज कर लिया गया"
+        }
+      ]
+    },
+    {
+      "point": "The airline's collapse may have been driven by internal sabotage or the owner's ego rather than competition from IndiGo.",
+      "why_surprising": "It shifts the blame from market forces (low-cost carriers) to internal leadership issues.",
+      "strength": "medium",
+      "note": "The speaker claims this was the real cause.",
+      "conflict": "",
+      "fact_ids": [
+        "S6-s1"
+      ],
+      "source_count": 1,
+      "verified_quotes": 1,
+      "evidence": [
+        {
+          "id": "S6-s1",
+          "doc": "S6",
+          "t": 0.88,
+          "verified": true,
+          "quote": "अगर आप में से किसी को भी यह लगता है कि Jet Airway सिर्फ इसलिए बर्बाद हुआ क्योंकि इंडिगो ने मार्केट में सस्ते टिकट बेचना शुरू कर दिया तो आप एक बहुत बड़े धोखे में जी गए।"
+        }
+      ]
+    },
+    {
+      "point": "The attempt to compete with low-cost carriers via a 'hybrid' model failed because it maintained high-cost structures.",
+      "why_surprising": "The strategy seemed brilliant on paper but was fundamentally flawed in execution.",
+      "strength": "medium",
+      "note": "This is an unverified claim regarding the failure of the hybrid model.",
+      "conflict": "",
+      "fact_ids": [
+        "S5-s2"
+      ],
+      "source_count": 1,
+      "verified_quotes": 0,
+      "evidence": [
+        {
+          "id": "S5-s2",
+          "doc": "S5",
+          "t": 398,
+          "verified": false,
+          "quote": "on paper, this looked absolutely brilliant... Jet Lite was selling tickets at budget prices while still carrying a big part of a full-service airline's costs."
+        }
+      ]
+    },
+    {
+      "point": "Official company bank accounts were allegedly used to pay for the owner's domestic staff and family.",
+      "why_surprising": "The misuse of corporate funds for personal lifestyle expenses is a shocking breach of governance.",
+      "strength": "medium",
+      "note": "This is an unverified claim.",
+      "conflict": "",
+      "fact_ids": [
+        "S6-s2"
+      ],
+      "source_count": 1,
+      "verified_quotes": 0,
+      "evidence": [
+        {
+          "id": "S6-s2",
+          "doc": "S6",
+          "t": 777,
+          "verified": false,
+          "quote": "जब 20,000 लोग सड़क पर भूखे मर रहे थे। उस वक्त नरेश गोयल के घर के नौकरों, पर्सनल स्टाफ और उनके परिवार के पर्सनल खर्चे जेट एयरवेज के ऑफिशियल बैंक अकाउंट से चुकाए जा रहे थे।"
+        }
+      ]
+    },
+    {
+      "point": "The airline's rapid growth and expansion eventually consumed the company.",
+      "why_surprising": "Success and expansion, usually positive metrics, are cited as the drivers of the downfall.",
+      "strength": "low",
+      "note": "",
+      "conflict": "",
+      "fact_ids": [
+        "S7-s1"
+      ],
+      "source_count": 1,
+      "verified_quotes": 1,
+      "evidence": [
+        {
+          "id": "S7-s1",
+          "doc": "S7",
+          "t": 61.879,
+          "verified": true,
+          "quote": "अगर एक लाइन में कहूं तो जट एयरवेज की खुद की सफलता उसे निगल गई"
+        }
+      ]
+    },
+    {
+      "point": "The final flight operated under the JetLite code rather than the Jet Airways code.",
+      "why_surprising": "A technicality regarding the airline's branding during its final moments.",
+      "strength": "low",
+      "note": "",
+      "conflict": "",
+      "fact_ids": [
+        "S8-s2"
+      ],
+      "source_count": 1,
+      "verified_quotes": 1,
+      "evidence": [
+        {
+          "id": "S8-s2",
+          "doc": "S8",
+          "t": 905.838,
+          "verified": true,
+          "quote": "कागजों में वो आखिरी उड़ान Jet Airways के code पर नहीं थी। वो चली Jetlite के code पर S2 35102."
+        }
+      ]
+    }
+  ],
+  "causes": [
+    {
+      "factor": "Air Sahara acquisition",
+      "kind": "strategic",
+      "explanation": "The expensive acquisition of Air Sahara (JetLite) was driven by ego to prevent Vijay Mallya from acquiring it. This resulted in high costs for a loss-making airline with poorly maintained planes and created operational friction between different cultures and fleets.",
+      "conflict": "",
+      "note": "",
+      "fact_ids": [
+        "S4-c1",
+        "S5-c1",
+        "S6-c1",
+        "S8-c1"
+      ],
+      "source_count": 4,
+      "verified_quotes": 4,
+      "evidence": [
+        {
+          "id": "S4-c1",
+          "doc": "S4",
+          "t": 192.56,
+          "verified": true,
+          "quote": "the newspaper claimed the jet airways could have done better due diligence"
+        },
+        {
+          "id": "S5-c1",
+          "doc": "S5",
+          "t": 398.415,
+          "verified": true,
+          "quote": "It decided to be both. In April 2007, Jet bought another airline called Air Sahara for 1,450 crore rupees and they renamed it to JetLite."
+        },
+        {
+          "id": "S6-c1",
+          "doc": "S6",
+          "t": 344.72,
+          "verified": true,
+          "quote": "सिर्फ और सिर्फ माले का रास्ता काटने के लिए अप्रैल 2007 में नरेश गोयल ने उस घाटे वाली कचरा कंपनी के लिए मुंह मांगी रकम दे दी ₹250 करोड़।"
+        },
+        {
+          "id": "S8-c1",
+          "doc": "S8",
+          "t": 644.001,
+          "verified": true,
+          "quote": "घाटे में डूबी airline के लिए भारी premium दिया गया था। और JetLite को अलग company की तरह चलाने का फैसला शुरू से गलत।"
+        }
+      ]
+    },
+    {
+      "factor": "High operational costs",
+      "kind": "financial",
+      "explanation": "Jet's premium model involving meals, lounges, and a diverse fleet resulted in much higher costs per seat-kilometer compared to low-cost carriers. The cost to fly a passenger one kilometer was higher than the revenue earned from that passenger.",
+      "conflict": "",
+      "note": "One source notes costs were 30-35% higher than competitors.",
+      "fact_ids": [
+        "S2-c2",
+        "S5-c2",
+        "S6-c2",
+        "S7-c1",
+        "S7-c2"
+      ],
+      "source_count": 4,
+      "verified_quotes": 4,
+      "evidence": [
+        {
+          "id": "S2-c2",
+          "doc": "S2",
+          "t": 132.38,
+          "verified": true,
+          "quote": "Jet airways made the mistake of giving us comfort."
+        },
+        {
+          "id": "S5-c2",
+          "doc": "S5",
+          "t": 213.172,
+          "verified": true,
+          "quote": "The meals cost money, the lounges cost money, the extra staff cost money, and every different kind of plane needed its own pilots and engineers and also spare parts"
+        },
+        {
+          "id": "S6-c2",
+          "doc": "S6",
+          "t": 466.88,
+          "verified": true,
+          "quote": "जेट एयरवेज के पास जहाजों का पूरा चिड़ियाघर था। 737, 777, एयरबस A30 और छोटे एटीआर प्लेेंस। नतीजा हर प्लेन के लिए अलग से पायलट की ट्रेनिंग, अलग से स्पेयर पार्ट और अलग से इंजीनियर।"
+        },
+        {
+          "id": "S7-c1",
+          "doc": "S7",
+          "t": 420,
+          "verified": false,
+          "quote": "जब तक कॉस्ट पर अवेलेबल सीट किलोमीटर यानी कि सीएसके की वैल्यू रेवेन्यू पर अवेले वल सीट किलोमीटर यानी कि आरएसके से कम होती है तब कंपनी प्रॉफिट में रहती है"
+        },
+        {
+          "id": "S7-c2",
+          "doc": "S7",
+          "t": 451.8,
+          "verified": true,
+          "quote": "जट एयरवेज को जितना पैसा खर्च करना पड़ रहा था वो उसके कंपीटीटर से 30 से 35 पर अधिक था जबकि जट एयरवेज का टिकट प्राइस लगभग उन कंपनियों के बराबर ही था"
+        }
+      ]
+    },
+    {
+      "factor": "Financial mismanagement and fund diversion",
+      "kind": "governance",
+      "explanation": "The company faced allegations of siphoning funds to shell companies and personal/family-related entities. Funds raised through IPOs intended for debt reduction were largely diverted to other expenses.",
+      "conflict": "",
+      "note": "",
+      "fact_ids": [
+        "S2-c1",
+        "S6-c4",
+        "S7-c3",
+        "S8-c4"
+      ],
+      "source_count": 4,
+      "verified_quotes": 4,
+      "evidence": [
+        {
+          "id": "S2-c1",
+          "doc": "S2",
+          "t": 99.12,
+          "verified": true,
+          "quote": "it was mismanagement, okay. Classic! Classic! Someone internally was just siphoning out funds for shit."
+        },
+        {
+          "id": "S6-c4",
+          "doc": "S6",
+          "t": 747.04,
+          "verified": true,
+          "quote": "फर्जी कंसलटेंसी और प्रोफेशनल फीस के नाम पर फेक इनवॉइसेस बनाए गए और करोड़ों में रुपए दुबई, आयरलैंड और टेक्स जैसे देशों में बैठी शेल कंपनीज़ को ट्रांसफर कर दिए गए।"
+        },
+        {
+          "id": "S7-c3",
+          "doc": "S7",
+          "t": 515.88,
+          "verified": true,
+          "quote": "सही मायने में इस पैसे का एक बड़ा हिस्सा कंपनी के कर्ज को चुकाने के लिए खर्च करना चाहिए था लेकिन ऐसा नहीं किया गया"
+        },
+        {
+          "id": "S8-c4",
+          "doc": "S8",
+          "t": 1093.72,
+          "verified": true,
+          "quote": "आरोप क्या था कि loan का पैसा airline के कामकाज में नहीं लगा। ED का दावा पैसा घूम फिरकर कहीं और पहुंचा।"
+        }
+      ]
+    },
+    {
+      "factor": "External economic shocks",
+      "kind": "external",
+      "explanation": "Rising fuel prices due to the 2008 financial crisis and a crashing rupee doubled costs for USD-denominated expenses. These factors combined to squeeze profit margins significantly.",
+      "conflict": "",
+      "note": "",
+      "fact_ids": [
+        "S4-c4",
+        "S4-c5",
+        "S5-c3",
+        "S8-c3"
+      ],
+      "source_count": 3,
+      "verified_quotes": 4,
+      "evidence": [
+        {
+          "id": "S4-c4",
+          "doc": "S4",
+          "t": 439.199,
+          "verified": true,
+          "quote": "pushing oil prices through the roof"
+        },
+        {
+          "id": "S4-c5",
+          "doc": "S4",
+          "t": 530.8,
+          "verified": true,
+          "quote": "the value of the rupee fell and over the past decade it has halved in comparison to the us dollar"
+        },
+        {
+          "id": "S5-c3",
+          "doc": "S5",
+          "t": 956.061,
+          "verified": true,
+          "quote": "when oil goes up and the rupee falls at the same time, an airline gets hit basically from both sides."
+        },
+        {
+          "id": "S8-c3",
+          "doc": "S8",
+          "t": 805.398,
+          "verified": true,
+          "quote": "2018, तेल फिर महंगा, रुपया कमजोर, किराए सस्ते।"
+        }
+      ]
+    },
+    {
+      "factor": "Competition from Low-Cost Carriers",
+      "kind": "market",
+      "explanation": "LCCs like IndiGo, SpiceJet, and Go Air put immense price pressure on full-service carriers. IndiGo's efficient, single-type aircraft model outperformed Jet's expensive model.",
+      "conflict": "",
+      "note": "IndiGo's specific operational efficiency is unverified.",
+      "fact_ids": [
+        "S4-c2",
+        "S6-c3",
+        "S8-c2"
+      ],
+      "source_count": 3,
+      "verified_quotes": 1,
+      "evidence": [
+        {
+          "id": "S4-c2",
+          "doc": "S4",
+          "t": 129.92,
+          "verified": true,
+          "quote": "the immense price pressure the low-cost airlines put on full-service airlines in india"
+        },
+        {
+          "id": "S6-c3",
+          "doc": "S6",
+          "t": 530,
+          "verified": false,
+          "quote": "इंडिगो ने 25 मिनट का रूल बना दिया। ... इंडिगो का जहाज दिन भर में जेट एयरवेज के जहाज से दो से तीन ज्यादा उड़ाने भर रहा था।"
+        },
+        {
+          "id": "S8-c2",
+          "doc": "S8",
+          "t": 738,
+          "verified": false,
+          "quote": "Goyal की Jet romantic थी, Indigo robotic और आसमान romance से नहीं चलता, हिसाब से चलता है।"
+        }
+      ]
+    },
+    {
+      "factor": "High debt levels",
+      "kind": "financial",
+      "explanation": "The acquisition of Air Sahara left the company with too much debt. This created a cycle of rising debt and shrinking revenue that made operations unsustainable.",
+      "conflict": "",
+      "note": "",
+      "fact_ids": [
+        "S4-c3",
+        "S7-c4"
+      ],
+      "source_count": 2,
+      "verified_quotes": 2,
+      "evidence": [
+        {
+          "id": "S4-c3",
+          "doc": "S4",
+          "t": 409.039,
+          "verified": true,
+          "quote": "partly because of bad timing and partly because of too much debt"
+        },
+        {
+          "id": "S7-c4",
+          "doc": "S7",
+          "t": 549.279,
+          "verified": true,
+          "quote": "समय के साथ-साथ कर्ज घटना चाहिए था लेकिन ऐसा हुआ नहीं कंपनी का कर्ज और लगातार बढ़ता रहा"
+        }
+      ]
+    },
+    {
+      "factor": "Ineffective management and policy",
+      "kind": "governance",
+      "explanation": "Management failures included using the same leadership for both full-service and low-cost airlines and an inability to cut costs due to government intervention. There were also specific lacks in policy regarding go-arounds and re-designating alternates.",
+      "conflict": "",
+      "note": "",
+      "fact_ids": [
+        "S3-c1",
+        "S3-c2",
+        "S3-c3",
+        "S4-c6",
+        "S5-c4"
+      ],
+      "source_count": 3,
+      "verified_quotes": 5,
+      "evidence": [
+        {
+          "id": "S3-c1",
+          "doc": "S3",
+          "t": 1378.705,
+          "verified": true,
+          "quote": "The Final report attributed the cause to an absence of company policy about the number of approaches/go-arounds that a crew can attempt at an airport."
+        },
+        {
+          "id": "S3-c2",
+          "doc": "S3",
+          "t": 1378.705,
+          "verified": true,
+          "quote": "It also attributed it to the lack of policy around the re-designation of an alternate airport during inclement weather."
+        },
+        {
+          "id": "S3-c3",
+          "doc": "S3",
+          "t": 1412.465,
+          "verified": true,
+          "quote": "The poor decisions made by the crew to redesignate Trivandrum as an alternate airport when the airport had similar weather and worse navigational aids were also highlighted."
+        },
+        {
+          "id": "S4-c6",
+          "doc": "S4",
+          "t": 560.959,
+          "verified": true,
+          "quote": "Most full service carriers that try launching low-cost airlines fail especially if they use the same management for both airlines"
+        },
+        {
+          "id": "S5-c4",
+          "doc": "S5",
+          "t": 707.898,
+          "verified": true,
+          "quote": "In October 2008, they decided to let go of around 1,900 employees, but within just 2 days, the civil aviation minister himself stepped in."
+        }
+      ]
+    }
+  ]
+}
