@@ -1,0 +1,765 @@
+{
+  "version": "v1",
+  "title": "The Fall of Jet Airways",
+  "cdl": {
+    "packaging_question": "",
+    "question": "",
+    "viewer_prior": "",
+    "destination_hint": "",
+    "destination_quote": "",
+    "question_quote": "",
+    "first_payoff_quote": "",
+    "withheld": [],
+    "closed_in": "B11",
+    "candidates": [],
+    "hook_plan": {
+      "subject": "",
+      "confirm_quote": "",
+      "mirror_quote": "",
+      "stakes_quote": "",
+      "turn_quote": "",
+      "story_quote": "",
+      "suspects": [
+        {
+          "quote": "",
+          "verdict_beat": "",
+          "verdict_quote": "",
+          "verdict": "cleared"
+        },
+        {
+          "quote": "",
+          "verdict_beat": "",
+          "verdict_quote": "",
+          "verdict": "partly"
+        }
+      ],
+      "labour_quote": "",
+      "journey_quote": ""
+    }
+  },
+  "ladder": [
+    {
+      "rung": 1,
+      "promise": "",
+      "payoff_beat": "",
+      "payoff_quote": ""
+    },
+    {
+      "rung": 2,
+      "promise": "",
+      "seed_quote": "",
+      "payoff_beat": "",
+      "payoff_quote": ""
+    },
+    {
+      "rung": 3,
+      "promise": "",
+      "seed_quote": "",
+      "payoff_beat": "",
+      "payoff_quote": ""
+    }
+  ],
+  "bonuses": [
+    {
+      "what": "",
+      "beat": "",
+      "quote": ""
+    }
+  ],
+  "peak_reveal": {
+    "beat": "",
+    "quote": ""
+  },
+  "hero_numbers": [
+    {
+      "id": "N1",
+      "beat": "",
+      "value": "",
+      "stake_quote": "",
+      "comparator_quote": "",
+      "landing_quote": ""
+    }
+  ],
+  "humans": [
+    {
+      "id": "H1",
+      "name": "",
+      "role": "protagonist",
+      "aliases": [],
+      "tags": [
+        ""
+      ],
+      "want_quote": "",
+      "detail_quote": "",
+      "stake_quote": ""
+    },
+    {
+      "id": "H2",
+      "name": "",
+      "role": "witness",
+      "aliases": [],
+      "tags": [
+        ""
+      ],
+      "want_quote": "",
+      "detail_quote": "",
+      "stake_quote": "",
+      "cost_quote": ""
+    }
+  ],
+  "audience": {
+    "known_terms": []
+  },
+  "not_cast": [],
+  "one_off_names": [],
+  "concepts": [],
+  "counted_sets": [],
+  "viewer_stakes": [
+    {
+      "beat": "B0",
+      "kind": "learning",
+      "quote": ""
+    },
+    {
+      "beat": "",
+      "kind": "mirror",
+      "quote": ""
+    },
+    {
+      "beat": "B13",
+      "kind": "learning",
+      "quote": ""
+    }
+  ],
+  "persona": {
+    "stance": "earnest about facts and people, aloof about verdicts and heroes",
+    "earnest": [
+      {
+        "beat": "",
+        "quote": ""
+      }
+    ],
+    "aloof": [
+      {
+        "beat": "",
+        "quote": ""
+      }
+    ],
+    "sides": [
+      {
+        "subject": "",
+        "beat": "",
+        "for_quote": "",
+        "against_quote": ""
+      }
+    ]
+  },
+  "figures": [
+    {
+      "id": "F1",
+      "kind": "governing",
+      "beat": "",
+      "source": "",
+      "target": "",
+      "quote": "",
+      "maps": "",
+      "touches": [
+        {
+          "beat": "",
+          "quote": ""
+        }
+      ],
+      "breaks": {
+        "beat": "",
+        "quote": ""
+      }
+    },
+    {
+      "id": "F2",
+      "kind": "gloss",
+      "term": "",
+      "beat": "",
+      "source": "",
+      "quote": ""
+    },
+    {
+      "id": "F3",
+      "kind": "parable",
+      "beat": "",
+      "source": "",
+      "quote": "Say you ",
+      "end_quote": ""
+    }
+  ],
+  "jargon": [],
+  "pulls": [
+    {
+      "id": "P1",
+      "type": "motif",
+      "beat": "",
+      "signal_quote": "",
+      "touches": [
+        {
+          "beat": "",
+          "quote": ""
+        },
+        {
+          "beat": "",
+          "quote": ""
+        }
+      ],
+      "resolve": {
+        "beat": "",
+        "quote": ""
+      }
+    }
+  ],
+  "loops": [
+    {
+      "id": "L0",
+      "kind": "spine",
+      "question": "",
+      "opened_in": "B0",
+      "open_quote": "",
+      "closed_in": "",
+      "close_quote": ""
+    }
+  ],
+  "promises": [
+    {
+      "id": "PR1",
+      "kind": "title",
+      "made": {
+        "beat": "TITLE",
+        "quote": ""
+      },
+      "paid": {
+        "beat": "",
+        "quote": ""
+      },
+      "size": "equal"
+    },
+    {
+      "id": "PR2",
+      "kind": "forward",
+      "made": {
+        "beat": "B0",
+        "quote": ""
+      },
+      "paid": {
+        "beat": "",
+        "quote": ""
+      },
+      "size": "equal"
+    }
+  ],
+  "rhetorical": [],
+  "rewards": [
+    {
+      "id": "W1",
+      "beat": "B0",
+      "kind": "feeling",
+      "quote": ""
+    },
+    {
+      "id": "W2",
+      "beat": "B1",
+      "kind": "surprise",
+      "quote": "",
+      "prior_quote": ""
+    }
+  ],
+  "story": {
+    "shape": "",
+    "chosen_because": "",
+    "override_reason": "",
+    "alternatives": [
+      {
+        "shape": "mystery",
+        "why_not": ""
+      },
+      {
+        "shape": "domino",
+        "why_not": ""
+      }
+    ],
+    "signals": {
+      "suspect_list": {
+        "is": false,
+        "evidence": ""
+      },
+      "single_driver": {
+        "is": false,
+        "evidence": ""
+      },
+      "external_force": {
+        "is": false,
+        "evidence": ""
+      },
+      "decision_chain": {
+        "is": false,
+        "evidence": ""
+      }
+    },
+    "insight": {
+      "claim": "",
+      "status": "",
+      "rival_count": null,
+      "rival_total": null,
+      "source": "rival-gap.md"
+    },
+    "main_arcs": [
+      {
+        "arc": "rise",
+        "beats": [],
+        "stages": {
+          "start": {
+            "beat": "",
+            "quote": ""
+          },
+          "struggle": {
+            "beat": "",
+            "quote": ""
+          },
+          "break": {
+            "beat": "",
+            "quote": ""
+          },
+          "climb": [
+            {
+              "beat": "",
+              "quote": ""
+            },
+            {
+              "beat": "",
+              "quote": ""
+            }
+          ],
+          "height": {
+            "beat": "",
+            "quote": ""
+          }
+        }
+      },
+      {
+        "arc": "turn",
+        "beats": [],
+        "stages": {
+          "before": {
+            "beat": "",
+            "quote": ""
+          },
+          "arrival": {
+            "beat": "",
+            "quote": ""
+          },
+          "effect": {
+            "beat": "",
+            "quote": ""
+          },
+          "response": {
+            "beat": "",
+            "quote": ""
+          }
+        },
+        "contrast": {
+          "before_quote": "",
+          "after_quote": ""
+        }
+      },
+      {
+        "arc": "fall",
+        "beats": [],
+        "stages": {
+          "crack": {
+            "beat": "",
+            "quote": ""
+          },
+          "spiral": [
+            {
+              "beat": "",
+              "quote": ""
+            },
+            {
+              "beat": "",
+              "quote": ""
+            }
+          ],
+          "floor": {
+            "beat": "",
+            "quote": ""
+          }
+        }
+      }
+    ]
+  },
+  "colour": [
+    {
+      "id": "C1",
+      "beat": "",
+      "kind": "scene",
+      "status": "V",
+      "quote": "",
+      "source": "",
+      "fact": "C-01"
+    }
+  ],
+  "close": {
+    "thesis_quote": "",
+    "stated_before": {
+      "beat": "",
+      "quote": ""
+    },
+    "use_quote": "",
+    "return_quote": "",
+    "recall": [
+      {
+        "ask": "",
+        "said_in": "",
+        "answer_quote": "",
+        "restated_in": "",
+        "restated_quote": ""
+      },
+      {
+        "ask": "",
+        "said_in": "",
+        "answer_quote": "",
+        "restated_in": "",
+        "restated_quote": ""
+      },
+      {
+        "ask": "",
+        "said_in": "",
+        "answer_quote": "",
+        "restated_in": "",
+        "restated_quote": ""
+      },
+      {
+        "ask": "",
+        "said_in": "",
+        "answer_quote": "",
+        "restated_in": "",
+        "restated_quote": ""
+      }
+    ]
+  },
+  "experience": {
+    "reference_viewer": {
+      "knows": "",
+      "does_not_know": []
+    },
+    "decisions": [
+      {
+        "id": "R1",
+        "person": "",
+        "beat": "",
+        "at_the_time_quote": "",
+        "verdict_quote": ""
+      },
+      {
+        "id": "R2",
+        "person": "",
+        "beat": "",
+        "at_the_time_quote": "",
+        "verdict_quote": ""
+      }
+    ],
+    "claims": [
+      {
+        "id": "S1",
+        "class": "fact",
+        "beat": "",
+        "quote": ""
+      },
+      {
+        "id": "S2",
+        "class": "inference",
+        "beat": "",
+        "quote": ""
+      },
+      {
+        "id": "S3",
+        "class": "unknown",
+        "beat": "",
+        "quote": ""
+      }
+    ],
+    "answers": [
+      {
+        "beat": "",
+        "question_beat": "",
+        "question_quote": "",
+        "answer_quote": ""
+      }
+    ],
+    "insight": {
+      "beat": "",
+      "line_quote": "",
+      "mechanism": "",
+      "reorganises": [
+        {
+          "beat": "",
+          "quote": ""
+        },
+        {
+          "beat": "",
+          "quote": ""
+        },
+        {
+          "beat": "",
+          "quote": ""
+        }
+      ]
+    },
+    "closure": {
+      "person": "",
+      "closure_quote": ""
+    },
+    "weights": [],
+    "lightness": []
+  },
+  "beats": [
+    {
+      "id": "B0",
+      "title": "Hook",
+      "arc": [
+        "hook"
+      ],
+      "compel": "",
+      "compel_quote": "",
+      "compel_kind": "question",
+      "link_to_next": "THEREFORE",
+      "link_why": "",
+      "next_opens_with": ""
+    },
+    {
+      "id": "B1",
+      "title": "Beat 1",
+      "arc": [
+        ""
+      ],
+      "understand": "",
+      "care": "",
+      "care_type": "viewer",
+      "care_quote": "",
+      "change": "",
+      "compel": "",
+      "compel_quote": "",
+      "compel_kind": "question",
+      "link_to_next": "THEREFORE",
+      "link_why": "",
+      "next_opens_with": ""
+    },
+    {
+      "id": "B2",
+      "title": "Beat 2",
+      "arc": [
+        ""
+      ],
+      "understand": "",
+      "care": "",
+      "care_type": "viewer",
+      "care_quote": "",
+      "change": "",
+      "compel": "",
+      "compel_quote": "",
+      "compel_kind": "question",
+      "link_to_next": "THEREFORE",
+      "link_why": "",
+      "next_opens_with": ""
+    },
+    {
+      "id": "B3",
+      "title": "Beat 3",
+      "arc": [
+        ""
+      ],
+      "understand": "",
+      "care": "",
+      "care_type": "viewer",
+      "care_quote": "",
+      "change": "",
+      "compel": "",
+      "compel_quote": "",
+      "compel_kind": "question",
+      "link_to_next": "THEREFORE",
+      "link_why": "",
+      "next_opens_with": ""
+    },
+    {
+      "id": "B4",
+      "title": "Beat 4",
+      "arc": [
+        ""
+      ],
+      "understand": "",
+      "care": "",
+      "care_type": "viewer",
+      "care_quote": "",
+      "change": "",
+      "compel": "",
+      "compel_quote": "",
+      "compel_kind": "question",
+      "link_to_next": "THEREFORE",
+      "link_why": "",
+      "next_opens_with": ""
+    },
+    {
+      "id": "B5",
+      "title": "Beat 5",
+      "arc": [
+        ""
+      ],
+      "understand": "",
+      "care": "",
+      "care_type": "viewer",
+      "care_quote": "",
+      "change": "",
+      "compel": "",
+      "compel_quote": "",
+      "compel_kind": "question",
+      "link_to_next": "THEREFORE",
+      "link_why": "",
+      "next_opens_with": ""
+    },
+    {
+      "id": "B6",
+      "title": "Beat 6",
+      "arc": [
+        ""
+      ],
+      "understand": "",
+      "care": "",
+      "care_type": "viewer",
+      "care_quote": "",
+      "change": "",
+      "compel": "",
+      "compel_quote": "",
+      "compel_kind": "question",
+      "link_to_next": "THEREFORE",
+      "link_why": "",
+      "next_opens_with": ""
+    },
+    {
+      "id": "B7",
+      "title": "Beat 7",
+      "arc": [
+        ""
+      ],
+      "understand": "",
+      "care": "",
+      "care_type": "viewer",
+      "care_quote": "",
+      "change": "",
+      "compel": "",
+      "compel_quote": "",
+      "compel_kind": "question",
+      "link_to_next": "THEREFORE",
+      "link_why": "",
+      "next_opens_with": ""
+    },
+    {
+      "id": "B8",
+      "title": "Beat 8",
+      "arc": [
+        ""
+      ],
+      "understand": "",
+      "care": "",
+      "care_type": "viewer",
+      "care_quote": "",
+      "change": "",
+      "compel": "",
+      "compel_quote": "",
+      "compel_kind": "question",
+      "link_to_next": "THEREFORE",
+      "link_why": "",
+      "next_opens_with": ""
+    },
+    {
+      "id": "B9",
+      "title": "Beat 9",
+      "arc": [
+        ""
+      ],
+      "understand": "",
+      "care": "",
+      "care_type": "viewer",
+      "care_quote": "",
+      "change": "",
+      "compel": "",
+      "compel_quote": "",
+      "compel_kind": "question",
+      "link_to_next": "THEREFORE",
+      "link_why": "",
+      "next_opens_with": ""
+    },
+    {
+      "id": "B10",
+      "title": "Beat 10",
+      "arc": [
+        ""
+      ],
+      "understand": "",
+      "care": "",
+      "care_type": "viewer",
+      "care_quote": "",
+      "change": "",
+      "compel": "",
+      "compel_quote": "",
+      "compel_kind": "question",
+      "link_to_next": "THEREFORE",
+      "link_why": "",
+      "next_opens_with": ""
+    },
+    {
+      "id": "B11",
+      "title": "Beat 11",
+      "arc": [
+        ""
+      ],
+      "understand": "",
+      "care": "",
+      "care_type": "viewer",
+      "care_quote": "",
+      "change": "",
+      "compel": "",
+      "compel_quote": "",
+      "compel_kind": "question",
+      "link_to_next": "THEREFORE",
+      "link_why": "",
+      "next_opens_with": ""
+    },
+    {
+      "id": "B12",
+      "title": "Beat 12",
+      "arc": [
+        ""
+      ],
+      "understand": "",
+      "care": "",
+      "care_type": "viewer",
+      "care_quote": "",
+      "change": "",
+      "compel": "",
+      "compel_quote": "",
+      "compel_kind": "question",
+      "link_to_next": "THEREFORE",
+      "link_why": "",
+      "next_opens_with": ""
+    },
+    {
+      "id": "B13",
+      "title": "Close",
+      "arc": [
+        ""
+      ],
+      "understand": "",
+      "care": "",
+      "care_type": "viewer",
+      "care_quote": "",
+      "change": "",
+      "closes_spine": true
+    }
+  ]
+}
