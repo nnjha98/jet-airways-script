@@ -1,8 +1,9 @@
-# The Fall of Jet Airways: video script, v1 to v5
+# The Fall of Jet Airways: video script, v1 to v8
 
 Voice-over scripts for a YouTube explainer on why Jet Airways collapsed, with the fact base, hand-offs, narrative plans and lint results for each version.
 
-- `script/SCRIPT-v5.md`: the latest script (about 17.8 minutes spoken), written under `writing-loop.md`; plan in `script/NARRATIVE-PLAN-v5.md`, hand-off in `script/HANDOFF-v5.md`.
+- `script/SCRIPT-v8.md`: the latest script (about 18.6 minutes spoken), written under the round 16 rules (earn the claim; the setup audit is step 7 of `writing-loop.md`); plan in `script/NARRATIVE-PLAN-v8.md`, hand-off in `script/HANDOFF-v8.md`. `script/SCRIPT-v6.md` and `script/SCRIPT-v7.md` are the versions between.
+- `script/SCRIPT-v5.md`: the earlier script (about 17.8 minutes spoken), written under `writing-loop.md`; plan in `script/NARRATIVE-PLAN-v5.md`, hand-off in `script/HANDOFF-v5.md`.
 - `script/SCRIPT-v4.md`: the previous version (about 16.2 minutes spoken).
 - `writing-loop.md`: how the scripts are written (the order of work and the tests).
 - `script/SCRIPT-v3.md`: the previous version.
@@ -12,7 +13,7 @@ Voice-over scripts for a YouTube explainer on why Jet Airways collapsed, with th
 - `script/HANDOFF-v3.md`: the same for v3.
 - `sources/`: URL lists and indexes only. Saved article text is not published.
 
-Status: the lint gates pass for v4; the blind-reader pass was skipped; nothing has been tested on viewers.
+Status: the lint gates pass for v8 (100 of 100 on 94 rules; the checks were designed after the author's notes, so this is not independent evidence); the blind-reader pass was skipped; nothing has been tested on viewers.
 
 ## Research behind the script
 

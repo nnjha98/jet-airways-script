@@ -52,3 +52,7 @@ Fetched 2026-11-28 by fetch-articles.js. "blocked" = not saved; open it another 
 | 46 | 46-gulf-times.com.txt | 200 | 2499 | Lessor may divert Jet Air planes to plug demand boosted by Max - Gulf  | lessor | https://www.gulf-times.com/story/624932/Lessor-may-divert-Jet-Air-planes-to-plug-demand-bo |
 | 47 | 47-ch-aviation.com.txt | 200 | 2233 | Jet Airways defers B737 MAX deliveries - ch-aviation | max | https://www.ch-aviation.com/news/74657-jet-airways-defers-b737-max-deliveries |
 | 48 | blocked | 403 | 0 |  | sahara | https://moneylife.in/article/hc-tells-jet-airways-to-pay-rs478-crore-dues-to-sahara/16118.html |
+
+## Round 7 (2026-12-02, for v8): see `round7/INDEX.md`
+
+Saved: `round7/01-business-standard.com.txt` (Gopinath's own words, 2009: one per cent of Indians flew), `round7/04-businesstoday.in.txt` (a 2011 profile: "Capt.", "ex-Army officer"). Blocked and not relied on: Wharton (403), YourStory (403), ThePrint (consent wall); their content is known only from search summaries.

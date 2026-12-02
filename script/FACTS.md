@@ -308,3 +308,62 @@ Why: v2 is built as conflict loops (`references/conflict-loops.md`). Each loop n
 | "Etihad got its quarter. Goyal kept more than half" is "dilution" of 24 and 51 | the audit is right that exact figures read better; both are sourced and are spoken in v5 |
 
 - Correction (2026-12-04, while writing v5): an earlier draft of B8 said the quashed RBI circular "let banks restructure" loans. The source says the opposite of "let": the circular "ended all debt recast plans even on a one-day default", and PTI's claim is that quashing it left the banks "with no leeway to restructure the loan and pay the promised Rs 1,500 crore". v5 says only "a Reserve Bank circular on bad loans" and attributes the effect to PTI. (sources/round3/01)
+
+## Round 8 additions (2026-12-05, for v6; nothing new was researched, the saved pages were re-read for the vector of each loop)
+
+| Fact | Status | Source |
+|---|---|---|
+| "Go to any Indian airport, and it'll appear that nearly all of the country's billion-plus people have decided to fly" (a columnist's image; behind v6's "you could feel the boom at any Indian airport"; the figure spoken is the 2018 passenger growth) | [V] (image, not quoted) | Bloomberg via BS 2018-08-10 (sources/round4/13) |
+| Goyal "had never run an airline" before Jet: his career was selling other airlines' seats (a general sales agent, Jetair) | analysis | CNN 2019-04-18; BS 2019-04-20 (S-35) |
+| Jet's pitch: a world-class airline built in India (v6 reads it as his want: "he wanted a world-class one of his own") | [V] (the want is a reading) | Reuters via BS 2019-04-10 |
+| Business class priced about three times economy (January 2009) and four times (October 2013); the basis of "Jet sold the comfort at a premium" | [V] | BS 2009-01-16; BS 2013-10-29 |
+
+## Round 9 additions (2026-12-02, for v7; saved pages in `sources/round6/`, three searches, five pages fetched, one blocked)
+
+| Fact | Status | Source |
+|---|---|---|
+| "Since its incorporation in 1953, Indian Airlines was the only domestic airline in the Indian skies. It was a monopoly and was perceived to have all the ills of a monopoly: Because for passengers rejection was not an option, they were disgruntled and frustrated. Therefore, when in 1992 private operators appeared on the Indian skyline they were more than welcomed by these passengers." Written in an Indian Airlines case study (the airline's advertising side) | [V] | BS 1997-08-05 (sources/round6/02) |
+| "Almost forty years" of one airline: 1953 to 1992 is 39 years (derived from the two dates above; sources differ on when the monopoly ended: 1989 for the reopening, 1991 for the open-skies air taxis, 1992 for "private operators appeared", 1994 for the repeal of the Air Corporations Act) | [V], derived | BS 1997-08-05; FlightGlobal 1997-06-18; search summaries (ISAS; ipleaders: Act in force 28 May 1953, repealed 1994) |
+| Indian Airlines' stock-take in June 1993: 161 pilots and 93 licensed engineers had left for private operators; aircraft utilisation more than 20 percent below the norm; "service standards were substantially below par"; a pilots' strike ran from November 1992 to February 1993; the press called it "the whipping boy"; a 1994 study found in-flight service the strongest reason for choosing a private airline; private airlines "pampering the hitherto attention starved passenger" | [V] | BS 1997-08-05 |
+| Goyal "was already running a successful travel business called Jetair, and five years ago he saw the opportunity to take advantage of the 1992 deregulation with the launch of a new airline"; Gulf Air and Kuwait Airways held 20 percent each; "Goyal selected people who were experienced airline professionals" from the start; Jet's executive director Saroj Datta was an Indian Airlines veteran; Jet had the Jetair sales network and links with foreign airlines; "Goyal's sound commercial knowledge of the travel business" | [V] | FlightGlobal 1997-06-18 (sources/round6/04) |
+| By March 1997 Jet had about 20 percent of domestic passengers (2.4 million), second to Indian Airlines, which still had over half | [V] | FlightGlobal 1997-06-18 |
+| "once India's largest private airline" (2022); "India's Largest Private Airline" (a 2008 headline) | [V] | BS/PTI 2022-12-18 (sources/round2/16); VOA 2008 (sources/round4/01) |
+| IndiGo is "the market leader" (a 2013-14 article about low-cost airlines). CORRECTED 2026-12-02 (round 16): the line that followed, "no source in the folder calls Jet the market leader", was wrong; The Star/Bloomberg (2006-05-02, sources/round2/15) calls Jet "the country's biggest domestic airline" in 2006 | [V] | BS (sources/round4/14); The Star 2006-05-02 (sources/round2/15) |
+| The slots sentence cut from B9: IndiGo and SpiceJet took over most of Jet's slots at the best airports | [V], unused | BS/PTI 2019-04-17 |
+
+## Claims from the round 15 observation that were checked (2026-12-02)
+
+| Claim | Finding |
+|---|---|
+| "40 yrs of monopoly" (Indian Airlines) | 1953 to 1992 is 39 years in two saved pages (BS 1997, FlightGlobal 1997); the end date varies by source, so the script says "almost forty years" and "Then, in 1992, India let private airlines fly" |
+| "a loved market leader" | "loved" has support only in FlightGlobal 1997 ("a loyal following among flyers", "a string of best airline awards") and in the share figures; "market leader" is not in any saved page for Jet (CORRECTED in round 16: The Star/Bloomberg, 2006-05-02, sources/round2/15, calls Jet "the country's biggest domestic airline" in 2006; it is true for 2006 and not for 2019); the script says "India's biggest private airline" (VOA 2008, BS 2022) and the 28 percent share |
+| "He was sure he understood the business" | the author's reading: the sources say he ran a successful travel business and had a sound commercial knowledge of the travel business; nothing quotes his confidence |
+| "the flyer Indian Airlines had taken for granted" | the author's reading of the airline's own phrase "attention starved passenger" |
+| Indian Airlines flights were "late" and its food "poor" | ThePrint (blocked) is reported to say "chronic delays and unexciting food" in a search summary; no saved page says it, so the script says only "the service was poor" (BS 1997: "service standards were substantially below par") |
+
+## Round 10 additions (2026-12-02, for v8; saved pages in sources/round7/, five searches, two pages fetched, three blocked)
+
+| Fact | Status | Source |
+|---|---|---|
+| The Air Corporations Act, 1953 "gave monopoly powers to Indian Airlines to operate on domestic scheduled services, keeping out any other operator" (so the monopoly was a law, not a market position; v8 says "the law kept every other airline out") | [V] | spontaneousorder.in (sources/round6/03); BS 1997-08-05 |
+| Gopinath's own words (2009): "When I started Deccan just after September 11, when only one per cent of Indians travelled by air, it looked suicidal. But today 4.5 per cent to 5 per cent of Indians fly." The interviewer: "When Air Deccan began flying, just one per cent of Indians flew. It was 5 per cent by the time Captain G R Gopinath sold out to liquor baron Vijay Mallya." | [V] (his claim) | BS 2009-05-15 (sources/round7/01) |
+| Gopinath on his low-cost model (about cargo, 2009): "Of course I will follow a low-cost model — you have to build a model to meet the purchasing power of your customers"; "I will follow the same model as I did in Deccan, outsource most of the work" | [V] | BS 2009-05-15 (sources/round7/01) |
+| Gopinath: "Capt.", an "ex-Army officer"; Deccan Aviation began in 1997 with a single leased helicopter (with Capt. K J Samuel); "Simply Fly" is his autobiography; the rank "captain" is also in search summaries of Wikipedia (he took early retirement from the Army at 28, after about eight years), Wharton and YourStory, which blocked scripted fetches | [V] (BT: "Capt.", "ex-Army officer"); [V-search] (captain) | Business Today 2011-04-17 (sources/round7/04); search summaries |
+| Air Deccan began flying with one leased turboprop (an ATR) and, in the two years to May 2005, grew to 17 aircraft; 106 flights a day, 7,800 seats; a "no-frills" airline | [V] | BS 2005-05-05 (sources/round4/12) |
+| Jet's IPO, February 2005: 20 percent of the airline offered; oversubscribed in the retail, non-institutional and institutional tranches; raised Rs 18.9 billion; listed at Rs 1,155 on the NSE; made Goyal a billionaire on paper | [V] (two secondary pages) | Wikipedia (03); mapsofindia (02); the BS 2005-02-08 report ("IPO priced at Rs 1100 per share") is cited by Wikipedia and was not opened |
+| About 24,000 passengers a day on more than 280 Jet flights to 48 destinations; 53.5 million passengers carried since May 1993 (end of August 2005) | [V] | Boeing press release 2005-10-04 (sources/round2/13) |
+| Jet was valued at a high of 1.6 billion dollars in 2005 | [V] | NPR 2019 (sources/round3/03) |
+| Pilots' strike: Indian Airlines' pilots struck for "a staggering 45 days", "over 400 pilots stayed away" (BS 1997, December 1992); a parliamentary answer found by search gives 10 December 1992 to 24 January 1993 (about 46 days) and 283 take-offs cancelled between 14 and 31 October 1992 in an earlier agitation; the government said the airline lost Rs 54.03 crore from pilot and staff agitations between July 1991 and January 1993. The strike falls after private airlines were allowed, so it is unused | [V] (BS), [V-search] (the parliamentary answer: not opened) | BS 1997-08-05 (sources/round6/05); search summary of the Rajya Sabha answer |
+| ThePrint (a brand feature on Indian Airlines): "chronic delays and unexciting food" (search summary only; the page is behind a consent wall) | [V-search] | search summary |
+| The newer airlines' "no-frills model ... allowed them to cut costs and drive down ticket prices" | [V] | CNN 2019-04-18 (sources/08) |
+
+## Claims from the round 16 observation that were checked (2026-12-02)
+
+| Claim | Finding |
+|---|---|
+| "Gopinath, a retired army major" | the sources say captain: Business Today 2011 ("Capt.", "ex-Army officer", saved); search summaries of Wikipedia, Wharton and YourStory (blocked). The script says "retired Army captain" |
+| "to make the 99% fly" | Gopinath's own figure is one per cent of Indians travelling by air when Air Deccan began (BS 2009); 99 is the complement. "Never flown" is a different claim; the script says about one in a hundred flew and "the other ninety-nine" |
+| "plane flew late, luggage arrived at a different airport, staff was rude" (examples of concrete human events) | late and cancelled: supported in kind (a pilots' strike, "plagued by industrial unrest", "chronic delays" in a ThePrint summary, the airline's own punctuality tracking); rude staff: only the airline's own "Attitude of Staff" tracking; lost bags: no source. The script uses a conditional (if your flight was late or cancelled, or the staff were rude) and leaves the bag out |
+| "only one airline could fly and they had no competition so no need or willingness to improve" | the law (the 1953 Act) kept others out; BS 1997 says "for passengers rejection was not an option, they were disgruntled and frustrated"; the motive (no reason to try) is the author's reading, as the user suggested |
+| "a 5 star restaurant with expensive waiters ... charge a premium to keep running" | a picture, not a fact; used as written |
+| "Jet's high cost then Gopinath is not correct; end at a high" | agreed; the high is the February 2005 share sale (two pages) and, for B5, the FY2016 record profit (PTI) |

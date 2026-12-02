@@ -1,0 +1,1004 @@
+{
+  "summary": {
+    "label": "v7",
+    "words": 2739,
+    "minutes": 18.3,
+    "beats": 13,
+    "quantities": 36,
+    "quantities_per_min": 2,
+    "max_quantities_in_30s": 4,
+    "hook_quantities": 2,
+    "additive_openers": 0,
+    "additive_inline": 6,
+    "voice": {
+      "negation_pivots": 1,
+      "run_ups": 0,
+      "stock": 0,
+      "contractions_per_100": 1.53,
+      "sentence_cv": 0.49,
+      "avg_sentence_words": 12.2,
+      "fragment_runs": 1,
+      "triads": 3,
+      "short_closer_share": 0
+    },
+    "texture": {
+      "figure_markers": 9,
+      "hard_share": 0.27,
+      "quiet_share": 0.38,
+      "longest_hard_run": 2,
+      "swaps_per_10min": 8.8,
+      "person_gap_sec": 60,
+      "stock_figures": 0,
+      "verdict_words": 0,
+      "new_names_busiest_beat": 2
+    },
+    "fails": 0,
+    "warns": 0,
+    "passes": 94,
+    "score": 1,
+    "experience": {
+      "hedge_per_100": 0.07,
+      "hindsight_words": 0,
+      "condescension_words": 0,
+      "outro_words_in_last_beat": 0,
+      "weak_questions": 0,
+      "emphasis_max_in_a_beat": 0,
+      "top_sentence_frame": "but the service x2"
+    },
+    "conflict": {
+      "hook_moves": 6,
+      "hook_rug_word": 170,
+      "hook_words": 233,
+      "loops": 11,
+      "loop_coverage": 1,
+      "commit_share": 1,
+      "felt_share": 1,
+      "anchor_share": 1,
+      "backfire_share": 1,
+      "hinge_share": 1,
+      "strength_declared": 1,
+      "aftermath_share": 0.27
+    },
+    "ear": {
+      "mid_attributions": 0,
+      "multi_comma_share": 0.06,
+      "two_figure_sentences": 1,
+      "medium_run": 7,
+      "hammer_share": 0.4,
+      "hedges": 0,
+      "nominals": 0,
+      "time_back_steps": 1,
+      "time_beats_flagged": 1,
+      "figure_bases": 0,
+      "so_openers": 6,
+      "so_per_1k": 2.19,
+      "so_dated": 0,
+      "so_unlinked": 2,
+      "source_cue_sentences": 6,
+      "source_cues_per_1k": 2.19,
+      "periphrases": 1,
+      "gloss_sentences": 0,
+      "frames": 0
+    },
+    "instruments": [
+      "EA2: B1: 29 words: \"But the service he'd sold had a bill: a meal, a lounge and a bigger cr\"",
+      "EA4: 7 medium (14 to 26 word) sentences in a row ending in B3 (the approved scripts run at most 5): put a 3 to 6 word sentence in the run",
+      "TL1: B2: \"In 2017, leave fuel out, and IndiGo spent about two rupees to fly one seat one k...\" lands 2 years before \"Fares fell, but costs didn't, and in most years to 2019 Jet ...\" | move the sentence to where its date falls, or mark the flashback (\"a year earlier\", \"had ...\")",
+      "FB1: 6 sentences in 2 beats give a money-per-seat or per-kilometre figure, and chain.figure_bases is empty: declare each comparison's base (B2 \"Gopinath said he wanted the one-rupee seat to go t...\"; B2 \"In 2017, leave fuel out, and IndiGo spent about tw...\"; B2 \"That's roughly 1,200 rupees more to fly one seat f...\")",
+      "EA7: ok, 6 \"So\" openers (2.19 per 1000 words); none on a new date",
+      "EA8: ok, 6 sentences name a source aloud (2.19 per 1000 words)",
+      "EA9: B0: \"airline you could take\" in \"For almost forty years, it was the only airline you could take.\": name the thing the way a person would",
+      "EA10: ok, no stage-managed both-sides frame"
+    ],
+    "lesson_scores": {
+      "A": 1,
+      "C": 1,
+      "D": 1,
+      "E": 1,
+      "B": 1,
+      "H": 1,
+      "I": 1,
+      "G": 1,
+      "J": 1,
+      "F": 1,
+      "K": 1,
+      "L": 1,
+      "M": 1,
+      "N": 1,
+      "O": 1,
+      "P": 1,
+      "Q": 1,
+      "R": 1,
+      "AB": 1,
+      "AC": 1,
+      "AD": 1,
+      "AE": 1,
+      "AF": 1,
+      "AG": 1,
+      "AA": 1,
+      "AH": 1,
+      "AI": 1,
+      "AJ": 1,
+      "AK": 1
+    }
+  },
+  "results": [
+    {
+      "lesson": "A",
+      "id": "A1",
+      "status": "PASS",
+      "title": "Quantities per minute <= 5",
+      "detail": "36 spoken quantities in 18.3 min = 2.0/min"
+    },
+    {
+      "lesson": "A",
+      "id": "A2",
+      "status": "PASS",
+      "title": "No 30-second window holds more than 4 quantities",
+      "detail": "max 4 in 30 s, starting at 5:22"
+    },
+    {
+      "lesson": "A",
+      "id": "A3",
+      "status": "PASS",
+      "title": "Hook has at most 2 figures (five-beat hook)",
+      "detail": "2 in the hook: forty, 20,000"
+    },
+    {
+      "lesson": "A",
+      "id": "A4",
+      "status": "PASS",
+      "title": "No naked numbers (heuristic: each figure has a pair, comparator, person or a question before it)",
+      "detail": "none flagged"
+    },
+    {
+      "lesson": "A",
+      "id": "A5",
+      "status": "PASS",
+      "title": "At most 7 hero numbers",
+      "detail": "6 declared"
+    },
+    {
+      "lesson": "A",
+      "id": "A6",
+      "status": "PASS",
+      "title": "Every hero number has a stake line before it (same beat) and a findable comparator",
+      "detail": "6 hero numbers checked"
+    },
+    {
+      "lesson": "A",
+      "id": "A7",
+      "status": "PASS",
+      "title": "Declared jargon is glossed at first use",
+      "detail": "4 terms checked"
+    },
+    {
+      "lesson": "A",
+      "id": "A8",
+      "status": "PASS",
+      "title": "No undeclared jargon (watch list)",
+      "detail": "none"
+    },
+    {
+      "lesson": "C",
+      "id": "C1",
+      "status": "PASS",
+      "title": "No beat opens with an additive marker (and then / next / meanwhile / later ...)",
+      "detail": "none"
+    },
+    {
+      "lesson": "C",
+      "id": "C2",
+      "status": "PASS",
+      "title": "Few additive connectives inside beats",
+      "detail": "6 hit(s), 0.22 per 100 words: B0: \". Then\"; B5: \". Next\"; B5: \". Then\"; B8: \". Then\"; B11: \"meanwhile\"; B12: \". Next\""
+    },
+    {
+      "lesson": "C",
+      "id": "C3",
+      "status": "PASS",
+      "title": "Dependency test: the next beat picks up a word the last two sentences created (heuristic)",
+      "detail": "B0->B1: airline; B1->B2: gopinath/seat/rupee; B2->B3: sahara; B3->B4: letter; B4->B5: goyal; B5->B6: that; B6->B7: stake/goyal; B7->B8: fly/left/fleet; B8->B9: left/carry/los; B9->B10: order/audit; B10->B11: airline/company; B11->B12: paid"
+    },
+    {
+      "lesson": "D",
+      "id": "D1",
+      "status": "PASS",
+      "title": "Every beat declares understand / care / change / compel with a link and a reason",
+      "detail": "13 beats declared"
+    },
+    {
+      "lesson": "D",
+      "id": "D2",
+      "status": "PASS",
+      "title": "The care line sits in the beat and comes before its first figure",
+      "detail": "ok"
+    },
+    {
+      "lesson": "D",
+      "id": "D3",
+      "status": "PASS",
+      "title": "At least 40% of beats care via the viewer or a person",
+      "detail": "10/12"
+    },
+    {
+      "lesson": "C",
+      "id": "C4",
+      "status": "PASS",
+      "title": "Every junction is BUT/THEREFORE/BECAUSE, the hinge quotes are in the text, and the beat ends on its compel line",
+      "detail": "12 junctions: THEREFORE 9, BUT 3"
+    },
+    {
+      "lesson": "C",
+      "id": "C5",
+      "status": "PASS",
+      "title": "BUT share of junctions between 0.2 and 0.65",
+      "detail": "25% BUT"
+    },
+    {
+      "lesson": "D",
+      "id": "D4",
+      "status": "PASS",
+      "title": "Middle beats run 90 to 260 words",
+      "detail": "ok"
+    },
+    {
+      "lesson": "D",
+      "id": "D5",
+      "status": "PASS",
+      "title": "Loop ledger: quotes are in the text, spine opens in the hook and stays open into the last quarter, beat loops close within two beats",
+      "detail": "13 loops checked"
+    },
+    {
+      "lesson": "D",
+      "id": "D6",
+      "status": "PASS",
+      "title": "At most 3 loops live at once",
+      "detail": "max 2 at 1:27"
+    },
+    {
+      "lesson": "D",
+      "id": "D7",
+      "status": "PASS",
+      "title": "No stretch over 60s without a pending beat-level question",
+      "detail": "longest uncovered stretch 14s from 12:50"
+    },
+    {
+      "lesson": "D",
+      "id": "D8",
+      "status": "PASS",
+      "title": "Nearly every beat opens a beat-level loop",
+      "detail": "12/12 beats (excluding the close)"
+    },
+    {
+      "lesson": "E",
+      "id": "E1",
+      "status": "PASS",
+      "title": "Pulls declared, typed, touched in the text and resolved or honestly left open",
+      "detail": "5 pulls, 22 touches/signals"
+    },
+    {
+      "lesson": "E",
+      "id": "E2",
+      "status": "PASS",
+      "title": "No stretch over 45s without an explicit loop or a touched pull",
+      "detail": "longest stretch with nothing pending: 12s from 10:37"
+    },
+    {
+      "lesson": "E",
+      "id": "E3",
+      "status": "PASS",
+      "title": "At least 3 kinds of pull in use",
+      "detail": "motif, jeopardy, prediction, pattern, clock"
+    },
+    {
+      "lesson": "E",
+      "id": "E4",
+      "status": "PASS",
+      "title": "Every middle beat carries a pull signal, a touch or a beat loop opening",
+      "detail": "ok"
+    },
+    {
+      "lesson": "B",
+      "id": "B1",
+      "status": "PASS",
+      "title": "A core driving loop is declared with a viewer prior and a destination hint, and both are in the hook",
+      "detail": "ok"
+    },
+    {
+      "lesson": "B",
+      "id": "B2",
+      "status": "PASS",
+      "title": "Hook: within length, no greeting, destination without direction (no withheld term appears)",
+      "detail": "hook 93s, 0 terms withheld"
+    },
+    {
+      "lesson": "B",
+      "id": "B3",
+      "status": "PASS",
+      "title": "The click is confirmed with a concrete payoff in the first ~30 seconds",
+      "detail": "payoff begins at word 106 (about 42s)"
+    },
+    {
+      "lesson": "B",
+      "id": "B4",
+      "status": "PASS",
+      "title": "Promise ladder: three rungs, extra promises seeded in the hook, paid in ascending order and in the time bands",
+      "detail": "rung 1 -> B3, rung 2 -> B9, rung 3 -> B12"
+    },
+    {
+      "lesson": "B",
+      "id": "B5",
+      "status": "PASS",
+      "title": "At least one unannounced bonus, present in the text and absent from the hook",
+      "detail": "1/1 found"
+    },
+    {
+      "lesson": "B",
+      "id": "B6",
+      "status": "PASS",
+      "title": "CDL was chosen from at least three scored candidates",
+      "detail": "4 candidates, 1 chosen"
+    },
+    {
+      "lesson": "B",
+      "id": "B7",
+      "status": "PASS",
+      "title": "The biggest reveal comes after the midpoint",
+      "detail": "at 90% of runtime"
+    },
+    {
+      "lesson": "H",
+      "id": "H1",
+      "status": "PASS",
+      "title": "No wall of numbers: at most 3 hard 30-second windows in a row",
+      "detail": "longest run 2 (10 hard of 37 windows)"
+    },
+    {
+      "lesson": "H",
+      "id": "H2",
+      "status": "PASS",
+      "title": "Hard windows at most 40% and quiet windows (no figure) at least 30%",
+      "detail": "hard 27%, quiet 38%, 8.8 swaps per 10 min"
+    },
+    {
+      "lesson": "H",
+      "id": "H3",
+      "status": "PASS",
+      "title": "No two consecutive beats both carry 4+ quantities per minute",
+      "detail": "ok"
+    },
+    {
+      "lesson": "H",
+      "id": "H4",
+      "status": "PASS",
+      "title": "Each hero number is followed by a landing: a person, the viewer or a picture, with no figure in it",
+      "detail": "6 landings checked"
+    },
+    {
+      "lesson": "H",
+      "id": "H5",
+      "status": "PASS",
+      "title": "The close is quiet and human: at most 2 figures and a person or the viewer in it",
+      "detail": "0 figures in B12; person present: true"
+    },
+    {
+      "lesson": "I",
+      "id": "I1",
+      "status": "PASS",
+      "title": "People declared: a protagonist with a want and a witness who pays, each with a concrete detail and a stake",
+      "detail": "Naresh Goyal (protagonist), Gopinath (counterpart), Geetanjalee Parelkar (witness)"
+    },
+    {
+      "lesson": "I",
+      "id": "I2",
+      "status": "PASS",
+      "title": "The protagonist is named in the hook and gets a want in the hook or the first story beat",
+      "detail": "Naresh Goyal named early"
+    },
+    {
+      "lesson": "I",
+      "id": "I3",
+      "status": "PASS",
+      "title": "No hinge line leans on a pronoun unless the person is named in that sentence or the one before",
+      "detail": "ok"
+    },
+    {
+      "lesson": "I",
+      "id": "I4",
+      "status": "PASS",
+      "title": "A person or the viewer is present: no stretch over 60s without one",
+      "detail": "longest stretch with no person and no \"you\": 60s from 16:11"
+    },
+    {
+      "lesson": "I",
+      "id": "I5",
+      "status": "PASS",
+      "title": "Viewer stakes: the script speaks to you in the hook, in the middle and near the end",
+      "detail": "4 viewer stakes"
+    },
+    {
+      "lesson": "I",
+      "id": "I6",
+      "status": "PASS",
+      "title": "People recur: the protagonist across the story, the witness early and again in the close",
+      "detail": "ok"
+    },
+    {
+      "lesson": "G",
+      "id": "G4",
+      "status": "PASS",
+      "title": "Figure budget: 4 to 16 comparisons, at most 2 a minute, few stock figures, no verdict words",
+      "detail": "9 markers, 2 max per minute, 0 stock figures, 0 verdict words"
+    },
+    {
+      "lesson": "G",
+      "id": "G3",
+      "status": "PASS",
+      "title": "One governing metaphor (early, returning, with its limit stated), glosses by analogy, a parable",
+      "detail": "5 figures: 1 governing, 3 gloss, 1 parable"
+    },
+    {
+      "lesson": "G",
+      "id": "G1",
+      "status": "PASS",
+      "title": "Both registers of the voice are present from early on to the end: earnest about facts and people, aloof about verdicts and heroes",
+      "detail": "4 earnest and 3 aloof lines"
+    },
+    {
+      "lesson": "G",
+      "id": "G2",
+      "status": "PASS",
+      "title": "The contested calls get both sides in the same beat (the case for and the case against)",
+      "detail": "the founder's refusals; the lenders"
+    },
+    {
+      "lesson": "J",
+      "id": "J1",
+      "status": "PASS",
+      "title": "The whole story is told: origin, rise, turn, response, fall, people, blame and lesson all have a beat",
+      "detail": "8 story parts covered: origin, rise, turn, response, fall, people, blame, lesson"
+    },
+    {
+      "lesson": "J",
+      "id": "J2",
+      "status": "PASS",
+      "title": "The story parts come in a sensible order (origin, rise, turn, response, fall)",
+      "detail": "origin@1 rise@1 turn@2 response@4 fall@8"
+    },
+    {
+      "lesson": "B",
+      "id": "B8",
+      "status": "PASS",
+      "title": "The hook carries a named person, a viewer stake, the weight of the rise and of the fall, forward moments and the learning",
+      "detail": "superseded by CL1: this chain declares conflict.hook (a five-beat hook)"
+    },
+    {
+      "lesson": "F",
+      "id": "F1",
+      "status": "PASS",
+      "title": "Negation pivots (\"not X, it's Y\", \"no X, no Y, just Z\") at most 1; state the Y",
+      "detail": "1: \"isn't a price. It's\""
+    },
+    {
+      "lesson": "F",
+      "id": "F2",
+      "status": "PASS",
+      "title": "Staged run-ups and script-talk (\"here is what...\", \"notice that\", \"I promised\", \"I call that\") at most 3",
+      "detail": "none"
+    },
+    {
+      "lesson": "F",
+      "id": "F3",
+      "status": "PASS",
+      "title": "Stock phrases, machine vocabulary and empty intensifiers at most 2; lazy extremes under 6 per 1000 words",
+      "detail": "none"
+    },
+    {
+      "lesson": "F",
+      "id": "F4",
+      "status": "PASS",
+      "title": "Rhythm: no fragment drumrolls, few triads, beats do not all end on a punch line, sentence lengths vary",
+      "detail": "variation 0.49, 3 triads, 0% short closers"
+    },
+    {
+      "lesson": "F",
+      "id": "F5",
+      "status": "PASS",
+      "title": "Speakable: contractions where people use them, no dashes, sentences short enough for one breath",
+      "detail": "1.53 contractions per 100 words, average sentence 12.2 words"
+    },
+    {
+      "lesson": "K",
+      "id": "K1",
+      "status": "PASS",
+      "title": "Every person is tagged (role or relation) the first time they are named",
+      "detail": "3 people tagged at first mention"
+    },
+    {
+      "lesson": "K",
+      "id": "K2",
+      "status": "PASS",
+      "title": "A person is tagged again when they re-enter after 150 words or more",
+      "detail": "ok"
+    },
+    {
+      "lesson": "K",
+      "id": "K3",
+      "status": "PASS",
+      "title": "At most 5 new people or organisations arrive in one beat",
+      "detail": "busiest beat B9 with 2"
+    },
+    {
+      "lesson": "K",
+      "id": "K4",
+      "status": "PASS",
+      "title": "A name that appears once earns its place (chain.one_off_names gives the reason) or is cut",
+      "detail": "5 one-off names declared and all used"
+    },
+    {
+      "lesson": "K",
+      "id": "K5",
+      "status": "PASS",
+      "title": "Every spoken count (three questions, three pivots) is backed by items the viewer was given, in order",
+      "detail": "1 counted sets checked"
+    },
+    {
+      "lesson": "K",
+      "id": "K6",
+      "status": "PASS",
+      "title": "A named idea is defined once, at its first use, in plain words, and then reused",
+      "detail": "no concept declared (none needed)"
+    },
+    {
+      "lesson": "K",
+      "id": "K7",
+      "status": "PASS",
+      "title": "No gloss for a term the audience already knows (chain.audience.known_terms)",
+      "detail": "16 known terms, none glossed"
+    },
+    {
+      "lesson": "K",
+      "id": "K8",
+      "status": "PASS",
+      "title": "Nothing the viewer has to decode: no vague referents, no verb buried behind a long aside",
+      "detail": "ok"
+    },
+    {
+      "lesson": "L",
+      "id": "L1",
+      "status": "PASS",
+      "title": "The hook states the prize in the audience's terms and then turns on a contrast word",
+      "detail": "superseded by CL1: the desire, the expected road and the BUT before second 25 are checked there"
+    },
+    {
+      "lesson": "L",
+      "id": "L2",
+      "status": "PASS",
+      "title": "The line where the witness pays carries an intensifier of the cost (a full 17 years, their own pay)",
+      "detail": "ok"
+    },
+    {
+      "lesson": "L",
+      "id": "L3",
+      "status": "PASS",
+      "title": "Every BUT junction is heard: a contrast word within two sentences either side of the join",
+      "detail": "ok"
+    },
+    {
+      "lesson": "L",
+      "id": "L4",
+      "status": "PASS",
+      "title": "No neutrality disclaimer where the record supports a conclusion (aloof about people, plain about mechanisms)",
+      "detail": "none"
+    },
+    {
+      "lesson": "M",
+      "id": "M1",
+      "status": "PASS",
+      "title": "A dense beat (7+ figures) opens with a one-line headline, no figure in it, then the details",
+      "detail": "dense beats: none; headlines declared: B3"
+    },
+    {
+      "lesson": "M",
+      "id": "M2",
+      "status": "PASS",
+      "title": "The hook ends in a trailer: the tease at most 30 words, the takeaway at most 14",
+      "detail": "superseded by CL1: the hook ends on one question (32 words at most), the trailer"
+    },
+    {
+      "lesson": "M",
+      "id": "M3",
+      "status": "PASS",
+      "title": "No lab voice (\"if that is right, you would expect ...\"): show the signs, do not announce the test",
+      "detail": "none"
+    },
+    {
+      "lesson": "N",
+      "id": "N1",
+      "status": "PASS",
+      "title": "The hook opens on the promise: the subject at once, the viewer's own world, the size of the stakes and a turn, the puzzle, proof of labour, the shape of the journey",
+      "detail": "superseded by CL1: this chain declares conflict.hook (a five-beat hook, references/conflict-loops.md)"
+    },
+    {
+      "lesson": "N",
+      "id": "N2",
+      "status": "PASS",
+      "title": "Every promise is kept: each tease, question and title claim is declared and paid, in order, at the size it was sold; no orphan question or promise phrase",
+      "detail": "4 promises kept; 10 question runs (0.55/min), none orphaned"
+    },
+    {
+      "lesson": "N",
+      "id": "N3",
+      "status": "PASS",
+      "title": "Something is given on a cadence: every beat pays a reward (answer, surprise, insight, feeling), no long gap, and the beats do not all end the same way",
+      "detail": "26 rewards (answer, surprise, feeling, insight), longest gap 71s"
+    },
+    {
+      "lesson": "N",
+      "id": "N4",
+      "status": "PASS",
+      "title": "Every BUT breaks an expectation the script planted: the plant is in the text, then the break",
+      "detail": "3 BUT junctions, each with a plant and a break"
+    },
+    {
+      "lesson": "O",
+      "id": "O1",
+      "status": "PASS",
+      "title": "The story shape was chosen from signals in the fact base (references/narrative-plan.md), with the shapes that were rejected and why",
+      "detail": "shape domino (signals recommend mystery), 2 alternatives rejected"
+    },
+    {
+      "lesson": "O",
+      "id": "O2",
+      "status": "PASS",
+      "title": "Each main arc is felt: its stages are all there in order, it gets its share of the words, and the collision has a before and after with a figure on each side",
+      "detail": "4 main arcs realized: rise 34%, turn 48%, response 24%, fall 31%"
+    },
+    {
+      "lesson": "P",
+      "id": "P1",
+      "status": "PASS",
+      "title": "Colour: most beats carry a scene, quote, detail, object or story; a reported account is spoken with its attribution and never carries a figure or the argument",
+      "detail": "14 colour items in 9 of 11 middle beats (quote, detail, scene, first_hand); 4 reported"
+    },
+    {
+      "lesson": "Q",
+      "id": "Q1",
+      "status": "PASS",
+      "title": "The viewer leaves with something: the thesis said plainly and already stated once before, the use, the opening image back, and answers they were given twice",
+      "detail": "thesis 9 words, restated before; 4 recall answers, 4 restated in the close"
+    },
+    {
+      "lesson": "R",
+      "id": "R0",
+      "status": "PASS",
+      "title": "Round 9 (experience layer) is declared in the chain",
+      "detail": "no chain.experience: a legacy chain (before round 9); R to Z apply once the chain declares experience (references/chain-schema.md)"
+    },
+    {
+      "lesson": "AB",
+      "id": "CL1",
+      "status": "PASS",
+      "title": "The hook is five beats: a concrete anchor that confirms the title, human desire and the expected road, a rug pull with the lazy guess killed, credibility, one question; the BUT before second 25; no definition, no outro",
+      "detail": "hook 93 s (type A): anchor@0, BUT@170 (second 68), lazy guess and proof, handoff question last"
+    },
+    {
+      "lesson": "AC",
+      "id": "CL2",
+      "status": "PASS",
+      "title": "Each middle beat is a loop in order: baseline, collision (by the middle), play-out and backfire, the research payoff (not before 40 percent), a handoff in the last two sentences",
+      "detail": "11 loops, 100% of 11 middle beats, each in order"
+    },
+    {
+      "lesson": "AD",
+      "id": "CL3",
+      "status": "PASS",
+      "title": "Commit, then pull the rug: the obvious move is said and agreed with, then the collision breaks it within three sentences; at least half the loops do it",
+      "detail": "11 of 11 loops commit the viewer first, each broken within 3 sentences"
+    },
+    {
+      "lesson": "AE",
+      "id": "CL4",
+      "status": "PASS",
+      "title": "The sensory floor: every loop touches at least two of three anchors (a physical object or action, human-scale unit math, a familiar schema); no jargon",
+      "detail": "11 of 11 loops touch two or more anchor kinds"
+    },
+    {
+      "lesson": "AF",
+      "id": "CL5",
+      "status": "PASS",
+      "title": "Conservation of tension: every fix (THEREFORE) breeds a new problem (BUT) within four sentences, and no loop ends in rest: its last lines name the new weakness",
+      "detail": "11 of 11 loops: the fix breeds a new problem, and the handoff points at it"
+    },
+    {
+      "lesson": "AG",
+      "id": "CL6",
+      "status": "PASS",
+      "title": "The story-inversion hinge: between loops two adjacent sentences, a new constraint or a committal decision and then one concrete thing it creates; no neutral \"to understand this\" transition",
+      "detail": "11 of 11 joins carry a two-sentence hinge; no beat opens on a neutral transition"
+    },
+    {
+      "lesson": "AA",
+      "id": "CL7",
+      "status": "PASS",
+      "title": "One core: a proverb of 14 words or fewer, said before the close and again in it; the video is one big loop (status quo, disruption, gears, upgraded model); each loop builds, complicates or proves it",
+      "detail": "core \"You can't charge budget prices and carry luxury costs.\" (9 words), said before the close and in it; macro loop in order; 11 loops each serve it"
+    },
+    {
+      "lesson": "AC",
+      "id": "CL8",
+      "status": "PASS",
+      "title": "The viewer is the character first: at most one hard figure before a loop's collision, and the person's want comes after the hook's rug pull",
+      "detail": "no loop plays out its research before its collision; the protagonist's want follows the rug pull"
+    },
+    {
+      "lesson": "AC",
+      "id": "CL9",
+      "status": "PASS",
+      "title": "The aftermath is bounded: after the beat where the spine paradox is answered (core.climax_beat) the script runs at most 30 percent of its words, so the last act does not drag",
+      "detail": "27% of the words after B8"
+    },
+    {
+      "lesson": "AH",
+      "id": "EA1",
+      "status": "PASS",
+      "title": "Attribution up front: a source (\"Reuters reported\", \"according to\") opens the sentence or sits within its first eight words; none interrupts the action mid-sentence",
+      "detail": "no source interrupts a sentence"
+    },
+    {
+      "lesson": "AI",
+      "id": "EA2",
+      "status": "PASS",
+      "title": "One idea per breath: no sentence over 26 words, and few sentences of 20 words or more that also carry two commas",
+      "detail": "inside the gross bound (round 13: the WARN band is an instrument, see Instruments)"
+    },
+    {
+      "lesson": "AI",
+      "id": "EA3",
+      "status": "PASS",
+      "title": "One figure per sentence: a sentence with two distinct figures is rare; give each number its own beat of silence or picture",
+      "detail": "1 sentences with two figures (budget 2)"
+    },
+    {
+      "lesson": "AJ",
+      "id": "EA4",
+      "status": "PASS",
+      "title": "Rhythm: no long run of medium sentences, and a short hammer of 7 words or fewer follows a long set-up often enough",
+      "detail": "inside the gross bound (round 13: the WARN band is an instrument, see Instruments)"
+    },
+    {
+      "lesson": "AK",
+      "id": "EA5",
+      "status": "PASS",
+      "title": "Declarative where the record is settled: a few hedges at most (\"I think\", \"my reading\"); say where the record stops with \"I didn't find\", not with a hedge on the maths",
+      "detail": "0 hedges"
+    },
+    {
+      "lesson": "AK",
+      "id": "EA6",
+      "status": "PASS",
+      "title": "Verbs over nouns: few static corporate nouns (balance sheet, synergise, operations, exposure); someone does something instead",
+      "detail": "0 static nouns"
+    }
+  ],
+  "quantities": [
+    {
+      "idx": 18,
+      "text": "forty",
+      "kind": "spelled",
+      "beat": "B0"
+    },
+    {
+      "idx": 209,
+      "text": "20,000",
+      "kind": "digit",
+      "beat": "B0"
+    },
+    {
+      "idx": 322,
+      "text": "600",
+      "kind": "digit",
+      "beat": "B1"
+    },
+    {
+      "idx": 548,
+      "text": "1,200",
+      "kind": "digit",
+      "beat": "B2"
+    },
+    {
+      "idx": 567,
+      "text": "lakh",
+      "kind": "spelled",
+      "beat": "B2"
+    },
+    {
+      "idx": 651,
+      "text": "1,450",
+      "kind": "digit",
+      "beat": "B2"
+    },
+    {
+      "idx": 712,
+      "text": "40%",
+      "kind": "digit",
+      "beat": "B3"
+    },
+    {
+      "idx": 805,
+      "text": "4.30",
+      "kind": "digit",
+      "beat": "B3"
+    },
+    {
+      "idx": 808,
+      "text": "2.90",
+      "kind": "digit",
+      "beat": "B3"
+    },
+    {
+      "idx": 816,
+      "text": "40",
+      "kind": "digit",
+      "beat": "B3"
+    },
+    {
+      "idx": 860,
+      "text": "460",
+      "kind": "digit",
+      "beat": "B3"
+    },
+    {
+      "idx": 1061,
+      "text": "1,032",
+      "kind": "digit",
+      "beat": "B4"
+    },
+    {
+      "idx": 1076,
+      "text": "82",
+      "kind": "digit",
+      "beat": "B4"
+    },
+    {
+      "idx": 1261,
+      "text": "24",
+      "kind": "digit",
+      "beat": "B5"
+    },
+    {
+      "idx": 1266,
+      "text": "51",
+      "kind": "digit",
+      "beat": "B5"
+    },
+    {
+      "idx": 1334,
+      "text": "1,212",
+      "kind": "digit",
+      "beat": "B5"
+    },
+    {
+      "idx": 1416,
+      "text": "652",
+      "kind": "digit",
+      "beat": "B6"
+    },
+    {
+      "idx": 1472,
+      "text": "1.6",
+      "kind": "digit",
+      "beat": "B6"
+    },
+    {
+      "idx": 1481,
+      "text": "1.2",
+      "kind": "digit",
+      "beat": "B6"
+    },
+    {
+      "idx": 1646,
+      "text": "22",
+      "kind": "digit",
+      "beat": "B7"
+    },
+    {
+      "idx": 1772,
+      "text": "1,500",
+      "kind": "digit",
+      "beat": "B7"
+    },
+    {
+      "idx": 1792,
+      "text": "123",
+      "kind": "digit",
+      "beat": "B8"
+    },
+    {
+      "idx": 1843,
+      "text": "400",
+      "kind": "digit",
+      "beat": "B8"
+    },
+    {
+      "idx": 1945,
+      "text": "1,000",
+      "kind": "digit",
+      "beat": "B8"
+    },
+    {
+      "idx": 2000,
+      "text": "20,000",
+      "kind": "digit",
+      "beat": "B8"
+    },
+    {
+      "idx": 2152,
+      "text": "4,000",
+      "kind": "digit",
+      "beat": "B9"
+    },
+    {
+      "idx": 2248,
+      "text": "538",
+      "kind": "digit",
+      "beat": "B10"
+    },
+    {
+      "idx": 2262,
+      "text": "8,500",
+      "kind": "digit",
+      "beat": "B10"
+    },
+    {
+      "idx": 2265,
+      "text": "6",
+      "kind": "digit",
+      "beat": "B10"
+    },
+    {
+      "idx": 2342,
+      "text": "3,000",
+      "kind": "digit",
+      "beat": "B10"
+    },
+    {
+      "idx": 2348,
+      "text": "five",
+      "kind": "spelled",
+      "beat": "B10"
+    },
+    {
+      "idx": 2466,
+      "text": "95",
+      "kind": "digit",
+      "beat": "B11"
+    },
+    {
+      "idx": 2483,
+      "text": "52",
+      "kind": "digit",
+      "beat": "B11"
+    },
+    {
+      "idx": 2497,
+      "text": "203",
+      "kind": "digit",
+      "beat": "B11"
+    },
+    {
+      "idx": 2516,
+      "text": "22",
+      "kind": "digit",
+      "beat": "B11"
+    },
+    {
+      "idx": 2625,
+      "text": "Seven",
+      "kind": "spelled",
+      "beat": "B11"
+    }
+  ],
+  "naked": []
+}
