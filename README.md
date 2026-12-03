@@ -1,8 +1,9 @@
-# The Fall of Jet Airways: video script, v1 to v8
+# The Fall of Jet Airways: video script, v1 to v9 (v9 in Hinglish)
 
 Voice-over scripts for a YouTube explainer on why Jet Airways collapsed, with the fact base, hand-offs, narrative plans and lint results for each version.
 
 - `script/SCRIPT-v8.md`: the latest script (about 18.6 minutes spoken), written under the round 16 rules (earn the claim; the setup audit is step 7 of `writing-loop.md`); plan in `script/NARRATIVE-PLAN-v8.md`, hand-off in `script/HANDOFF-v8.md`. `script/SCRIPT-v6.md` and `script/SCRIPT-v7.md` are the versions between.
+- `script/SCRIPT-v9-hinglish.md`: a Hinglish script written from scratch (not a translation of v8; about 20.8 minutes spoken; same verified facts, new sentences, hook scene and images); plan in `script/NARRATIVE-PLAN-v9-hinglish.md`, hand-off in `script/HANDOFF-v9-hinglish.md`. Lint 100 of 100 with one sentence-variation warning; no native reader has heard it.
 - `script/SCRIPT-v5.md`: the earlier script (about 17.8 minutes spoken), written under `writing-loop.md`; plan in `script/NARRATIVE-PLAN-v5.md`, hand-off in `script/HANDOFF-v5.md`.
 - `script/SCRIPT-v4.md`: the previous version (about 16.2 minutes spoken).
 - `writing-loop.md`: how the scripts are written (the order of work and the tests).
