@@ -1,5 +1,7 @@
 # The Fall of Jet Airways: video script, v1 to v9 (v9 in Hinglish)
 
+**New here (human or agent)? Read [AGENT-GUIDE.md](AGENT-GUIDE.md) first**: the whole project on one page, with a link to every public page. Docs site: https://ecosystem-docs-c9q.pages.dev/agent-guide
+
 Voice-over scripts for a YouTube explainer on why Jet Airways collapsed, with the fact base, hand-offs, narrative plans and lint results for each version.
 
 - `script/SCRIPT-v8.md`: the latest script (about 18.6 minutes spoken), written under the round 16 rules (earn the claim; the setup audit is step 7 of `writing-loop.md`); plan in `script/NARRATIVE-PLAN-v8.md`, hand-off in `script/HANDOFF-v8.md`. `script/SCRIPT-v6.md` and `script/SCRIPT-v7.md` are the versions between.
