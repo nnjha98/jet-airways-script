@@ -147,6 +147,21 @@ Every link below is public. The project memory is personal and stays private. Ra
 - [ecosystem-rater](https://ecosystem-docs-c9q.pages.dev/source/claude/skills/ecosystem-rater/SKILL.md)
 - [deploy-docs](https://ecosystem-docs-c9q.pages.dev/source/claude/skills/deploy-docs/SKILL.md)
 
+**Global skills the pipeline uses** (kept in the user profile, copied to the site)
+- [groq-transcribe](https://ecosystem-docs-c9q.pages.dev/source/global-skills/groq-transcribe/SKILL.md)
+- [script-audio-align](https://ecosystem-docs-c9q.pages.dev/source/global-skills/script-audio-align/SKILL.md)
+- [google-ai-mode](https://ecosystem-docs-c9q.pages.dev/source/global-skills/google-ai-mode/SKILL.md)
+- [chatgpt-chat](https://ecosystem-docs-c9q.pages.dev/source/global-skills/chatgpt-chat/SKILL.md)
+
+**Agents** (Haiku workers and raters)
+- [ai-mode-researcher](https://ecosystem-docs-c9q.pages.dev/source/claude/agents/ai-mode-researcher.md)
+- [image-scout](https://ecosystem-docs-c9q.pages.dev/source/claude/agents/image-scout.md)
+- [script-rater](https://ecosystem-docs-c9q.pages.dev/source/claude/agents/script-rater.md)
+- [video-beat-prepare](https://ecosystem-docs-c9q.pages.dev/source/claude/agents/video-beat-prepare.md)
+- [video-beat-storyboard](https://ecosystem-docs-c9q.pages.dev/source/claude/agents/video-beat-storyboard.md)
+- [video-beat-build](https://ecosystem-docs-c9q.pages.dev/source/claude/agents/video-beat-build.md)
+- [video-beat-review](https://ecosystem-docs-c9q.pages.dev/source/claude/agents/video-beat-review.md)
+
 **Worked example: Jet Airways, v1 to v9** (public GitHub: [jet-airways-script](https://github.com/nnjha98/jet-airways-script))
 - [README](https://github.com/nnjha98/jet-airways-script/blob/main/README.md), [writing-loop.md](https://github.com/nnjha98/jet-airways-script/blob/main/writing-loop.md)
 - Scripts: [v1](https://github.com/nnjha98/jet-airways-script/blob/main/script/SCRIPT-v1.md), [v2](https://github.com/nnjha98/jet-airways-script/blob/main/script/SCRIPT-v2.md), [v3](https://github.com/nnjha98/jet-airways-script/blob/main/script/SCRIPT-v3.md), [v4](https://github.com/nnjha98/jet-airways-script/blob/main/script/SCRIPT-v4.md), [v5](https://github.com/nnjha98/jet-airways-script/blob/main/script/SCRIPT-v5.md), [v6](https://github.com/nnjha98/jet-airways-script/blob/main/script/SCRIPT-v6.md), [v7](https://github.com/nnjha98/jet-airways-script/blob/main/script/SCRIPT-v7.md), [v8 English](https://github.com/nnjha98/jet-airways-script/blob/main/script/SCRIPT-v8.md), [v9 Hinglish](https://github.com/nnjha98/jet-airways-script/blob/main/script/SCRIPT-v9-hinglish.md)
